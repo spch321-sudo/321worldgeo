@@ -1,1 +1,35 @@
-# 321worldgeo
+# 321世界地理
+
+認識神所造的地球、世界各國的地理與宗教，和福音在全地的腳蹤。
+
+- 繁體：https://spch321-sudo.github.io/321worldgeo/
+- 簡體：https://spch321-sudo.github.io/321worldgeo/sc/
+
+## 內容
+
+| 分頁 | 內容 | 來源檔 |
+|---|---|---|
+| 地球 | 八篇短文（經文、想一想、禱告），每天一國代禱 | `src/earth.txt` |
+| 列國 | 197 個國家與地區：基本資訊、宗教比例、福音與教會、代禱 | `src/names.txt`、`src/relfix.json`、`src/church_*.txt` |
+| 福音腳蹤 | 從五旬節到今天的二十站 | `src/gospel.txt` |
+| 聖經地理 | 聖經地名在今天的哪一國 | `src/bible.txt` |
+
+## 製作
+
+```
+python3 tools/data.py    # 從 CIA World Factbook、Natural Earth、mledoze/countries 整理出 src/gen/*.json（資料來源更新時才需要跑）
+python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 sc/
+```
+
+- 繁體是唯一的來源；簡體版由 OpenCC 轉字，國名、首都另照 `src/names_sc.txt` 換成大陸通行譯名，其他用詞在 `src/words_sc.txt`。
+- 不要手改 `index.html`、`data/`、`sc/`，改 `tools/index.html` 和 `src/` 以後重跑 `build.py`。
+- 程式一律用 ES5。`tts321.js`、`bgm321.js`、`spk.css` 是各 321 App 共用的模組，不在這裡修改。
+
+## 資料來源
+
+- 各國資訊與宗教比例：CIA World Factbook 最後一版（公有領域，2026 年 2 月停止更新）。
+- 地圖：Natural Earth（公有領域）。
+- 語言、鄰國：mledoze/countries（ODbL）。
+- 經文：和合本。
+
+貴格會新埔教會 · 國度321空中團契
