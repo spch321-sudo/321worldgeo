@@ -1,0 +1,133 @@
+function popTxt(n){if(n>=1e8)return (Math.round(n/1e6)/100)+' 億';if(n>=1e4)return num(n/1e4)+' 萬';return num(n)}
+====
+function popTxt(n){if(n>=1e9)return (Math.round(n/1e7)/100)+' billion';if(n>=1e6)return (Math.round(n/1e5)/10)+' million';return num(n)}
+@@@@
+esc(c.ct+' · '+c.sub)+'　人口 '+popTxt(c.pop)
+====
+esc(c.ct+' · '+c.sub)+' · Population '+popTxt(c.pop)
+@@@@
+首都 '+esc(c.cap)+'　人口 '+popTxt(c.pop)+(c.rel&&c.rel.length?'<br>基督信仰 '+c.chr+'%':'')
+====
+Capital: '+esc(c.cap)+' · Population '+popTxt(c.pop)+(c.rel&&c.rel.length?'<br>Christian '+c.chr+'%':'')
+@@@@
+ct+'（'+n+'）</h3>
+====
+ct+' ('+n+')</h3>
+@@@@
+共 '+C.length+' 個國家與地區。綠框是你已經為它禱告過的。資料截至 2026 年初，出處見「我的 → 資料來源」。
+====
+'+C.length+' countries and territories. A green border marks those you have prayed for. Data as of early 2026; see Me → Sources.
+@@@@
+<span class="sub">'+esc(c.en)+'　'+esc(c.ct+' · '+c.sub)+'</span>
+====
+<span class="sub">'+esc(c.ct+' · '+c.sub)+'</span>
+@@@@
+<small>人口（'+esc(c.py)+' 年估計）</small>
+====
+<small>Population ('+esc(c.py)+' est.)</small>
+@@@@
+<small>'+(c.land?'內陸國':'地理')+'</small>'+(c.land?'不靠海':'靠海')+(c.nb?'，與 '+c.nb+' 國相鄰':(c.land?'':'，沒有陸上鄰國'))+'</div>
+====
+<small>'+(c.land?'Landlocked':'Geography')+'</small>'+(c.land?'No coastline':'Coastal')+(c.nb?', borders '+c.nb+(c.nb>1?' countries':' country'):(c.land?'':', no land borders'))+'</div>
+@@@@
+<small>最高點</small>海拔 '+num(c.hp)+' 公尺</div>
+====
+<small>Highest point</small>'+num(c.hp)+' m</div>
+@@@@
+esc((c.lang||[]).join('、')||'—')
+====
+esc((c.lang||[]).join(', ')||'—')
+@@@@
+<p><b>基督信仰合計：約 '+c.chr+'%</b><span class="sub">（天主教、東正教、基督新教等相加）</span></p>
+====
+<p><b>Christians in total: about '+c.chr+'%</b><span class="sub"> (Catholic, Orthodox, Protestant and other Christians added together)</span></p>
+@@@@
+比例取自 CIA World Factbook'+(c.ry?'，數字的年份是 '+esc(c.ry)+' 年':'')+'。各國調查方法不同，數字只能當作大略的輪廓。
+====
+Figures from the CIA World Factbook'+(c.ry?' (data year: '+esc(c.ry)+')':'')+'. Survey methods differ from country to country, so treat the numbers as a rough outline.
+@@@@
+<h3>為'+esc(c.n)+'禱告</h3>
+====
+<h3>Pray for '+esc(c.n)+'</h3>
+@@@@
+<p>主啊，求你記念'+esc(c.n)+'的百姓，賜他們平安和日用的飲食；願你的福音在這地被人聽見，願你的教會在這裡作光作鹽。奉耶穌的名禱告，阿們。</p>
+====
+<p>Lord, remember the people of '+esc(c.n)+'. Give them peace and their daily bread. May your gospel be heard in this land, and may your church be salt and light here. In Jesus’ name, amen.</p>
+@@@@
+function yr(y){return (y[1]?'約':'')+(y[0]<0?'主前 '+(-y[0]):'主後 '+y[0])+' 年'}
+====
+function yr(y){return (y[1]?'c. ':'')+(y[0]<0?(-y[0])+' BC':'AD '+y[0])}
+@@@@
+(CI[g.c]?'（今 '+esc(CI[g.c].n)+'）':'')
+====
+(CI[g.c]?' (now '+esc(CI[g.c].n)+')':'')
+@@@@
+<small>今 '+esc(CI[b.c]?CI[b.c].n:'')+'</small>
+====
+<small>Now '+esc(CI[b.c]?CI[b.c].n:'')+'</small>
+@@@@
+esc(TX.verses[b.r][1])+'（'+esc(TX.verses[b.r][0])+'）</span>'
+====
+esc(TX.verses[b.r][1])+' ('+esc(TX.verses[b.r][0])+')</span>'
+@@@@
+{q:c.f+' '+c.n+'的首都是哪裡？',
+====
+{q:'What is the capital of '+c.f+' '+c.n+'?',
+@@@@
+{q:'這面國旗是哪一國的？　'+c.f,
+====
+{q:'Which country does this flag belong to?  '+c.f,
+@@@@
+{q:c.n+'在哪一洲？',
+====
+{q:'Which continent is '+c.n+' in?',
+@@@@
+{q:'聖經裡的「'+b.n+'」，在今天的哪一國？',
+====
+{q:'In which country today is '+b.n+', a place in the Bible?',
+@@@@
+第 '+(QZ.i+1)+' 題，共 '+QZ.qs.length+' 題</p>
+====
+Question '+(QZ.i+1)+' of '+QZ.qs.length+'</p>
+@@@@
+答對 <b>'+QZ.ok+'</b> / '+QZ.qs.length+' 題</p><p class="sub">最好的紀錄：'+(ST.best||0)+' 題</p>
+====
+Correct: <b>'+QZ.ok+'</b> / '+QZ.qs.length+'</p><p class="sub">Best score: '+(ST.best||0)+'</p>
+@@@@
+</b>地球篇讀完（共 '+TX.earth.length+'）</span>
+====
+</b>Earth chapters read (of '+TX.earth.length+')</span>
+@@@@
+</b>已代禱的國家（共 '+C.length+'）</span>
+====
+</b>Countries prayed for (of '+C.length+')</span>
+@@@@
+voices:{xc:{name:'zh-CN-Xiaochen:DragonHDLatestNeural',label:'曉辰'},tw:{name:'zh-TW-YunJheNeural',label:'雲哲'},cn:{name:'zh-CN-Yunfan:DragonHDLatestNeural',label:'雲帆'}},
+  defaultVoice:'xc',lang:'zh-TW',say:say,script:'tc',
+====
+voices:{andrew:{name:'en-US-AndrewMultilingualNeural',label:'Andrew'},ava:{name:'en-US-AvaMultilingualNeural',label:'Ava'},ryan:{name:'en-GB-RyanNeural',label:'Ryan'}},
+  defaultVoice:'andrew',lang:'en-US',say:[],chunk:{punct:'.!?\n',min:220,max:520},
+@@@@
+if(!ST.tts)ST.tts={human:1,voice:'xc',rate:0,follow:1}
+====
+if(!ST.ttsen)ST.ttsen={human:1,voice:'andrew',rate:0,follow:1}
+@@@@
+settings:{get:function(){return ST.tts},save:save}
+====
+settings:{get:function(){return ST.ttsen},save:save}
+@@@@
+ try{t=PRON321.fixDiff(t,STD321,VN321[ST.tts.voice]||'')}catch(e){}return t}
+====
+ return t}
+@@@@
+.replace(/[「」『』《》【】]/g,'').replace(/321/g,'三二一').replace(/[—─–]+/g,'，')
+====
+.replace(/321/g,'three two one').replace(/[—─–]+/g,', ')
+@@@@
+{sel:'p,h2,h3',punct:'。！？；'}
+====
+{sel:'p,h2,h3',punct:'.!?;'}
+@@@@
+'<p>'+(i+1)+'. '+esc(e.ask[i])+'</p>'
+====
+'<p>'+(i+1)+'. '+esc(e.ask[i])+'</p>'

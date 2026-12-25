@@ -138,10 +138,10 @@ try:
             c['n'] = SCN[c['id']][0]
             if len(SCN[c['id']]) > 1 and SCN[c['id']][1]: c['cap'] = SCN[c['id']][1]
     dump(ROOT + '/sc/data', 'countries.json', C2); dump(ROOT + '/sc/data', 'map.json', MAP); dump(ROOT + '/sc/data', 'text.json', TEXT, sc)
-    h = sc(tpl).replace('@@LANG@@', 'sc')
+    h = sc(tpl)
     for x, y in [('lang="zh-TW"', 'lang="zh-CN"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
                  ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
-                 ('img/cover-tc.jpg', '../img/cover-tc.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
+                 ('img/cover-tc.jpg', '../img/cover-tc.jpg'), ('@@LANG@@', 'sc'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
                  ("register('sw.js')", "register('../sw.js')"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'sc'})"), ("script:'tc'", "script:'sc'"), ("STD321='tw'", "STD321='cn'"), ("lang:'zh-TW'", "lang:'zh-CN'")]:
         if x not in h: print('!! 簡體版樣板找不到', x)
         h = h.replace(x, y)
@@ -152,6 +152,7 @@ try:
     json.dump(man, io.open(ROOT + '/sc/manifest.json', 'w', encoding='utf-8'), ensure_ascii=False)
 except ImportError:
     print('!! 沒有 opencc，略過簡體版')
+exec(io.open(ROOT + '/tools/en_build.py', encoding='utf-8').read())
 print('版本', VER, '地球篇', len(EARTH), '國家', len(C), '福音與教會', len(CH), '福音腳蹤', len(GOS), '聖經地理', len(BIB), '經文', len(VERSES))
 if BAD: print('!! 取不到的出處：', BAD)
 if '--verses' in sys.argv:

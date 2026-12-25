@@ -1,0 +1,27 @@
+Mesopotamia|IRQ|33.3,44.4|創 2:14|Two of the four rivers of the Garden of Eden are the Tigris and the Euphrates, in present-day Iraq.
+Ararat|TUR|39.70,44.30|創 8:4|The ark came to rest on the mountains of Ararat. Tradition identifies the place as a high mountain in eastern Turkey, near the Armenian border.
+Babel|IRQ|32.54,44.42|創 11:9|Babel is the later Babylon. Its ruins are in Iraq, about 90 kilometers south of Baghdad.
+Ur|IRQ|30.96,46.10|創 11:31|Abraham's hometown, generally thought to be the ancient city of Ur in southern Iraq.
+Haran|TUR|36.86,39.03|創 12:4|Abram set out from here at the age of seventy-five. It is in today's southeastern Turkey, near the Syrian border.
+Shechem|PSE|32.21,35.28|創 12:6-7|The place where Abram built his first altar after entering Canaan. It is today's Nablus in the West Bank.
+Goshen|EGY|30.8,31.8|創 47:27|Where Jacob's whole family lived in Egypt, on the eastern side of the Nile Delta.
+Mount Sinai|EGY|28.54,33.97|出 19:20|The mountain where God came down and gave the law. Tradition identifies it as Jebel Musa (the Mountain of Moses) in the southern Sinai Peninsula of Egypt.
+Jericho|PSE|31.87,35.44|書 6:20|The first city the Israelites conquered when they entered Canaan. It is one of the oldest and lowest cities in the world.
+Bethlehem|PSE|31.70,35.20|彌 5:2|The city of David and the birthplace of Jesus, about 10 kilometers south of Jerusalem.
+Jerusalem|ISR|31.78,35.22|詩 122:6|The city where David set up his capital, where Solomon built the temple, and where Jesus suffered, died, and rose again.
+Nazareth|ISR|32.70,35.30|路 2:51|Where Jesus grew up, in the hills of Galilee.
+Sea of Galilee|ISR|32.82,35.59|太 4:18|The lake where Jesus called fishermen and calmed the storm. Its surface is more than 200 meters below sea level.
+Nineveh|IRQ|36.36,43.15|拿 3:3|The capital of Assyria, the great city to which Jonah was sent. Its ruins lie across the river from Mosul in northern Iraq.
+Babylon|IRQ|32.54,44.42|但 1:1|The place where the people of Judah were taken captive. Daniel served several kings here.
+Susa|IRN|32.19,48.26|斯 1:2|The site of the Persian royal palace, where Esther and Nehemiah lived. It is in today's southwestern Iran.
+Tyre|LBN|33.27,35.20|結 26:4|A Phoenician seaport. From here King Hiram shipped cedar wood to Solomon for building the temple. It is in today's southern Lebanon.
+Damascus|SYR|33.51,36.29|徒 9:3|Saul met the Lord on the road to this city. It is one of the oldest continuously inhabited cities in the world.
+Antioch|TUR|36.20,36.16|徒 11:26|Where the disciples were first called Christians. It is today's Antakya in southern Turkey.
+Cyprus|CYP|35.0,33.2|徒 13:4|Barnabas's homeland and the first stop on Paul's first missionary journey.
+Ephesus|TUR|37.94,27.34|徒 19:10|Paul stayed here about three years, and all who lived in Asia heard the word of the Lord. Its ruins are on the west coast of Turkey.
+Philippi|GRC|41.01,24.29|徒 16:12|The first church Paul planted in Europe, in today's northern Greece.
+Athens|GRC|37.97,23.73|徒 17:22|Paul stood at the Areopagus and told the philosophers about the "unknown god."
+Corinth|GRC|37.91,22.88|徒 18:11|Paul lived in this port city for a year and a half, and later wrote two long letters to the church here.
+Malta|MLT|35.95,14.40|徒 28:1|Paul was shipwrecked on the way to Rome, and everyone on board was saved on this island.
+Rome|ITA|41.90,12.50|徒 28:16|Where the book of Acts ends. According to tradition, both Paul and Peter were martyred here.
+Patmos|GRC|37.31,26.55|啟 1:9|The small island where John was exiled and wrote Revelation. It is in the Aegean Sea and is part of Greece today.

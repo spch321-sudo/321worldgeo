@@ -4,6 +4,7 @@
 
 - 繁體：https://spch321-sudo.github.io/321worldgeo/
 - 簡體：https://spch321-sudo.github.io/321worldgeo/sc/
+- English: https://spch321-sudo.github.io/321worldgeo/en/
 
 ## 內容
 
@@ -33,3 +34,9 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 經文：和合本。
 
 貴格會新埔教會 · 國度321空中團契
+
+## 英文版
+
+- 譯文在 `src/en/parts/*.txt`，與中文來源逐行對齊（`church_*.txt` 依洲分成 af1、af2、eu1、eu2、am1、am2、as1、as2、oc；另有 gospel、bible、earth）。改了中文，要同步改對應的那一行。
+- 介面字串在 `src/en/ui.tsv`，語序不同的句子在 `src/en/patch.txt`，洲名與政體在 `src/en/terms.txt`。
+- 經文用 World English Bible（公有領域）。

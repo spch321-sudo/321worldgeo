@@ -1,0 +1,11 @@
+# 沒有比例數字的國家，宗教情況的英文說明。每行：ISO3|說明
+ERI|The source gives no percentages: Eritrean Orthodox, Roman Catholic, Evangelical Lutheran, Sunni Muslim.
+SDN|The source gives no percentages: Sunni Muslim, with a small Christian minority.
+KNA|This field is empty in the source.
+PRK|The source gives no percentages: traditionally Buddhist and Confucian, with some Christians and followers of Chondogyo.
+MDV|The source gives no percentages: Sunni Muslim (the state religion).
+RUS|The source lists only part (2006 estimate): Russian Orthodox 15–20%, Muslim 10–15%, other Christian 2%.
+UKR|The source gives no percentages (2013): Orthodox (several churches), Ukrainian Greek Catholic, Roman Catholic, Protestant, Muslim, Jewish.
+AND|Christians here are mainly Roman Catholic.
+SMR|The source gives no percentages: Roman Catholic.
+VAT|The source gives no percentages: Roman Catholic.

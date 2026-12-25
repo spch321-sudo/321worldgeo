@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321世界地理">
 <meta property="og:image" content="img/cover-tc.jpg">
-<link rel="stylesheet" href="spk.css?v=1.0.202612252249">
+<link rel="stylesheet" href="spk.css?v=1.0.202612252259">
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#1d2433;--sub:#667085;--line:#dbe3ef;--navy:#0b2a66;--gold:#c58a00;--sea:#cfe6f7;--land:#e9e3d2;--fs:19px;
 --spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0b2a66;--spk-bar-on:#ffd35c;--spk-now:#ffe9a8;--spk-bar-z:55;--spk-bar-gap-right:60px}
@@ -119,10 +119,10 @@ body.dark .mapw path{stroke:#0f1420}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.0.202612252249"></script>
-<script src="bgm321.js?v=1.0.202612252249"></script>
+<script src="tts321.js?v=1.0.202612252259"></script>
+<script src="bgm321.js?v=1.0.202612252259"></script>
 <script>
-var APPVER='1.0.202612252249',LANG='tc',KEY='wg321';
+var APPVER='1.0.202612252259',LANG='tc',KEY='wg321';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',hist:'https://spch321-sudo.github.io/321worldhistory/',bible:'https://spch321-sudo.github.io/bible/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},cur='earth',arg='',app;
 function $(i){return document.getElementById(i)}
@@ -135,8 +135,8 @@ function skin(){document.body.className=(ST.dark?'dark ':'')+'fs'+(ST.fs||0)}
 function fsz(){ST.fs=((ST.fs||0)+1)%3;save();skin();toast(['標準字','大字','特大字'][ST.fs])}
 function sheet(h){$('sheet').innerHTML=h;$('ov').className='on'}
 function shut(){$('ov').className=''}
-function swLang(){var L=LANG==='sc'?[['繁體中文','../'],['简体中文',null]]:[['繁體中文',null],['简体中文','sc/']];
- sheet('<button class="x" onclick="shut()">✕</button><h3>語言 · Language</h3><div class="acts" style="flex-direction:column;align-items:stretch">'+L.map(function(l){return l[1]==null?'<button class="btn g" onclick="shut()">✓ '+l[0]+'</button>':'<button class="btn o" onclick="location.href=\''+l[1]+'index.html\'+(location.hash||\'\')">'+l[0]+'</button>'}).join('')+'</div><p class="sub">English 版正在預備。</p>')}
+function swLang(){var L=[['繁體中文','tc'],['简体中文','sc'],['English','en']],up=LANG==='tc'?'':'../';
+ sheet('<button class="x" onclick="shut()">✕</button><h3>語言 · Language</h3><div class="acts" style="flex-direction:column;align-items:stretch">'+L.map(function(l){return l[1]===LANG?'<button class="btn g" onclick="shut()">✓ '+l[0]+'</button>':'<button class="btn o" onclick="location.href=\''+up+(l[1]==='tc'?'':l[1]+'/')+'index.html\'+(location.hash||\'\')">'+l[0]+'</button>'}).join('')+'</div>')}
 function num(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function popTxt(n){if(n>=1e8)return (Math.round(n/1e6)/100)+' 億';if(n>=1e4)return num(n/1e4)+' 萬';return num(n)}
 function go(t,a){stopSpeak();location.hash='#/'+t+(a!=null?'/'+a:'')}
@@ -252,7 +252,7 @@ function vGospel(){$('ttl').textContent='福音腳蹤';var G=TX.gospel,i,g,vb=[1
  var h='<div class="card"><h3>從耶路撒冷直到地極</h3>'+vbox('徒 1:8')+'<p class="sub">下面照年代排了二十站。點地圖上的紅點或下面的卡片，可以互相對照。</p></div>';
  h+=mapHTML('gm',vb,{marks:G});h+='<div class="tl">';
  for(i=0;i<G.length;i++){g=G[i];h+='<button id="g'+i+'" data-n="'+(i+1)+'" onclick="gsel('+i+',1)"><small>'+yr(g.y)+'　'+esc(g.pl)+(CI[g.c]?'（今 '+esc(CI[g.c].n)+'）':'')+'</small><b>'+esc(g.t)+'</b><span>'+esc(g.d)+'</span></button>'}
- h+='</div><div class="acts"><a class="btn o" style="text-decoration:none" href="'+CFG.hist+(LANG==='sc'?'sc/':'')+'" target="_blank" rel="noopener">在「321世界歷史」讀完整的故事 ›</a></div>';
+ h+='</div><div class="acts"><a class="btn o" style="text-decoration:none" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">在「321世界歷史」讀完整的故事 ›</a></div>';
  app.innerHTML=h;GSEL=-1;mapBind('gm',vb,function(c,m){if(m!=null)gsel(+m,0)})}
 function gsel(i,fromList){var G=TX.gospel,s=$('gm'),ms=s.querySelectorAll('.mk'),j;for(j=0;j<ms.length;j++)ms[j].setAttribute('class','mk'+(j===i?' on':''));
  for(j=0;j<G.length;j++)$('g'+j).className=j===i?'on':'';GSEL=i;
@@ -288,7 +288,7 @@ function qAns(k){var q=QZ.qs[QZ.i],i;if(QZ.done)return;QZ.done=1;for(i=0;i<q.o.l
 function vMe(){$('ttl').textContent='我的';var rd=0,pr=0,k;for(k in ST.read)if(ST.read[k])rd++;for(k in ST.pray)if(ST.pray[k])pr++;
  var h='<div class="card"><h3>我的腳蹤</h3><div class="pst"><span><b>'+rd+'</b>地球篇讀完（共 '+TX.earth.length+'）</span><span><b>'+pr+'</b>已代禱的國家（共 '+C.length+'）</span><span><b>'+(ST.best||0)+'</b>測驗最高分</span></div></div>';
  h+='<div class="card"><h3>設定</h3><p>字的大小</p><div class="chips">'+['標準','大','特大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>畫面</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">淺色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><div class="acts"><button class="btn o" onclick="swLang()">🌐 語言</button><button class="btn o" onclick="BGM321.open()">🎵 背景音樂</button></div></div>';
- h+='<div class="card"><h3>更多</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 使用說明</button><button class="btn o" onclick="go(\'src\')">📚 資料來源</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='sc'?'sc/':'')+'" target="_blank" rel="noopener">🌊 321世界歷史</a><button class="btn o" onclick="chkUpd(1)">🔄 檢查更新</button></div><p class="sub">版本 '+APPVER+'<br>貴格會新埔教會 · 國度321空中團契</p></div>';
+ h+='<div class="card"><h3>更多</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 使用說明</button><button class="btn o" onclick="go(\'src\')">📚 資料來源</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321世界歷史</a><button class="btn o" onclick="chkUpd(1)">🔄 檢查更新</button></div><p class="sub">版本 '+APPVER+'<br>貴格會新埔教會 · 國度321空中團契</p></div>';
  app.innerHTML=h}
 function vSrc(){$('ttl').textContent='資料來源';app.innerHTML='<div class="card"><h3>資料來源</h3><p><b>各國基本資訊與宗教比例</b>：美國中央情報局《世界概況》（CIA World Factbook）最後一版，屬公有領域。這份資料已在 2026 年 2 月停止更新，所以本 App 的數字是「截至 2026 年初」；每一國宗教比例的調查年份不同，寫在該國的頁面上。</p><p><b>地圖</b>：Natural Earth（公有領域），1:1.1 億比例。國界只是大略的示意，不代表任何立場。</p><p><b>國名、首都中文譯名</b>：繁體版用臺灣通用的譯名，簡體版用大陸通用的譯名。</p><p><b>語言、鄰國、內陸與否</b>：mledoze/countries 資料集（ODbL 授權）。</p><p><b>經文</b>：和合本。</p><p><b>「福音與教會」短文、福音腳蹤、聖經地理</b>：由本團契編寫，只寫公認的史實；年代不確定的寫「約」，傳統的說法寫「傳統說」。</p><p class="sub">發現錯誤，請告訴帶領的同工，我們會更正。</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ 回到我的</button></div>'}
 function vHelp(){$('ttl').textContent='使用說明';var S=[['🌍 地球','最上面是「今天為這一國禱告」，每天換一個國家。下面有八篇短文，點一篇進去讀。','按「▶ 朗讀這一篇」可以用聽的；按「🎵 背景音樂」可以配上音樂。','讀完按「我讀完這一篇了」，目錄上的號碼會變成綠色的勾。'],
