@@ -26,6 +26,12 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 不要手改 `index.html`、`data/`、`sc/`，改 `tools/index.html` 和 `src/` 以後重跑 `build.py`。
 - 程式一律用 ES5。`tts321.js`、`bgm321.js`、`spk.css` 是各 321 App 共用的模組，不在這裡修改。
 
+## 行蹤地圖（耶穌的服侍、保羅三次宣教）
+
+- 來源 `src/journeys.txt`（繁英同一行，簡體自動轉），由 `tools/journeys_build.py` 產出 `data/journeys.json`。網址 `#/j/jesus`、`#/j/j1`…`j7`、`#/j/paul`、`#/j/p1`…`p3`。
+- 改路線：改「中間經過的點」。`python3 tools/build.py --sea` 會列出海路壓到陸地、陸路走進海裡的路段。
+- `j6`（受難週）用程式畫的耶路撒冷示意圖，城牆是大略位置。
+
 ## 聖經地名
 
 - `src/places/names.txt`：英文識別名對應和合本地名、別名（舊譯名、今名）。`>` 併入另一處，`-` 不收。

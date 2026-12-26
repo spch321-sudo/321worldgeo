@@ -155,6 +155,7 @@ except ImportError:
     print('!! 沒有 opencc，略過簡體版')
 exec(io.open(ROOT + '/tools/en_build.py', encoding='utf-8').read())
 exec(io.open(ROOT + '/tools/places_build.py', encoding='utf-8').read())
+exec(io.open(ROOT + '/tools/journeys_build.py', encoding='utf-8').read())
 print('版本', VER, '地球篇', len(EARTH), '國家', len(C), '福音與教會', len(CH), '福音腳蹤', len(GOS), '聖經地理', len(BIB), '經文', len(VERSES))
 if BAD: print('!! 取不到的出處：', BAD)
 if '--verses' in sys.argv:

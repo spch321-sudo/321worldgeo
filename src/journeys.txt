@@ -1,0 +1,124 @@
+# 行蹤地圖：耶穌一生的服侍、保羅三次宣教。由 tools/journeys_build.py 產出 data/journeys.json
+# ## 代號|組別|顏色|標題|年代|說明|英文標題|英文年代|英文說明|底圖（jer＝耶路撒冷示意圖，空白＝聖經世界）
+# 站：地點代號或「緯度,經度」|中文地名|英文地名|經文|走法（空白陸路、s 海路）|中間經過的點「緯度,經度;…」|標題|說明|英文標題|英文說明
+## j1|jesus|#8e44ad|降生與成長|約主前 6 年到主後 8 年|道成了肉身。神的兒子降生在小城，逃難到埃及，在不起眼的拿撒勒長大。|Birth and Childhood|about 6 BC to AD 8|The Word became flesh. God's Son was born in a small town, fled to Egypt, and grew up in obscure Nazareth.
+nazareth|拿撒勒|Nazareth|路 1:26-38|||天使向馬利亞報信|馬利亞說：「我是主的使女，情願照你的話成就在我身上。」一個順服的人，成了神工作的器皿。|The angel comes to Mary|Mary answered that she was the Lord's servant and gladly accepted his word.
+bethlehem-1|伯利恆|Bethlehem|路 2:1-7||32.2,35.42;31.87,35.40|耶穌降生|約瑟帶著馬利亞回本城報名上冊，客店裡沒有地方，耶穌就生在馬槽裡。路線是當時常走的約旦河谷路，聖經沒有寫明。|Jesus is born|Joseph and Mary went to register. There was no room at the inn, so Jesus was laid in a manger. The road shown is a common route of the time, not one the Bible states.
+jerusalem|耶路撒冷|Jerusalem|路 2:22-38|||獻在聖殿|父母照律法把嬰孩獻給主。西面和亞拿認出祂就是神所預備的救恩。|Presented at the temple|His parents presented him to the Lord. Simeon and Anna recognized God's salvation.
+bethlehem-1|伯利恆|Bethlehem|太 2:1-12|||博士來朝拜|東方的博士跟著星來到，俯伏拜那小孩子，獻上黃金、乳香、沒藥。|The wise men worship|Wise men from the east followed the star, bowed down, and gave gold, frankincense and myrrh.
+30.13,31.31|埃及|Egypt|太 2:13-15||31.45,34.45;31.13,33.8;30.9,32.3|逃往埃及|希律要殺小孩子，約瑟夜間帶著母子逃往埃及。他們住在哪裡，聖經沒有記載；圖上只是示意。|Escape to Egypt|Herod wanted to kill the child, so Joseph fled by night. The Bible does not say where they stayed; the map is only a guide.
+nazareth|拿撒勒|Nazareth|太 2:19-23||30.95,32.6;31.2,33.9;31.7,34.6;32.45,34.95|回到拿撒勒|希律死後，他們回以色列地，因怕猶太的新王，就往加利利去，住在拿撒勒。|Home to Nazareth|After Herod died they returned, avoided Judea because of its new ruler, and settled in Nazareth.
+jerusalem|耶路撒冷|Jerusalem|路 2:41-49||32.5,35.52;31.87,35.47|十二歲上聖殿|耶穌坐在教師中間，一面聽，一面問。祂說：「豈不知我應當以我父的事為念嗎？」|At the temple at twelve|Jesus sat among the teachers, listening and asking. He had to be about his Father's business.
+nazareth|拿撒勒|Nazareth|路 2:51-52|||順從父母，長大成人|耶穌同父母回去，並且順從他們。祂的智慧和身量，並神和人喜愛祂的心，都一齊增長。|Obedient, and growing up|Jesus went home and was obedient to his parents, growing in wisdom, stature, and favor with God and people.
+## j2|jesus|#2471a3|開始服侍|約主後 27–28 年|受洗、受試探、召門徒、行頭一件神蹟。祂先得了父神的喜悅，才開始服侍：先生命，再關係，後事工。|The Ministry Begins|about AD 27–28|Baptism, temptation, the first disciples and the first sign. Jesus received the Father's delight before he began his work.
+nazareth|拿撒勒|Nazareth|可 1:9|||離開家鄉|耶穌約三十歲，從拿撒勒出來，往約旦河去。|Leaving home|About thirty years old, Jesus left Nazareth for the Jordan.
+bethany-2|約旦河|Jordan River|太 3:13-17||32.5,35.52|受約翰的洗|無罪的耶穌謙卑受洗。天開了，聖靈像鴿子降下，父神說：「這是我的愛子，我所喜悅的。」|Baptized by John|The sinless Jesus humbly received baptism. The Spirit came down like a dove, and the Father spoke his delight.
+31.80,35.40|猶大曠野|Wilderness of Judea|太 4:1-11|||受魔鬼試探|耶穌禁食四十晝夜，三次用「經上記著說」得勝。首先的亞當在園子裡失敗，祂在曠野得勝。確切地點不明。|Tempted by the devil|After forty days of fasting, Jesus answered each temptation with Scripture. The exact place is unknown.
+bethany-2|約旦河外|Beyond the Jordan|約 1:35-42|||頭幾個門徒|約翰指著耶穌說：「看哪，這是神的羔羊！」安得烈跟從了祂，又去找哥哥西門。|The first disciples|John pointed to Jesus as the Lamb of God. Andrew followed him and brought his brother Simon.
+cana|迦拿|Cana|約 2:1-11||32.3,35.5;32.65,35.45|水變成酒|在婚筵上行了頭一件神蹟，顯出祂的榮耀，門徒就信祂了。|Water into wine|At a wedding Jesus did his first sign and showed his glory, and his disciples believed.
+capernaum|迦百農|Capernaum|約 2:12|||住了不多幾日|耶穌和母親、弟兄、門徒一同下到迦百農。|A short stay|Jesus went down with his mother, brothers and disciples.
+jerusalem|耶路撒冷|Jerusalem|約 2:13-22||32.5,35.55;31.9,35.48|逾越節潔淨聖殿|耶穌趕出殿裡作買賣的人；夜裡又對尼哥底母講重生的道理。|Cleansing the temple|At Passover Jesus drove out the traders, and at night he told Nicodemus about being born again.
+sychar|敘加（雅各井）|Sychar (Jacob's Well)|約 4:5-14||31.95,35.23|向撒馬利亞婦人談道|耶穌走路困乏，坐在井旁，把活水賜給一個被人看不起的婦人，全城因此有許多人信了祂。|The woman at the well|Tired from the road, Jesus offered living water to an outcast woman, and many in the town believed.
+cana|迦拿|Cana|約 4:46-54|||醫治大臣的兒子|大臣的兒子在迦百農病了。耶穌只說一句話，孩子就好了，全家都信了。|The official's son healed|With one word at Cana, Jesus healed a boy who lay sick in Capernaum.
+jerusalem|耶路撒冷|Jerusalem|約 5:1-9||32.45,35.3;32.0,35.25|畢士大池旁|耶穌醫好病了三十八年的人。這次過節是哪一年，學者看法不同。|At the pool of Bethesda|Jesus healed a man sick for thirty-eight years. Scholars differ on the date of this feast.
+## j3|jesus|#1e8449|在加利利服侍|約主後 28–29 年|耶穌走遍加利利，在各會堂裡教訓人，傳天國的福音，醫治百姓各樣的病症。|Ministry in Galilee|about AD 28–29|Jesus went through all Galilee, teaching in the synagogues, preaching the kingdom, and healing the sick.
+nazareth|拿撒勒|Nazareth|路 4:16-21|||在會堂讀以賽亞書|「主的靈在我身上……」耶穌說，這經今天應驗在你們耳中了。家鄉的人卻趕祂出城。|Reading Isaiah|Jesus said the prophecy of the Lord's anointed was fulfilled that day, but his townspeople drove him out.
+capernaum|迦百農|Capernaum|太 4:18-22||32.80,35.47|呼召四個漁夫|耶穌以迦百農為家，在海邊呼召彼得、安得烈、雅各、約翰：「來跟從我，我要叫你們得人如得魚一樣。」|Calling four fishermen|Jesus made Capernaum his base and called Peter, Andrew, James and John to follow him.
+32.895,35.545|八福山|Mount of Beatitudes|太 5:1-12|||登山寶訓|「虛心的人有福了！因為天國是他們的。」虛心，就是在神面前倒空自己。這座山是傳統的地點。|The Sermon on the Mount|Jesus blessed the poor in spirit and taught the life of the kingdom. The hill shown is the traditional site.
+nain|拿因|Nain|路 7:11-17||32.80,35.46|叫寡婦的兒子復活|主看見那寡婦就憐憫她，對她說：「不要哭！」|A widow's son raised|The Lord had compassion on a widow and gave her dead son back to her.
+32.850,35.530|加利利海邊|Lakeside|可 4:1-9||32.72,35.42|撒種的比喻|耶穌坐在船上向岸上的人講道。好土就是人聽道又領受，並且結實，有三十倍的，有六十倍的，有一百倍的。|The sower|From a boat Jesus taught the crowd on shore. Good soil hears the word, receives it, and bears fruit.
+32.826,35.650|格拉森人的地方|Region of the Gerasenes|可 5:1-20|s||平靜風浪，趕出群鬼|耶穌先在海上斥責風和海，上岸後釋放了被群鬼轄制的人。這裡是加利利海東岸，傳統的地點是庫爾西。|Storm stilled, demons cast out|After calming the sea, Jesus freed a man held by many demons. Kursi, on the east shore, is the traditional site.
+capernaum|迦百農|Capernaum|可 5:21-43|s||睚魯的女兒|患血漏的婦人摸了耶穌的衣裳就痊癒；睚魯十二歲的女兒也從死裡起來。|Jairus's daughter|A sick woman touched his clothes and was healed, and a twelve-year-old girl was raised.
+nazareth|拿撒勒|Nazareth|可 6:1-6||32.84,35.43|再次被家鄉厭棄|耶穌詫異他們不信，就往周圍鄉村教訓人去了，又差遣十二個門徒兩個兩個地出去。|Rejected again|Jesus was amazed at their unbelief. He taught in the villages and sent out the Twelve two by two.
+bethsaida-1|伯賽大|Bethsaida|路 9:10-17||32.78,35.42;32.87,35.53|五餅二魚|約有五千男人吃飽，剩下的零碎裝滿十二籃子。|Five loaves and two fish|About five thousand men ate their fill, with twelve baskets left over.
+gennesaret|革尼撒勒|Gennesaret|太 14:22-36|s|32.84,35.59|在海面上行走|夜裡耶穌走在海上，彼得也下船走去，因看風甚大就害怕，主伸手拉住他。眼目要專注在耶穌身上。|Walking on the water|Jesus came to the disciples on the sea. Peter sank when he looked at the wind, and the Lord took hold of him.
+capernaum|迦百農|Capernaum|約 6:35-40|||我就是生命的糧|耶穌在會堂裡講論生命的糧。許多人退去，彼得說：「主啊，你有永生之道，我們還歸從誰呢？」|The bread of life|Jesus taught in the synagogue that he is the bread of life. Many left, but Peter stayed.
+## j4|jesus|#b9770e|走到外邦與北方|約主後 29 年|耶穌帶門徒離開人群，走到外邦人的地方。在凱撒利亞腓立比，彼得認出祂是基督。|To the North and the Gentiles|about AD 29|Jesus took his disciples away from the crowds into Gentile country. At Caesarea Philippi Peter confessed him as the Christ.
+capernaum|迦百農|Capernaum|可 7:14-23|||從心裡發出來的|耶穌教導：使人污穢的，不是從外面進去的，而是從心裡發出來的。然後祂起身往北去。|What comes from the heart|Jesus taught that what defiles a person comes from within, and then went north.
+tyre|泰爾（推羅）|Tyre|可 7:24-30||33.05,35.40|迦南婦人的信心|外邦婦人說：「主啊，不錯；但是狗在桌子底下也吃孩子們的碎渣兒。」她的女兒就得了釋放。|A Gentile mother's faith|A Gentile woman humbly asked even for crumbs, and her daughter was set free.
+sidon|西頓|Sidon|可 7:31|||繞道北方|耶穌從泰爾境內出來，經過西頓，再往低加坡里去。|Through Sidon|From Tyre Jesus went by way of Sidon toward the Decapolis.
+decapolis|低加坡里|Decapolis|可 7:32-37||33.45,35.65;33.1,35.85|「以法大」，開了吧|耶穌醫好耳聾舌結的人；又使四千人吃飽（太 15:32-38）。低加坡里是一大片地區，圖上只標大略的位置。|“Be opened”|Jesus healed a deaf man and fed four thousand people. The Decapolis was a wide region; the point is approximate.
+magadan|馬加丹|Magadan|太 15:39|s|32.72,35.63;32.77,35.57|坐船過海|耶穌坐船來到馬加丹境界，法利賽人來求祂顯神蹟。|Across the lake|Jesus came by boat to Magadan, where Pharisees demanded a sign.
+bethsaida-1|伯賽大|Bethsaida|可 8:22-26|s||瞎子漸漸看清楚|耶穌兩次按手，那人就樣樣都看得清楚了。|A blind man sees|Jesus laid hands on him twice, and he saw everything clearly.
+caesarea-philippi|凱撒利亞腓立比|Caesarea Philippi|太 16:13-20||33.08,35.62|「你們說我是誰？」|彼得說：「你是基督，是永生神的兒子。」耶穌接著第一次預言受難，又說：要捨己，背起十字架來跟從我。|“Who do you say I am?”|Peter confessed him as the Christ. Jesus then foretold his death and called his followers to deny themselves.
+33.33,35.78|變像的高山|Mount of Transfiguration|太 17:1-8|||登山變像|耶穌的臉面明亮如日頭，父神說：「這是我的愛子，我所喜悅的，你們要聽他！」有人認為是黑門山，傳統說是他泊山。|Transfigured|His face shone like the sun. Some place this on Mount Hermon, while tradition says Mount Tabor.
+capernaum|迦百農|Capernaum|可 9:33-37||33.10,35.68|誰為大？|門徒爭論誰為大，耶穌說：「若有人願意作首先的，他必作眾人末後的，作眾人的用人。」|Who is the greatest?|When the disciples argued, Jesus said the first must be last and servant of all.
+## j5|jesus|#c0392b|定意往耶路撒冷去|約主後 29–30 年|耶穌被接上升的日子將到，祂就定意向耶路撒冷去。路 9:51 以後各段的先後，學者排法不同，這裡是常見的一種。|Set on Going to Jerusalem|about AD 29–30|As his time drew near, Jesus set his face toward Jerusalem. Scholars order these events differently; this is one common arrangement.
+capernaum|迦百農|Capernaum|路 9:51|||離開加利利|耶穌定意向耶路撒冷去，明知前面是十字架。|Leaving Galilee|Jesus set out for Jerusalem, knowing the cross lay ahead.
+32.46,35.28|撒馬利亞的村莊|A Samaritan village|路 9:52-56||32.65,35.42|不被接待|村裡的人不接待祂。門徒要求火從天降下，耶穌卻責備他們，往別的村莊去。村莊的位置不明。|Not welcomed|When a village refused him, Jesus rebuked his disciples' anger and went on. Its location is unknown.
+jerusalem|耶路撒冷|Jerusalem|約 7:37-39||32.0,35.25|住棚節：活水的江河|「人若渴了，可以到我這裡來喝。」又說：「我是世界的光。」|Living water|At the Feast of Booths Jesus invited the thirsty to come to him and drink.
+bethany-1|伯大尼|Bethany|路 10:38-42|||馬大和馬利亞|馬大忙著伺候，馬利亞坐在主腳前聽道。先有關係，後有事工。|Martha and Mary|Martha was busy serving, while Mary sat at the Lord's feet and listened.
+bethany-2|約旦河外|Beyond the Jordan|約 10:40-42||31.83,35.42|修殿節後退到河外|在耶路撒冷有人要拿祂，祂就往約翰起初施洗的地方去，許多人信了祂。|Withdrawing across the Jordan|After opposition in Jerusalem, Jesus went to the place where John had first baptized.
+bethany-1|伯大尼|Bethany|約 11:38-44||31.88,35.44|叫拉撒路復活|「復活在我，生命也在我。」耶穌大聲呼叫：「拉撒路出來！」|Lazarus raised|Jesus, the resurrection and the life, called Lazarus out of the tomb.
+ephraim-2|以法蓮|Ephraim|約 11:54|||退到靠近曠野的城|公會商議要殺耶穌，祂就和門徒住在那裡。|Near the wilderness|When the council planned to kill him, Jesus stayed there with his disciples.
+32.52,35.42|撒馬利亞和加利利的邊界|Border of Samaria and Galilee|路 17:11-19||32.2,35.40|十個長大痲瘋的|十個人都潔淨了，只有一個撒馬利亞人回來歸榮耀與神。|Ten healed|Ten men were cleansed, and only a Samaritan came back to give glory to God.
+32.10,35.60|約旦河東（比利亞）|Perea|可 10:13-22||32.45,35.58|小孩子與少年的官|「凡要承受神國的，若不像小孩子，斷不能進去。」圖上是大略的位置。|Children and the rich man|Jesus said that God's kingdom must be received like a child. The point is approximate.
+jericho-1|耶利哥|Jericho|路 19:1-10|||瞎子與撒該|耶穌醫好瞎子，又住進稅吏撒該家裡：「人子來，為要尋找、拯救失喪的人。」|Zacchaeus|Jesus healed the blind and stayed with a tax collector, for he came to seek and save the lost.
+bethany-1|伯大尼|Bethany|約 12:1-8|||馬利亞獻上香膏|逾越節前六日，馬利亞用極貴的香膏抹耶穌的腳，屋裡就滿了香氣。|Mary's perfume|Six days before Passover Mary poured costly perfume on Jesus' feet.
+## j6|jesus|#8d6e00|受難週|約主後 30 年（一說 33 年）|從伯大尼到十字架。圖是耶路撒冷的示意圖：城牆是當時大略的位置，好幾處是傳統的地點。|Passion Week|about AD 30 (some say 33)|From Bethany to the cross. This is a sketch of Jerusalem: the walls are approximate, and several sites are traditional.|jer
+bethany-1|伯大尼|Bethany|可 11:11|||每晚住宿的地方|這一週，耶穌白天進城，晚上回伯大尼。|Where he stayed|That week Jesus went into the city by day and returned to Bethany at night.
+bethphage|伯法其|Bethphage|太 21:1-11|||星期日：騎驢進京|耶穌作謙和的王，騎著驢駒進城，眾人喊著：「和散那！」|Sunday: riding a donkey|Jesus entered the city as a humble king while crowds shouted Hosanna.
+31.7781,35.2354|聖殿|The temple|可 11:15-18||31.7790,35.2440;31.7796,35.2395|星期一：潔淨聖殿|「我的殿必稱為萬國禱告的殿。」星期二祂又在殿裡教訓人。|Monday: cleansing the temple|Jesus said God's house is a house of prayer for all nations. On Tuesday he taught there again.
+31.7788,35.2448|橄欖山|Mount of Olives|太 24:3-14||31.7800,35.2392|星期二：講論末世|「這天國的福音要傳遍天下，對萬民作見證，然後末期才來到。」|Tuesday: the end times|Jesus said the gospel of the kingdom would be preached in all the world before the end.
+31.7717,35.2290|馬可樓|Upper room|約 13:3-15||31.7765,35.2408;31.7716,35.2372;31.7708,35.2330|星期四：洗腳與最後晚餐|主脫了衣服，拿毛巾束腰，洗門徒的腳，又設立聖餐。這是傳統的地點。|Thursday: the last supper|The Lord washed his disciples' feet and gave them the bread and the cup. Traditional site.
+gethsemane|客西馬尼|Gethsemane|太 26:36-46||31.7702,35.2335;31.7712,35.2378;31.7760,35.2392|星期四夜：禱告到汗如血點|「不要照我的意思，只要照你的意思。」十字架的得勝，先在這裡得著。|Thursday night: prayer|“Not as I will.” Jesus surrendered to the Father's will, and was then arrested.
+31.7713,35.2317|大祭司的院子|High priest's house|太 26:57-68||31.7750,35.2388;31.7708,35.2368|夜間受審|耶穌在該亞法面前受審，彼得在院子裡三次不認主。這是傳統的地點。|Tried at night|Jesus stood before Caiaphas while Peter denied him three times. Traditional site.
+31.7762,35.2281|彼拉多的衙門|Pilate's headquarters|約 18:28-38|||星期五清早：彼拉多審問|「我的國不屬這世界。」許多學者認為衙門在希律王宮，傳統則說在安東尼堡。|Friday morning: before Pilate|Jesus said his kingdom is not of this world. Many scholars place this at Herod's palace; tradition says the Antonia fortress.
+31.7766,35.2322|希律安提帕|Herod Antipas|路 23:6-12|||送到希律面前|耶穌一言不答。希律藐視祂，又把祂送回彼拉多那裡。位置是推測的。|Sent to Herod|Jesus gave no answer. Herod mocked him and sent him back. The location is a guess.
+31.7762,35.2281|彼拉多的衙門|Pilate's headquarters|約 19:13-16|||判釘十字架|彼拉多查不出祂有什麼罪，卻把祂交給人釘十字架。|Condemned|Pilate found no guilt in him, yet handed him over to be crucified.
+31.7784,35.2297|各各他|Golgotha|約 19:17-30|||星期五：釘十字架|「成了！」耶穌替我們的罪死，就葬在附近園子的新墳墓裡。傳統的地點在今天的聖墓教堂。|Friday: the cross|“It is finished.” Jesus died for our sins and was buried in a new tomb nearby. The traditional site is the Church of the Holy Sepulchre.
+## j7|jesus|#d35400|復活、顯現、升天|同一年，四十天之久|祂不在這裡，照祂所說的，已經復活了。耶穌向門徒顯現四十天，然後升天，把大使命交給我們。|Risen and Ascended|the same year, over forty days|He is not here; he has risen. Jesus appeared to his disciples for forty days, gave the great commission, and ascended.
+jerusalem|耶路撒冷|Jerusalem|約 20:11-18|||七日的頭一日：空墳墓|耶穌叫了一聲「馬利亞」，她就認出復活的主。|The empty tomb|Jesus spoke Mary's name, and she knew the risen Lord.
+emmaus|以馬忤斯|Emmaus|路 24:13-35|||路上講解聖經|兩個門徒的心火熱起來，擘餅的時候認出了祂。村子的確切位置有幾種說法。|On the road|Two disciples' hearts burned as he opened the Scriptures. Several sites are proposed for the village.
+jerusalem|耶路撒冷|Jerusalem|約 20:19-29|||「願你們平安」|耶穌站在關著門的屋子當中；八日後又向多馬顯現，多馬說：「我的主！我的神！」|“Peace be with you”|Jesus came to the disciples behind locked doors, and eight days later Thomas confessed him as Lord and God.
+32.868,35.555|加利利海邊|Sea of Galilee|約 21:1-17||32.0,35.40;32.5,35.52|「你愛我嗎？」|主為打魚的門徒預備早飯，三次問彼得：「你愛我嗎？」又託付他餵養主的羊。|“Do you love me?”|The Lord made breakfast for his disciples, restored Peter, and told him to feed his sheep.
+32.80,35.42|加利利的山|A mountain in Galilee|太 28:16-20|||大使命|「所以，你們要去，使萬民作我的門徒……我就常與你們同在，直到世界的末了。」是哪一座山，聖經沒有說。|The great commission|Jesus sent his disciples to all nations and promised to be with them always. The mountain is not named.
+31.779,35.250|橄欖山|Mount of Olives|徒 1:6-11||32.4,35.45;31.95,35.42|升天|「你們就必得著能力……直到地極，作我的見證。」祂怎樣往天上去，還要怎樣來。|The ascension|Jesus promised the Spirit's power for witness to the ends of the earth. He will come back in the same way.
+## p1|paul|#c0392b|第一次宣教行程|約主後 46–48 年|安提阿教會禁食禱告，聖靈說：「要為我分派巴拿巴和掃羅。」同工：巴拿巴、稱呼馬可的約翰。|First Missionary Journey|about AD 46–48|As the church in Antioch fasted and prayed, the Spirit set apart Barnabas and Saul. John Mark went with them.
+antioch-1|安提阿（敘利亞）|Antioch in Syria|徒 13:1-3|||聖靈差遣|他們禁食禱告，按手在二人頭上，就打發他們去了。|Sent by the Spirit|The church fasted, prayed, laid hands on them and sent them off.
+seleucia|西流基|Seleucia|徒 13:4|||從海港出發|從這裡坐船往塞浦路斯去，那是巴拿巴的家鄉。|Setting sail|From this port they sailed to Cyprus, Barnabas's homeland.
+salamis|撒拉米|Salamis|徒 13:5|s|35.45,34.75|在會堂傳講神的道|先在猶太人各會堂傳講。|In the synagogues|They proclaimed God's word in the Jewish synagogues.
+paphos|帕弗|Paphos|徒 13:6-12||34.95,33.60;34.72,33.05|方伯士求保羅信主|行法術的以呂馬敵擋真道，眼睛就昏蒙。方伯看見所作的事，很希奇主的道，就信了。|The proconsul believes|The sorcerer Elymas was struck blind, and Sergius Paulus believed.
+perga|別加|Perga|徒 13:13|s|35.15,32.0;36.4,30.95|馬可離開|約翰（馬可）離開他們，回耶路撒冷去。後來保羅卻說，他在傳道的事上與我有益處。|Mark leaves|John Mark went home to Jerusalem, though Paul later called him useful.
+antioch-2|安提阿（彼西底）|Antioch of Pisidia|徒 13:14-49|||福音轉向外邦人|保羅在會堂講道，下一個安息日，全城的人幾乎都來聽。|Turning to the Gentiles|Paul preached in the synagogue, and almost the whole city came the next Sabbath.
+iconium|以哥念|Iconium|徒 14:1-6|||許多人信，也有人攻擊|二人在那裡住了多日，倚靠主放膽講道。|Belief and opposition|They stayed a long time and spoke boldly for the Lord.
+lystra|路司得|Lystra|徒 14:8-20|||被當作神，又被石頭打|保羅醫好瘸腿的人，眾人要獻祭給他們，保羅趕快攔阻：「我們也是人！」後來他被石頭打，起來又走進城去。|Worshiped, then stoned|Paul refused the crowd's worship, was stoned, and got up and went back into the city.
+derbe|特庇|Derbe|徒 14:20-21|||最遠的一站|傳了福音，使好些人作門徒。|The farthest point|They preached and made many disciples.
+antioch-2|安提阿（彼西底）|Antioch of Pisidia|徒 14:21-23||37.56,32.45;37.78,32.40|原路回去，堅固門徒|他們不抄近路回家，反而回到逼迫過他們的路司得、以哥念、安提阿，在各教會選立長老。|Back the same way|They went back through Lystra and Iconium, strengthening the disciples and appointing elders.
+attalia|亞大利|Attalia|徒 14:25||37.6,31.05;36.97,30.95|再經別加，坐船回程|在別加講了道，就下亞大利去。|By way of Perga|They preached in Perga and went down to the port.
+antioch-1|安提阿（敘利亞）|Antioch in Syria|徒 14:26-28|s|36.3,31.1;35.72,32.8;35.95,34.6;36.05,35.75|述說神所行的一切事|聚集會眾，述說神藉他們所行的一切事，並神怎樣為外邦人開了信道的門。|Telling what God had done|They reported how God had opened a door of faith to the Gentiles.
+## p2|paul|#1f618d|第二次宣教行程|約主後 49–52 年|耶路撒冷會議以後，保羅同西拉出發，路上又有提摩太和路加加入。福音從亞洲進入歐洲。|Second Missionary Journey|about AD 49–52|After the Jerusalem council Paul set out with Silas. Timothy and Luke joined them, and the gospel entered Europe.
+antioch-1|安提阿（敘利亞）|Antioch in Syria|徒 15:36-41|||保羅與西拉同行|保羅和巴拿巴因馬可起了爭論，就分成兩隊。保羅揀選西拉，走遍敘利亞、基利家，堅固眾教會。|Paul and Silas|After a dispute over Mark, two teams went out. Paul and Silas strengthened the churches of Syria and Cilicia.
+derbe|特庇|Derbe|徒 16:1||36.75,36.18;36.95,35.3;36.913,34.8921;37.3,34.75;37.55,34.1|重訪教會|從基利家越過山口，來到上次所建立的教會。|Visiting the churches|They crossed the mountains to the churches planted on the first journey.
+lystra|路司得|Lystra|徒 16:1-5|||提摩太加入|眾弟兄都稱讚提摩太。保羅得著他，後來稱他為在主裡面的真兒子。|Timothy joins|The believers spoke well of Timothy, who became like a son to Paul.
+phrygia|弗呂家、加拉太一帶|Phrygia and Galatia|徒 16:6||37.8722,32.4923;38.3061,31.1892|聖靈禁止往亞細亞|他們有計畫，聖靈卻不許。讓聖靈引導，有時是從一扇關上的門開始。圖上是大略的位置。|The Spirit says no|The Spirit kept them from preaching in Asia. The point is approximate.
+troas|特羅亞|Troas|徒 16:8-10||39.7,29.2;39.85,27.6|馬其頓的異象|夜間有一個馬其頓人求他說：「請你過到馬其頓來幫助我們。」|The Macedonian vision|In the night a man of Macedonia begged Paul to come over and help.
+samothrace|撒摩特喇|Samothrace|徒 16:11|s|39.85,25.75;40.2,25.5|一直行船|順風，一天就到了島上。|A straight course|With a good wind they sailed straight to the island.
+neapolis|尼亞坡里|Neapolis|徒 16:11|s|40.80,25.05;40.86,24.7|踏上歐洲|第二天到了馬其頓的海港。|Landing in Europe|The next day they reached the port of Macedonia.
+philippi|腓立比|Philippi|徒 16:12-34|||監牢裡唱詩|呂底亞一家信主。保羅和西拉被打下監，半夜禱告唱詩，禁卒全家也信了神。|Singing in prison|Lydia believed. Beaten and jailed, Paul and Silas sang at midnight, and the jailer's household came to faith.
+thessalonica|帖撒羅尼迦|Thessalonica|徒 17:1-9||40.8202,23.8472;40.6237,23.4697|經過暗妃坡里、亞波羅尼亞|保羅一連三個安息日本著聖經與人辯論，那攪亂天下的也到這裡來了。|By Amphipolis and Apollonia|For three Sabbaths Paul reasoned from the Scriptures, until a mob drove them out.
+berea|庇哩亞|Berea|徒 17:10-14|||天天考查聖經|這地方的人甘心領受這道，天天考查聖經，要曉得這道是與不是。|Searching the Scriptures|The Bereans received the word eagerly and tested it by Scripture every day.
+athens|雅典|Athens|徒 17:15-34|s|40.35,22.70;39.9,23.05;39.30,23.75;38.7,24.35;38.07,24.66;37.70,24.20;37.58,24.0;37.75,23.70|亞略巴古講道|保羅向哲學家介紹他們「未識之神」：我們生活、動作、存留，都在乎祂。|At the Areopagus|Paul told the philosophers about the God they called unknown.
+corinth|哥林多|Corinth|徒 18:1-11||38.0,23.35|住了一年零六個月|和亞居拉、百基拉一同織帳棚。主在異象中說：「不要怕，只管講，不要閉口。」|Eighteen months|Paul made tents with Aquila and Priscilla. The Lord told him not to be afraid but to keep speaking.
+cenchreae|堅革哩|Cenchreae|徒 18:18|||剪髮還願|保羅在這海港剪了頭髮，然後坐船。|A vow|Paul had his hair cut here because of a vow, then sailed.
+ephesus|以弗所|Ephesus|徒 18:19-21|s|37.65,23.45;37.52,24.0;37.58,24.65;37.72,25.3;37.80,26.55|短暫停留|「神若許我，我還要回到你們這裡。」把亞居拉夫婦留在那裡。|A short stop|Paul promised to return if God willed, and left Aquila and Priscilla there.
+caesarea|凱撒利亞|Caesarea|徒 18:22|s|37.80,27.10;37.45,26.95;36.75,26.95;36.25,27.45;35.85,28.4;34.2,31.8;33.0,34.0|在凱撒利亞下船|從這裡上去問教會安，一般認為是上耶路撒冷去。|Landing at Caesarea|From here he went up to greet the church, usually understood as Jerusalem.
+jerusalem|耶路撒冷|Jerusalem|徒 18:22|||問教會安|不忘記與母會的關係。經文沒有寫出城名。|Greeting the church|Paul kept his bond with the mother church. The verse does not name the city.
+antioch-1|安提阿（敘利亞）|Antioch in Syria|徒 18:22||32.2,35.25;32.95,35.2;33.9,35.58;35.0,35.98|回到差派的教會|行程從教會出發，也回到教會。|Back to the sending church|The journey ended with the church that had sent him.
+## p3|paul|#117a65|第三次宣教行程|約主後 53–57 年|這次的重心在以弗所，約三年之久，神的道傳遍亞細亞。回程時，保羅知道前面有捆鎖與患難等待他。|Third Missionary Journey|about AD 53–57|Its center was Ephesus, for about three years, and the word spread through Asia. On the way back Paul knew that chains awaited him.
+antioch-1|安提阿（敘利亞）|Antioch in Syria|徒 18:23|||再次出發|住了些日子，又離開那裡。|Setting out again|After some time in Antioch Paul set out once more.
+phrygia|加拉太、弗呂家|Galatia and Phrygia|徒 18:23||36.75,36.18;36.95,35.3;36.913,34.8921;37.3,34.75;37.55,34.1;37.3486,33.3615;37.6017,32.3384;37.8722,32.4923;38.3061,31.1892|堅固眾門徒|挨次經過各地方，堅固從前所結的果子。圖上是大略的位置。|Strengthening the disciples|Paul went from place to place strengthening the believers. The point is approximate.
+ephesus|以弗所|Ephesus|徒 19:8-20||38.7,29.6;38.25,28.4|推喇奴學房，兩年之久|天天辯論，叫一切住在亞細亞的，都聽見主的道。後來銀匠底米丟聚眾鬧事。|The hall of Tyrannus|Paul taught daily for two years, and all Asia heard the word, until the silversmiths rioted.
+troas|特羅亞|Troas|林後 2:12-13||38.42,27.15;39.12,27.18;39.55,26.95|主給開了門|保羅在這裡沒有遇見提多，心裡不安，就往馬其頓去。|An open door|Paul found an open door but no Titus, so he went on to Macedonia.
+philippi|腓立比（馬其頓）|Philippi (Macedonia)|徒 20:1-2|s|39.85,25.75;40.35,25.25;40.86,24.7;40.935,24.415|走遍那一帶地方|用許多話勸勉門徒；哥林多後書大約在馬其頓寫成。|Through Macedonia|Paul encouraged the believers. He probably wrote 2 Corinthians in Macedonia.
+corinth|哥林多（希臘）|Corinth (Greece)|徒 20:2-3||40.72,23.6;40.6378,22.9458;40.45,22.25;39.65,22.4;38.8,22.55;38.35,23.3;38.05,23.35|住了三個月|一般認為羅馬書就在這時寫成。因猶太人設計害他，就改走陸路，從馬其頓回去。|Three months|Romans was probably written here. Because of a plot, Paul went back by way of Macedonia.
+philippi|腓立比|Philippi|徒 20:3-6||38.15,23.45;38.65,22.75;39.55,22.55;40.35,22.45;40.70,23.0;40.8202,23.8472|過了除酵節|路加又與他同行。|After the Feast|Luke joined Paul again.
+troas|特羅亞|Troas|徒 20:6-12|s|40.935,24.415;40.75,25.1;40.0,25.6|猶推古墜樓|保羅講到半夜，少年人從三層樓掉下去，神使他活了。|Eutychus|Paul preached until midnight. A young man fell from a window and was restored to life.
+assos|亞朔|Assos|徒 20:13|||保羅獨自步行|同伴坐船先走，保羅自己從陸路走到這裡會合。|Paul walks alone|His companions sailed ahead while Paul went by land.
+miletus|米利都|Miletus|徒 20:17-38|s|39.30,26.42;39.1105,26.60;38.75,26.45;38.40,26.20;37.95,26.45;37.70,26.98|與以弗所長老話別|船經過米推利尼、基阿、撒摩。保羅說：「我卻不以性命為念……只要行完我的路程，成就我從主耶穌所領受的職事。」|Farewell to the elders|After Mitylene, Chios and Samos, Paul told the elders he did not count his life dear if only he could finish his course.
+rhodes-1|羅底|Rhodes|徒 21:1|s|37.20,27.05;36.88,27.20;36.62,27.65|經過哥士|一直行到哥士，第二天到了羅底。|By way of Cos|They sailed straight to Cos and the next day to Rhodes.
+patara|帕大喇|Patara|徒 21:1-2|s||換船|遇見一隻船要往腓尼基去，就上船起行。|Changing ships|They found a ship crossing to Phoenicia.
+tyre|泰爾（推羅）|Tyre|徒 21:3-6|s|35.6,30.2;34.4,32.2|海灘上跪下禱告|同住七天，信徒帶著妻子兒女送到城外，一同跪在岸上禱告。|Praying on the beach|After seven days whole families walked them to the shore and knelt to pray.
+ptolemais|多利買|Ptolemais|徒 21:7|s|33.1,35.03|與弟兄同住一天|問那裡的弟兄安。|One day with believers|They greeted the believers and stayed a day.
+caesarea|凱撒利亞|Caesarea|徒 21:8-14|||「願主的旨意成就」|住在傳福音的腓利家裡。亞迦布預言保羅要被捆綁，保羅說：我為主耶穌的名，就是死也是願意的。|“The Lord's will be done”|Staying with Philip, Paul heard that he would be bound, yet he was ready even to die for Jesus' name.
+jerusalem|耶路撒冷|Jerusalem|徒 21:15-17|||弟兄歡歡喜喜地接待|三次宣教行程到此結束。後來保羅在聖殿被捉拿，帶著鎖鍊往羅馬去作見證。|Journey's end|The believers welcomed him gladly. Paul was later arrested here and went to Rome in chains as a witness.

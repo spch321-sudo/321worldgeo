@@ -172,3 +172,15 @@ esc(p.e)+(p.o?'　'+esc(p.o):'')
 </b><i>'+esc(p.e)+'</i><small>
 ====
 </b><small>
+@@@@
+'<p class="sub">第 '+(i+1)+' 站／共 '+n+' 站　'+
+====
+'<p class="sub">Stop '+(i+1)+' of '+n+' · '+
+@@@@
+(j.g==='jesus'?'耶穌':'保羅')+'：'+
+====
+(j.g==='jesus'?'Jesus':'Paul')+': '+
+@@@@
+t.charCodeAt(i)>255?1:.56
+====
+t.charCodeAt(i)>255?1:.58

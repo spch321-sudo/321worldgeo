@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321 World Geography">
 <meta property="og:image" content="../img/cover-en.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.0.202612260936">
+<link rel="stylesheet" href="../spk.css?v=1.0.202612262116">
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#1d2433;--sub:#667085;--line:#dbe3ef;--navy:#0b2a66;--gold:#c58a00;--sea:#cfe6f7;--land:#e9e3d2;--fs:19px;
 --spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0b2a66;--spk-bar-on:#ffd35c;--spk-now:#ffe9a8;--spk-bar-z:55;--spk-bar-gap-right:60px}
@@ -101,6 +101,18 @@ body.dark .mapw path.lk{stroke:#35547c}body.dark .mapw path.rv{stroke:#3f6ea6}
 .mapw text{fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px;vector-effect:non-scaling-stroke;stroke-linejoin:round;text-anchor:middle;pointer-events:none;font-weight:600}
 .mapw text.me{fill:#c21;font-weight:800}body.dark .mapw text.me{fill:#ffb08a}
 .mapw .nb{fill:#4a6fa5;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}
+.mapw .jl{fill:none;stroke-width:3px;stroke-linejoin:round;stroke-linecap:round;opacity:.9}.mapw .jl.sea{stroke-dasharray:7 5}
+.mapw .jl.off,.mapw .jg.off{opacity:.18}.mapw .jl.on{stroke-width:5px;opacity:1}
+.mapw .jg path{stroke:none}.mapw .jg rect{stroke:#fff;stroke-width:1.5px;vector-effect:non-scaling-stroke}.mapw .jg .n{fill:#fff;stroke:none;font-weight:700}
+.mapw .jg.on rect{fill:#ffb300;stroke:#111}.mapw .jg.on .n{fill:#111}.mapw .jg.on .lb{fill:#c21;font-weight:800}body.dark .mapw .jg.on .lb{fill:#ffb08a}
+.mapw .jw{fill:#fffaf0;stroke:#8a6d3b;stroke-width:2.5px}.mapw .jt{fill:#f0dfae;stroke:#8a6d3b;stroke-width:1.5px}.mapw .jo{fill:#cfdcb4;stroke:none}.mapw .jv{fill:none;stroke:#8fbbdc;stroke-width:3px}.mapw .js{fill:#6b5a36;font-weight:500}
+body.dark .mapw .jw{fill:#3a3f52}body.dark .mapw .jt{fill:#57502f}body.dark .mapw .jo{fill:#2f4032}body.dark .mapw .js{fill:#cbb98c}
+.jmb{position:static;flex-direction:row;align-items:center;margin:8px 0}.jmb button{flex:0 0 44px;background:var(--card);color:var(--ink)}
+.jst{border-left:6px solid var(--gold)}.jst p{margin:6px 0}
+.jnv{display:flex;gap:8px}.jnv button{flex:1}.jnv button[disabled]{opacity:.35}
+.st{background:var(--card);border-radius:12px;padding:10px 12px;margin:10px 0;box-shadow:0 1px 3px rgba(0,0,0,.08);position:relative}
+.st>i{position:absolute;left:-34px;top:10px;width:30px;height:30px;line-height:30px;border-radius:50%;color:#fff;text-align:center;font-size:14px;font-weight:700;font-style:normal}
+.st.on{outline:3px solid #ffb300}.st p{margin:4px 0!important}.st .acts{margin:8px 0 0}.st .btn{min-height:42px;padding:6px 12px}
 #bgo button:before{display:none}
 .ix{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:8px 0}
 .ix button{border:2px solid var(--line);background:var(--card);border-radius:10px;min-height:48px;padding:2px 4px;font-size:1em}
@@ -135,10 +147,10 @@ body.dark .mapw path.lk{stroke:#35547c}body.dark .mapw path.rv{stroke:#3f6ea6}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.0.202612260936"></script>
-<script src="../bgm321.js?v=1.0.202612260936"></script>
+<script src="../tts321.js?v=1.0.202612262116"></script>
+<script src="../bgm321.js?v=1.0.202612262116"></script>
 <script>
-var APPVER='1.0.202612260936',LANG='en',KEY='wg321';
+var APPVER='1.0.202612262116',LANG='en',KEY='wg321';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',hist:'https://spch321-sudo.github.io/321worldhistory/',bible:'https://spch321-sudo.github.io/bible/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},PL=null,PI={},HM=null,cur='earth',arg='',app;
 function $(i){return document.getElementById(i)}
@@ -157,8 +169,8 @@ function num(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,','
 function popTxt(n){if(n>=1e9)return (Math.round(n/1e7)/100)+' billion';if(n>=1e6)return (Math.round(n/1e5)/10)+' million';return num(n)}
 function go(t,a){stopSpeak();location.hash='#/'+t+(a!=null?'/'+a:'')}
 function route(){shut();var h=(location.hash||'#/earth').replace(/^#\//,'').split('/');cur=h[0]||'earth';arg=h[1]||'';
- var tab={ch:'earth',c:'world',quiz:'world',p:'bible'}[cur]||cur,b=$('nav').getElementsByTagName('button'),i;for(i=0;i<b.length;i++)b[i].className=b[i].getAttribute('data-t')===tab?'on':'';
- ({earth:vEarth,ch:vCh,world:vWorld,c:vCountry,gospel:vGospel,bible:vBible,p:vPlace,me:vMe,quiz:vQuiz,src:vSrc,help:vHelp}[cur]||vEarth)();
+ var tab={ch:'earth',c:'world',quiz:'world',p:'bible',j:'bible'}[cur]||cur,b=$('nav').getElementsByTagName('button'),i;for(i=0;i<b.length;i++)b[i].className=b[i].getAttribute('data-t')===tab?'on':'';
+ ({earth:vEarth,ch:vCh,world:vWorld,c:vCountry,gospel:vGospel,bible:vBible,p:vPlace,j:vJour,me:vMe,quiz:vQuiz,src:vSrc,help:vHelp}[cur]||vEarth)();
  if((cur!=='world'&&cur!=='bible')||!route.keep)window.scrollTo(0,0);route.keep=0;
  if(cur==='bible'&&BM.y&&BM.back){window.scrollTo(0,BM.y)}BM.back=0}
 window.addEventListener('hashchange',route);
@@ -187,12 +199,13 @@ function mapHTML(id,vb,o){o=o||{};var h='<div class="mapw"><svg id="'+id+'" view
  if(o.near)for(i=0;i<o.near.length;i++)h+='<circle class="nb" cx="'+o.near[i].x[0]+'" cy="'+o.near[i].x[1]+'" r="2" data-m="'+i+'"/><text data-x="'+o.near[i].x[1]+'" x="'+o.near[i].x[0]+'">'+esc(o.near[i].n)+'</text>';
  if(o.pin)h+='<circle class="mk on" cx="'+o.pin[0]+'" cy="'+o.pin[1]+'" r="3"/>'+(o.pinName?'<text class="me" data-x="'+o.pin[1]+'" x="'+o.pin[0]+'">'+esc(o.pinName)+'</text>':'');
  h+='</svg>'+(o.zoom===false?'':'<div class="mapb"><button onclick="mapZoom(\''+id+'\',.6)" aria-label="Zoom in">＋</button><button onclick="mapZoom(\''+id+'\',1.67)" aria-label="Zoom out">－</button><button onclick="mapSet(\''+id+'\',MV[\''+id+'\'].home)" aria-label="Reset the map">⟲</button></div>')+'</div>';return h}
+function jScale(s,w){var g=s.querySelectorAll('.jg'),k=+(s.getAttribute('data-k')||1),i;for(i=0;i<g.length;i++)g[i].setAttribute('transform','translate('+g[i].getAttribute('data-x')+' '+g[i].getAttribute('data-y')+') scale('+w*k/1000+')'+(g[i].getAttribute('data-r')?' rotate('+g[i].getAttribute('data-r')+')':''))}
 function mapSet(id,vb){var s=$(id),v=MV[id];if(!s||!v)return;var L=v.lim,w=Math.max(v.min,Math.min(L[2]-L[0],vb[2])),hh=w*v.ar,x=Math.max(L[0],Math.min(L[2]-w,vb[0])),y=Math.max(L[1],Math.min(L[3]-hh,vb[1]));if(hh>L[3]-L[1]){y=(L[1]+L[3]-hh)/2}
- v.vb=[x,y,w,hh];s.setAttribute('viewBox',x+' '+y+' '+w+' '+hh);s.setAttribute('class',w<v.home[2]-1?'z':'');
- var cs=s.getElementsByTagName('circle'),i,r=w*0.011;for(i=0;i<cs.length;i++)cs[i].setAttribute('r',cs[i].getAttribute('class').indexOf('mk')>=0?r*1.25:r);
- cs=s.getElementsByTagName('text');for(i=0;i<cs.length;i++){cs[i].setAttribute('font-size',w*0.04);cs[i].setAttribute('y',+cs[i].getAttribute('data-x')-w*0.022)}}
+ v.vb=[x,y,w,hh];jScale(s,w);s.setAttribute('viewBox',x+' '+y+' '+w+' '+hh);s.setAttribute('class',w<v.home[2]-1?'z':'');
+ var cs=s.querySelectorAll('circle:not(.jd)'),i,r=w*0.011;for(i=0;i<cs.length;i++)cs[i].setAttribute('r',cs[i].getAttribute('class').indexOf('mk')>=0?r*1.25:r);
+ cs=s.querySelectorAll('text[data-x]');for(i=0;i<cs.length;i++){cs[i].setAttribute('font-size',w*0.04);cs[i].setAttribute('y',+cs[i].getAttribute('data-x')-w*0.022)}}
 function mapZoom(id,f,cx,cy){var v=MV[id].vb;if(cx==null){cx=v[0]+v[2]/2;cy=v[1]+v[3]/2}var w=v[2]*f;w=Math.max(MV[id].min,Math.min(MV[id].lim[2]-MV[id].lim[0],w));f=w/v[2];mapSet(id,[cx-(cx-v[0])*f,cy-(cy-v[1])*f,w,0])}
-function mapBind(id,vb,onTap,holy){var s=$(id);if(!s)return;MV[id]={home:vb.slice(),vb:vb.slice(),ar:vb[3]/vb[2],lim:holy?[467,117,708,222]:[0,0,1000,417],min:holy?1:18};mapSet(id,vb);
+function mapBind(id,vb,onTap,holy){var s=$(id);if(!s)return;MV[id]={home:vb.slice(),vb:vb.slice(),ar:vb[3]/vb[2],lim:holy===2?JLIM:holy?[467,117,708,222]:[0,0,1000,417],min:holy===2?.03:holy?1:18};mapSet(id,vb);
  var st=null,moved=0;
  function pt(t){var r=s.getBoundingClientRect(),v=MV[id].vb;return [v[0]+(t.clientX-r.left)/r.width*v[2],v[1]+(t.clientY-r.top)/r.height*v[3]]}
  function dist(a,b){var dx=a.clientX-b.clientX,dy=a.clientY-b.clientY;return Math.sqrt(dx*dx+dy*dy)}
@@ -205,7 +218,7 @@ function mapBind(id,vb,onTap,holy){var s=$(id);if(!s)return;MV[id]={home:vb.slic
  window.addEventListener('mousemove',function(e){if(!md||!$(id))return;var r=s.getBoundingClientRect(),dx=e.clientX-md.x,dy=e.clientY-md.y;if(Math.abs(dx)+Math.abs(dy)>5){moved=1;mapSet(id,[md.v[0]-dx/r.width*md.v[2],md.v[1]-dy/r.height*md.v[3],md.v[2],0])}});
  window.addEventListener('mouseup',function(){md=null});
  s.addEventListener('wheel',function(e){e.preventDefault();var p=pt(e);mapZoom(id,e.deltaY>0?1.25:.8,p[0],p[1])},{passive:false});
- s.addEventListener('click',function(e){if(moved){moved=0;return}var t=e.target;if(onTap)onTap(t.getAttribute('data-c'),t.getAttribute('data-m'))})}
+ s.addEventListener('click',function(e){if(moved){moved=0;return}var t=e.target;var m=t.getAttribute('data-m');if(m==null&&t.parentNode&&t.parentNode.getAttribute)m=t.parentNode.getAttribute('data-m');if(onTap)onTap(t.getAttribute('data-c'),m)})}
 function boxOf(list,pad,minw){var x0=1e9,y0=1e9,x1=-1e9,y1=-1e9,i;for(i=0;i<list.length;i++){x0=Math.min(x0,list[i][0]);x1=Math.max(x1,list[i][0]);y0=Math.min(y0,list[i][1]);y1=Math.max(y1,list[i][1])}
  var w=Math.max(minw||40,(x1-x0)+pad*2,((y1-y0)+pad*2)/0.5),cx=(x0+x1)/2,cy=(y0+y1)/2;return [cx-w/2,cy-w*0.25,w,w*0.5]}
 
@@ -319,7 +332,7 @@ function vBible(){$('ttl').textContent='Bible Lands';if(BM.keep){BM.keep=0;BM.ba
  if(!PL||!HM){app.innerHTML='<div class="card"><p class="sub">Loading Bible places…</p></div>';needP.fail=function(){if(cur==='bible')app.innerHTML='<div class="card"><p>The place data did not load.</p><div class="acts"><button class="btn g" onclick="vBible()">Try again</button></div></div>'};needP(function(){if(cur==='bible')vBible()});return}
  var by=[['i','A–Z'],['b','By book'],['t','By type'],['c','By country today']];
  var h='<div class="card"><h3>Find a Bible Place</h3><p class="sub">'+PL.length+' places in the Bible: where they are, what happened there, and which verses speak of them.</p><input class="srch" id="bq" type="search" autocomplete="off" placeholder="Ancient or modern name" value="'+esc(BM.q)+'" oninput="bType(this.value)"><div class="acts" id="bqx" style="margin-bottom:0"><button class="btn o" onclick="BM.q=\'\';vBible()">✕ Clear search</button></div></div>';
- h+='<div id="bix"><div class="chips">'+by.map(function(b){return '<button class="chip'+(BM.by===b[0]?' on':'')+'" onclick="bBy(\''+b[0]+'\')">'+b[1]+'</button>'}).join('')+'</div>'+ixHTML()+'</div><div id="bmw"></div><div id="bl"></div>';
+ h+=jEntry()+'<div id="bix"><div class="chips">'+by.map(function(b){return '<button class="chip'+(BM.by===b[0]?' on':'')+'" onclick="bBy(\''+b[0]+'\')">'+b[1]+'</button>'}).join('')+'</div>'+ixHTML()+'</div><div id="bmw"></div><div id="bl"></div>';
  app.innerHTML=h;bList();if(BM.back)window.scrollTo(0,BM.y||0)}
 function bsel(i,fromList){var B=TX.bible,s=$('bm'),ms=s.querySelectorAll('.mk'),j;for(j=0;j<ms.length;j++)ms[j].setAttribute('class','mk'+(j===i?' on':''));
  for(j=0;j<B.length;j++)$('b'+j).className=j===i?'on':'';
@@ -338,11 +351,12 @@ function vPlace(){if(!PL||!HM){app.innerHTML='<div class="card"><p class="sub">L
   all.filter(function(a){return a.x[0]>vb[0]+w*.08&&a.x[0]<vb[0]+w*.8&&a.x[1]>vb[1]+w*.06&&a.x[1]<vb[1]+w*.56}).sort(function(a,b){return b.z-a.z}).forEach(function(a){if(near.length>6)return;var ok=!(Math.abs(a.x[0]-p.x[0])<w*.24&&Math.abs(a.x[1]-p.x[1])<w*.08),j;for(j=0;j<near.length&&ok;j++)if(Math.abs(a.x[0]-near[j].x[0])<w*.24&&Math.abs(a.x[1]-near[j].x[1])<w*.08)ok=false;if(ok)near.push(a)});
   h+=mapHTML('pm',vb,{holy:1,pin:p.x,pinName:p.n,near:near});all.sort(function(a,b){return d(a)-d(b)})}
  h+='<div class="card"><h3>Where It Is Today</h3>'+(p.c&&CI[p.c]?'<p>'+CI[p.c].f+' <b>'+esc(CI[p.c].n)+'</b></p>':'')+(p.m?'<p>Site today: '+esc(p.m)+'</p>':'')+'<p class="sub">'+QL[p.q]+'</p><div class="acts">'+(p.c&&CI[p.c]?'<button class="btn o" onclick="go(\'c\',\''+p.c+'\')">About this country ›</button>':'')+(p.l?'<a class="btn o" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+p.l[0]+'%2C'+p.l[1]+'">Open in Google Maps ›</a>':'')+'</div></div>';
- h+='<div class="card"><h3>Related Verses ('+p.z+')</h3><p class="sub">Tap a reference to read the verse.</p><div id="rfs" class="rfs">'+rfHTML(p,24)+'</div></div>';
+ h+='<div id="pj"></div><div class="card"><h3>Related Verses ('+p.z+')</h3><p class="sub">Tap a reference to read the verse.</p><div id="rfs" class="rfs">'+rfHTML(p,24)+'</div></div>';
  if(p.x&&all.length)h+='<div class="card"><h3>Bible Places Nearby</h3><div class="chips">'+all.slice(0,8).map(function(a){return '<button class="chip" onclick="go(\'p\',\''+a.k+'\')">'+esc(a.n)+' · '+Math.max(1,Math.round(d(a)))+' km</button>'}).join('')+'</div></div>';
  var same=PL.filter(function(a){return a!==p&&a.n===p.n});if(same.length)h+='<div class="card"><h3>Other Places with This Name</h3><div class="pl">'+same.map(pBtn).join('')+'</div></div>';
  h+='<div class="acts"><button class="btn o" onclick="go(\'bible\')">‹ Back to place search</button></div>';
- app.innerHTML=h;if(p.x)mapBind('pm',vb,function(c,m){if(m!=null)go('p',near[+m].k)},1)}
+ app.innerHTML=h;if(p.x)mapBind('pm',vb,function(c,m){if(m!=null)go('p',near[+m].k)},1);
+ needJ(function(){if(cur!=='p'||arg!==p.k||!$('pj'))return;var h='';JR.forEach(function(j){j.st.forEach(function(t,i){if(t.k===p.k)h+='<button class="chip" onclick="JS={id:\''+j.id+'\',i:'+i+'};go(\'j\',\''+j.id+'\')">'+(j.g==='jesus'?'Jesus':'Paul')+': '+esc(t.t)+'</button>'})});if(h)$('pj').innerHTML='<div class="card"><h3>Jesus and Paul Were Here</h3><div class="chips">'+h+'</div></div>'},1)}
 function rfHTML(p,max){var h='',n=0,B=p.r.split('|'),i,j,k;for(i=0;i<B.length&&n<max;i++){var x=B[i].indexOf(':'),b=+B[i].slice(0,x),cs=B[i].slice(x+1).split(';');h+='<h4>'+BKS[b]+'</h4>';
   for(j=0;j<cs.length&&n<max;j++){var y=cs[j].split(':'),vs=y[1].split(',');for(k=0;k<vs.length&&n<max;k++){n++;h+='<button onclick="vSheet('+b+','+y[0]+','+vs[k]+')">'+y[0]+':'+vs[k]+'</button>'}}}
  if(p.z>max)h+='<div class="acts"><button class="btn o" onclick="$(\'rfs\').innerHTML=rfHTML(PI[\''+p.k+'\'],9999)">Show all '+p.z+' verses</button></div>';return h}
@@ -350,10 +364,83 @@ function rfHTML(p,max){var h='',n=0,B=p.r.split('|'),i,j,k;for(i=0;i<B.length&&n
 var BID='Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1Samuel,2Samuel,1Kings,2Kings,1Chronicles,2Chronicles,Ezra,Nehemiah,Esther,Job,Psalms,Proverbs,Ecclesiastes,SongofSolomon,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1Corinthians,2Corinthians,Galatians,Ephesians,Philippians,Colossians,1Thessalonians,2Thessalonians,1Timothy,2Timothy,Titus,Philemon,Hebrews,James,1Peter,2Peter,1John,2John,3John,Jude,Revelation'.split(','),SHD={};
 function shOf(b){return b<5?'law':b<17?'hist':b<22?'poet':b<39?'proph':'nt'}
 function vText(d,b,c,v){var t='',n=0,q,ps=d&&d[BID[b]]&&d[BID[b]][c-1]||[],i,j;for(i=0;i<ps.length;i++)for(j=1;j<ps[i].length-1;j+=2){if(ps[i][j])n=ps[i][j];if(n===v)t+=(LANG==='en'?' ':'')+ps[i][j+1]}q=t.replace(/\u3014[^\u3015]*\u3015/g,'').replace(/\s*\[[^\]]*\]/g,'');return LANG==='en'?q.replace(/\s+/g,' ').replace(/^ /,''):q.replace(/\s+/g,'')}
-function vSheet(b,c,v){var s=shOf(b),lg={tc:'zh',sc:'zs',en:'en'}[LANG],t=BKS[b]+' '+c+':'+v;function show(x){sheet('<button class="x" onclick="shut()">✕</button><h3>'+esc(t)+'</h3><p>'+x+'</p><div class="acts"><a class="btn o" style="text-decoration:none" target="_blank" rel="noopener" href="'+CFG.bible+'?lang321='+lg+'#/read/'+BID[b]+'/'+c+'">Read this chapter in 321 Bible ›</a></div>')}
- vSheet.w=t;function fin(){if(vSheet.w!==t||(vSheet.w===t&&vSheet.c!==location.hash))return;var x=vText(SHD[s],b,c,v);show(x?esc(x):'This translation joins or omits this verse. Open the chapter in the Bible app.')}
+function vSheet(b,c,v,z){var s=shOf(b),lg={tc:'zh',sc:'zs',en:'en'}[LANG],t=BKS[b]+' '+c+':'+v+(z>v?'-'+z:'');function show(x){sheet('<button class="x" onclick="shut()">✕</button><h3>'+esc(t)+'</h3><p>'+x+'</p><div class="acts"><a class="btn o" style="text-decoration:none" target="_blank" rel="noopener" href="'+CFG.bible+'?lang321='+lg+'#/read/'+BID[b]+'/'+c+'">Read this chapter in 321 Bible ›</a></div>')}
+ vSheet.w=t;function fin(){if(vSheet.w!==t||(vSheet.w===t&&vSheet.c!==location.hash))return;var x='',q;for(q=v;q<=(z||v);q++)x+=(z>v?(q>v?' ':'')+q+' ':'')+vText(SHD[s],b,c,q);show(x?esc(x):'This translation joins or omits this verse. Open the chapter in the Bible app.')}
  vSheet.c=location.hash;if(SHD[s]){fin();return}show('Getting the verse…');
  var x=new XMLHttpRequest();x.open('GET','/bible/bible.'+lg+'.'+s+'.json');x.onload=function(){try{SHD[s]=JSON.parse(x.responseText);fin()}catch(e){x.onerror()}};x.onerror=function(){if(vSheet.w===t)show('The verse could not be loaded. Connect to the internet and try again.')};x.send()}
+
+
+var JR=null,JS={id:'',i:-1},JLIM=[597.78,161.60,598.02,161.78],JG={jesus:['The Life and Ministry of Jesus','Jesus'],paul:['Paul’s Three Missionary Journeys','Paul']};
+function needJ(ok,quiet){if(JR){ok();return}getj('data/journeys.json',function(d){if(d&&d.length){JR=d;ok()}else if(!quiet)app.innerHTML='<div class="card"><p>The journey data did not load.</p><div class="acts"><button class="btn g" onclick="route()">Try again</button></div></div>'})}
+function jEntry(){return '<div class="card"><h3>Journey Maps</h3><div class="acts" style="margin-bottom:0"><button class="btn g" onclick="go(\'j\',\'jesus\')">✝️ The Life and Ministry of Jesus</button><button class="btn g" onclick="go(\'j\',\'paul\')">⛵ Paul’s Three Missionary Journeys</button></div></div>'}
+function jW(t){var w=0,i;for(i=0;i<t.length;i++)w+=t.charCodeAt(i)>255?1:.58;return w}
+
+function jXY(a){return a.map(function(p){return ((p[1]+180)/.36).toFixed(4)+' '+((90-p[0])/.36).toFixed(4)})}
+function jJer(){function pg(a){return 'M'+jXY(a).join('L')}function lb(la,lo,t){var q=jXY([[la,lo]])[0].split(' ');return '<g class="jg" data-x="'+q[0]+'" data-y="'+q[1]+'"><text class="js" font-size="28">'+t+'</text></g>'}
+ return '<path class="jo" d="'+pg([[31.7885,35.2425],[31.7885,35.2465],[31.7800,35.2482],[31.7715,35.2470],[31.7690,35.2445],[31.7720,35.2420],[31.7800,35.2418]])+'Z"/>'
+ +'<path class="jw" d="'+pg([[31.7764,35.2275],[31.7768,35.2303],[31.7788,35.2305],[31.7801,35.2312],[31.7808,35.2325],[31.7805,35.2338],[31.7808,35.2369],[31.7760,35.2374],[31.7735,35.2368],[31.7706,35.2360],[31.7698,35.2330],[31.7703,35.2290],[31.7735,35.2272]])+'Z"/>'
+ +'<path class="jt" d="'+pg([[31.7804,35.2339],[31.7807,35.2367],[31.7761,35.2372],[31.7759,35.2347]])+'Z"/>'
+ +'<path class="jv" d="'+pg([[31.7890,35.2380],[31.7815,35.2386],[31.7760,35.2386],[31.7705,35.2370],[31.7660,35.2376]])+'"/><path class="jv" d="'+pg([[31.7765,35.2260],[31.7712,35.2258],[31.7685,35.2290],[31.7683,35.2335],[31.7692,35.2366]])+'"/>'
+ +lb(31.7687,35.2345,'Hinnom Valley')+lb(31.7842,35.2386,'Kidron')+lb(31.7818,35.2325,'Jerusalem')}
+
+function jDraw(o){var h='',i,j,q,J=o.jr,W=o.vb[2],f=W*o.k/1000,G=[],GI={},m,box=[],pad=5;
+ if(J[0].b)h+='<path d="M'+JLIM[0]+' '+JLIM[1]+'H'+JLIM[2]+'V'+JLIM[3]+'H'+JLIM[0]+'Z" fill="var(--land)" style="stroke:none"/>'+jJer();
+ else{for(i=0;i<HM.c.length;i++)h+='<path d="'+HM.c[i][1]+'" fill="var(--land)"/>';for(i=0;i<HM.l.length;i++)h+='<path class="lk" d="'+HM.l[i]+'"/>';for(i=0;i<HM.r.length;i++)h+='<path class="rv" d="'+HM.r[i]+'"/>'}
+ J.forEach(function(jr){if(o.multi&&jr.b)return;jr.st.forEach(function(t,n){if(t.l){h+='<path class="jl'+(t.m?' sea':'')+'" data-i="'+n+'" stroke="'+jr.c+'" style="stroke:'+jr.c+'" d="M'+t.l.map(function(p){return p[0]+' '+p[1]}).join('L')+'"/>';
+   var len=0,L=t.l,a,b,d,z;for(z=1;z<L.length;z++)len+=Math.sqrt(Math.pow(L[z][0]-L[z-1][0],2)+Math.pow(L[z][1]-L[z-1][1],2));
+   if(len>60*f){d=0;for(z=1;z<L.length;z++){a=L[z-1];b=L[z];var e=Math.sqrt(Math.pow(b[0]-a[0],2)+Math.pow(b[1]-a[1],2));if(d+e>=len*.55)break;d+=e}
+    h+='<g class="jg ar" data-i="'+n+'" data-x="'+((a[0]+b[0])/2)+'" data-y="'+((a[1]+b[1])/2)+'" data-r="'+(Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI).toFixed(1)+'"><path d="M16 0L-12 13L-5 0L-12 -13Z" style="fill:'+jr.c+'"/></g>'}}
+  var key=t.x.join(',');if(GI[key]==null){GI[key]=G.length;G.push({x:t.x,n:t.n.replace(/\uff08.*?\uff09| \(.*?\)/g,''),v:[],c:jr.c})}m=G[GI[key]];m.v.push(n)})});
+ 
+ G.forEach(function(g){g.t=o.multi?'':g.v.map(function(n){return n+1}).join(',');g.w=o.multi?16:Math.max(40,jW(g.t)*28+18);g.h=o.multi?16:40;g.p=[g.x[0]/f,g.x[1]/f]});
+ 
+ if(!o.multi)for(q=0;q<60;q++){var mv=0;for(i=0;i<G.length;i++)for(j=i+1;j<G.length;j++){var A=G[i],B=G[j],ox=(A.w+B.w)/2+3-Math.abs(A.p[0]-B.p[0]),oy=(A.h+B.h)/2+3-Math.abs(A.p[1]-B.p[1]);if(ox>0&&oy>0){mv=1;var k=ox<oy?0:1,z=(k?oy:ox)/2+.2,sg=A.p[k]<B.p[k]?-1:1;A.p[k]+=sg*z;B.p[k]-=sg*z}}if(!mv)break}
+ G.forEach(function(g){g.dx=g.p[0]-g.x[0]/f;g.dy=g.p[1]-g.x[1]/f;box.push([g.p[0]-g.w/2,g.p[1]-g.h/2,g.w,g.h,g])});
+ function hit(b,s){var c=0,i,x,y;for(i=0;i<box.length;i++)if(box[i][4]!==s||box[i][5]){x=Math.min(b[0]+b[2],box[i][0]+box[i][2])-Math.max(b[0],box[i][0]);y=Math.min(b[1]+b[3],box[i][1]+box[i][3])-Math.max(b[1],box[i][1]);if(x>0&&y>0)c+=x*y}
+  var X=o.vb[0]/f,Y=o.vb[1]/f;if(b[0]<X||b[1]<Y||b[0]+b[2]>X+1000/o.k||b[1]+b[3]>Y+o.vb[3]/f)c+=4000;return c}
+ G.forEach(function(g){var fs=o.fs||34,w=jW(g.n)*fs+6,H=fs*1.15,cx=g.p[0],cy=g.p[1],a=g.w/2+pad,b=g.h/2+pad,C=[[a,-H/2],[-a-w,-H/2],[-w/2,-b-H],[-w/2,b],[a*.6,-b-H],[a*.6,b],[-a*.6-w,-b-H],[-a*.6-w,b],[a,-H*1.5],[a,H*.5],[-a-w,-H*1.5],[-a-w,H*.5]],best=null,z,c;
+  for(z=0;z<C.length;z++){c=hit([cx+C[z][0],cy+C[z][1],w,H],g)+z*3;if(best==null||c<best[0])best=[c,C[z]]}
+  if(o.multi&&best[0]>260){g.n='';return}
+  g.l=best[1];g.lw=w;g.fs=fs;g.lh=H;box.push([cx+g.l[0],cy+g.l[1],w,H,g,1])});
+ G.forEach(function(g){h+='<g class="jg st1" data-x="'+g.x[0]+'" data-y="'+g.x[1]+'" data-v="'+g.v.join(',')+'"'+(o.multi?'':' data-m="'+g.v[0]+'"')+'>'+(Math.abs(g.dx)+Math.abs(g.dy)>6?'<path d="M0 0L'+g.dx.toFixed(1)+' '+g.dy.toFixed(1)+'" style="stroke:'+g.c+';stroke-width:2px;fill:none"/><circle class="jd" r="8" fill="'+g.c+'"/>':'')+'<rect x="'+(g.dx-g.w/2)+'" y="'+(g.dy-g.h/2)+'"width="'+g.w+'" height="'+g.h+'" rx="'+g.h/2+'" fill="'+(o.multi?'#444':g.c)+'"/>'+(g.t?'<text class="n" x="'+g.dx+'" y="'+(g.dy+10)+'" font-size="28">'+g.t+'</text>':'')+(g.n?'<text class="lb" x="'+(g.dx+g.l[0]+g.lw/2)+'" y="'+(g.dy+g.l[1]+g.lh*.8)+'" font-size="'+g.fs+'">'+esc(g.n)+'</text>':'')+'</g>'});
+ return h}
+function jBox(J,ar,k){var a=[],W,H,cx,cy;if(J.length>1)J=J.filter(function(j){return j.id!=='j1'});
+ J.forEach(function(j){j.st.forEach(function(t){a.push(t.x);if(t.l)a=a.concat(t.l)})});
+ var x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;a.forEach(function(p){x0=Math.min(x0,p[0]);x1=Math.max(x1,p[0]);y0=Math.min(y0,p[1]);y1=Math.max(y1,p[1])});
+ W=(x1-x0)*(1+.24/ (k===1?1:1.6));H=(y1-y0)*(1+(J[0].b?.42:k===1?.16:.12));if(!ar)ar=Math.max(.72,Math.min(1.2,H/W));if(H/W>ar)W=H/ar;H=W*ar;cx=(x0+x1)/2;cy=(y0+y1)/2;return [cx-W/2,cy-H/2,W,H]}
+function vJour(){$('ttl').textContent='Journey Maps';if(!HM||!PL||!JR){app.innerHTML='<div class="card"><p class="sub">Loading journey maps…</p></div>';needP.fail=function(){if(cur==='j')app.innerHTML='<div class="card"><p>The journey data did not load.</p><div class="acts"><button class="btn g" onclick="vJour()">Try again</button></div></div>'};needP(function(){needJ(function(){if(cur==='j')vJour()})});return}
+ var g=arg==='paul'||arg.charAt(0)==='p'?'paul':'jesus',L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,h,vb,i;
+ $('ttl').textContent=JG[g][0];CHCUR={t:one?one.t:JG[g][0]};
+ h='<div class="chips"><button class="chip'+(one?'':' on')+'" onclick="go(\'j\',\''+g+'\')">Overview</button>'+L.map(function(j){return '<button class="chip'+(j===one?' on':'')+'" onclick="go(\'j\',\''+j.id+'\')">'+esc(j.t)+'</button>'}).join('')+'</div>';
+ if(one)h+='<div class="card"><h3>'+esc(one.t)+'</h3><p class="sub">'+esc(one.y)+'</p><p>'+esc(one.s)+'</p></div>';
+ else h+='<div class="card"><h3>'+JG[g][0]+'</h3><p>'+(g==='jesus'?'From Bethlehem to the Mount of Olives in seven stages. The Gospels are not strictly in time order, so this is one common arrangement of the four, and all dates are approximate. Passion Week has its own map of Jerusalem.':'Three times Paul set out from Antioch to the Gentiles. All dates are approximate, and land routes are inferred from the roads of the time.')+'</p><p class="sub">Tap a stage above or a card below to follow it stop by stop.</p></div>';
+ vb=jBox(J,0,1);h+='<div class="mapw"><svg id="jm" viewBox="'+vb.join(' ')+'" xmlns="http://www.w3.org/2000/svg">'+jDraw({jr:J,vb:vb,k:1,multi:!one,fs:one?34:30})+'</svg></div><div class="mapb jmb"><button onclick="mapZoom(\'jm\',.6)" aria-label="Zoom in">＋</button><button onclick="mapZoom(\'jm\',1.67)" aria-label="Zoom out">－</button><button onclick="mapSet(\'jm\',MV.jm.home)" aria-label="Reset the map">⟲</button><div class="lg">'+(one?one.b?'<span>A sketch, not an exact map</span>':'<span>━ By land</span><span>┅ By sea</span>':L.filter(function(j){return !j.b}).map(function(j){return '<span><i style="background:'+j.c+'"></i>'+esc(j.t)+'</span>'}).join(''))+'</div></div>';
+ if(one)h+='<div id="jp"></div><div class="acts"><button class="btn o" onclick="jSave()">🖼 Save as picture</button><button class="btn g" onclick="speak()">▶ Read aloud</button></div><div id="read"><div class="tl">'+one.st.map(function(t,i){return '<div class="st" id="s'+i+'"><i style="background:'+one.c+'">'+(i+1)+'</i><small>'+esc(t.n)+'</small><h3 style="margin:0">'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p><div class="acts" data-noread>'+jBtns(t,i)+'</div></div>'}).join('')+'</div></div>';
+ else h+='<div class="acts"><button class="btn o" onclick="jSave()">🖼 Save as picture</button></div><div class="pl">'+L.map(function(j){return '<button onclick="go(\'j\',\''+j.id+'\')" style="border-left:6px solid '+j.c+'"><b>'+esc(j.t)+'</b><i>'+esc(j.y)+'</i><small>'+esc(j.s)+'</small></button>'}).join('')+'</div>';
+ i=L.indexOf(one);h+='<div class="acts">'+(one&&L[i+1]?'<button class="btn g" onclick="go(\'j\',\''+L[i+1].id+'\')">Next: '+esc(L[i+1].t)+' ›</button>':'')+'<button class="btn o" onclick="go(\'j\',\''+(g==='jesus'?'paul':'jesus')+'\')">'+JG[g==='jesus'?'paul':'jesus'][0]+' ›</button><button class="btn o" onclick="go(\'bible\')">‹ Bible Lands</button></div>';
+ app.innerHTML=h;mapBind('jm',vb,function(c,m){if(!one||m==null)return;var v=[],k=+m;one.st.forEach(function(t,n){if(t.x.join()===one.st[k].x.join())v.push(n)});var a=v.indexOf(JS.i);jSel(v[(a+1)%v.length])},J[0].b?2:1);
+ if(one){var keep=JS.id===one.id?JS.i:-1;JS={id:one.id,i:-1};jSel(keep)}}
+function jRef(t){return BKS[t.r[0]]+' '+t.r[1]+':'+t.r[2]+(t.r[3]>t.r[2]?'-'+t.r[3]:'')}
+function jBtns(t,i){return '<button class="btn o" onclick="vSheet('+t.r.join(',')+')">📖 '+jRef(t)+'</button><button class="btn o" onclick="jSel('+i+',1)">🗺 Show on map</button>'+(t.k&&PI[t.k]?'<button class="btn o" onclick="go(\'p\',\''+t.k+'\')">About this place ›</button>':'')}
+function jSel(i,up){var one=JR.filter(function(j){return j.id===arg})[0],s=$('jm'),n,e,k,v;if(!one||!s)return;n=one.st.length;JS={id:one.id,i:i};var t=one.st[i],nv='<div class="jnv">';
+ e=s.querySelectorAll('.jl,.ar');for(k=0;k<e.length;k++){v=+e[k].getAttribute('data-i');var c=e[k].getAttribute('class').replace(/ (on|off)/g,'');e[k].setAttribute('class',c+(i>=0?v===i?' on':v>i?' off':'':''))}
+ e=s.querySelectorAll('.st1');for(k=0;k<e.length;k++){v=e[k].getAttribute('data-v').split(',').map(Number);e[k].setAttribute('class','jg st1'+(i>=0?v.indexOf(i)>=0?' on':v[0]>i?' off':'':''));if(v.indexOf(i)>=0)s.appendChild(e[k])}
+ for(k=0;k<n;k++)$('s'+k).className='st'+(k===i?' on':'');
+ if(t){var b=MV.jm.vb;if(b[2]<MV.jm.home[2]-.0001&&(t.x[0]<b[0]+b[2]*.1||t.x[0]>b[0]+b[2]*.9||t.x[1]<b[1]+b[3]*.1||t.x[1]>b[1]+b[3]*.9))mapSet('jm',[t.x[0]-b[2]/2,t.x[1]-b[3]/2,b[2],0])}
+ nv+=i<0?'<button class="btn g" onclick="jSel(0)">▶ Go stop by stop</button>':'<button class="btn o"'+(i?'':' disabled')+' onclick="jSel('+(i-1)+')">‹ Back</button><button class="btn o" style="flex:0 0 auto" onclick="jSel(-1)">All</button><button class="btn g"'+(i<n-1?'':' disabled')+' onclick="jSel('+(i+1)+')">Next ›</button>';
+ $('jp').innerHTML='<div class="card jst">'+(t?'<p class="sub">Stop '+(i+1)+' of '+n+' · '+esc(t.n)+'</p><h3 style="margin:0">'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p><div class="acts"><button class="btn o" onclick="vSheet('+t.r.join(',')+')">📖 '+jRef(t)+'</button></div>':'')+nv+'</div></div>';
+ if(up){s.parentNode.scrollIntoView({block:'start'});window.scrollBy(0,-70)}}
+
+function jSave(){var g=arg==='paul'||arg.charAt(0)==='p'?'paul':'jesus',L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,vb=jBox(J,880/1920,.42),T=one?one.t:JG[g][0],n='http://www.w3.org/2000/svg',d=document.createElement('div'),lg='',x=60;
+ var tw=0,F;if(!one){J=L=L.filter(function(j){return !j.b});L.forEach(function(j){tw+=jW(j.t)});F=Math.min(26,(1800-L.length*62)/tw)}
+ if(!one)L.forEach(function(j){lg+='<rect x="'+x+'" y="1034" width="26" height="26" rx="5" fill="'+j.c+'"/><text x="'+(x+36)+'" y="1056" font-size="'+F+'" fill="#1d2433">'+esc(j.t)+'</text>';x+=jW(j.t)*F+62});
+ else lg='<text x="60" y="1056" font-size="26" fill="#1d2433">'+(one.b?'A sketch, not an exact map':'━ By land · ┅ By sea')+' · dates and routes are approximate</text>';
+ d.innerHTML='<svg xmlns="'+n+'" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PingFang TC,PingFang SC,Noto Sans CJK TC,Noto Sans TC,Microsoft JhengHei,sans-serif"><style>path{stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}.lk{fill:#cfe6f5;stroke:#8fbbdc}.rv{fill:none;stroke:#7fb2d8;stroke-width:2px}.jl{fill:none;stroke-width:6px;stroke-linejoin:round;stroke-linecap:round}.sea{stroke-dasharray:14 10}.jg path{stroke:none}.jg rect{stroke:#fff;stroke-width:3px;vector-effect:non-scaling-stroke}.jg text{text-anchor:middle;font-weight:700;fill:#1d2433;paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round;vector-effect:non-scaling-stroke}.jg .n{fill:#fff;stroke:none}.jw{fill:#fffaf0;stroke:#8a6d3b;stroke-width:5px}.jt{fill:#f0dfae;stroke:#8a6d3b;stroke-width:3px}.jo{fill:#cfdcb4;stroke:none}.jv{fill:none;stroke:#8fbbdc;stroke-width:6px}.jg .js{fill:#6b5a36;font-weight:500}</style><rect width="1920" height="1080" fill="#fff"/><rect width="1920" height="120" fill="#0b2a66"/><text x="60" y="80" font-size="54" font-weight="800" fill="#fff">'+esc(T)+'</text><text x="1860" y="78" font-size="32" fill="#ffd77a" text-anchor="end">'+(one?esc(one.y):'Xinpu Friend Church · Kingdom 321 Air Fellowship')+'</text><svg x="0" y="120" width="1920" height="880" viewBox="'+vb.join(' ')+'" data-k="0.42"><rect x="'+vb[0]+'" y="'+vb[1]+'" width="'+vb[2]+'" height="'+vb[3]+'" fill="#cfe6f5"/>'+jDraw({jr:J,vb:vb,k:.42,multi:!one}).replace(/var\(--land\)/g,'#ece4cf')+'</svg>'+lg+(one?'<text x="1860" y="1056" font-size="24" fill="#667085" text-anchor="end">Xinpu Friend Church · Kingdom 321 Air Fellowship</text>':'')+'</svg>';
+ var S=d.firstChild;jScale(S.querySelector('svg'),vb[2]);toast('Making the picture…');
+ var im=new Image();im.onerror=function(){toast('The picture was not made. Please try again.')};im.onload=function(){var c=document.createElement('canvas');c.width=1920;c.height=1080;var u;try{c.getContext('2d').drawImage(im,0,0,1920,1080);u=c.toDataURL('image/png')}catch(e){im.onerror();return}jSave.u=u;jSave.n=T+'.png';
+  sheet('<button class="x" onclick="shut()">✕</button><h3>'+esc(T)+'</h3><img src="'+u+'" alt="'+esc(T)+'" style="width:100%;border-radius:10px;border:1px solid var(--line)"><p class="sub">Tap Download. If nothing happens, press and hold the picture and choose Save.</p><div class="acts"><a class="btn g" style="text-decoration:none" download="'+esc(jSave.n)+'" href="'+u+'">⬇ Download</a>'+(navigator.canShare?'<button class="btn o" onclick="jShare()">Share ›</button>':'')+'</div>')};
+ im.src='data:image/svg+xml;charset=utf-8,'+encodeURIComponent(new XMLSerializer().serializeToString(S))}
+function jShare(){try{var b=atob(jSave.u.split(',')[1]),a=new Uint8Array(b.length),i;for(i=0;i<b.length;i++)a[i]=b.charCodeAt(i);var f=new File([a],jSave.n,{type:'image/png'});if(navigator.canShare({files:[f]})){navigator.share({files:[f],title:jSave.n}).catch(function(){});return}}catch(e){}toast('This phone cannot share directly. Please download instead.')}
 
 
 var QZ=null;
@@ -378,11 +465,12 @@ function vMe(){$('ttl').textContent='Me';var rd=0,pr=0,k;for(k in ST.read)if(ST.
  h+='<div class="card"><h3>Settings</h3><p>Text size</p><div class="chips">'+['Standard','Large','Extra large'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>Display</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">Light</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">Dark</button></div><div class="acts"><button class="btn o" onclick="swLang()">🌐 Language</button><button class="btn o" onclick="BGM321.open()">🎵 Background music</button></div></div>';
  h+='<div class="card"><h3>More</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 How to use</button><button class="btn o" onclick="go(\'src\')">📚 Sources</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321 World History</a><button class="btn o" onclick="chkUpd(1)">🔄 Check for updates</button><button class="btn o" onclick="forceUpd()">Force update</button></div><p class="sub">Version '+APPVER+'<br>Xinpu Friend Church · Kingdom 321 Air Fellowship</p></div>';
  app.innerHTML=h}
-function vSrc(){$('ttl').textContent='Sources';app.innerHTML='<div class="card"><h3>Sources</h3><p><b>Country facts and religion figures</b>: the final edition of the CIA World Factbook (public domain). The Factbook stopped being updated in February 2026, so the figures in this app are “as of early 2026.” The survey year of the religion figures differs from country to country and is shown on each country’s page.</p><p><b>Map</b>: Natural Earth (public domain), 1:110 million scale. Borders are a rough sketch only and do not express any position.</p><p><b>Country names</b>: the English edition uses common English names.</p><p><b>Languages, neighbors, landlocked status</b>: the mledoze/countries dataset (ODbL license).</p><p><b>Locations and references of Bible places</b>: <a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> Bible Geocoding Data (CC BY 4.0), selected, merged and corrected for this app. Locations combine the views of many scholars, and uncertain ones are marked. Modern country names are only for orientation and imply no position.</p><p><b>Scripture</b>: World English Bible (public domain).</p><p><b>Church notes, Gospel Trail, Bible place introductions</b>: written by our fellowship, keeping to generally accepted history. Uncertain dates are marked “about,” and traditional accounts are marked as tradition.</p><p class="sub">If you find a mistake, please tell your leader and we will correct it.</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ Back to Me</button></div>'}
+function vSrc(){$('ttl').textContent='Sources';app.innerHTML='<div class="card"><h3>Sources</h3><p><b>Country facts and religion figures</b>: the final edition of the CIA World Factbook (public domain). The Factbook stopped being updated in February 2026, so the figures in this app are “as of early 2026.” The survey year of the religion figures differs from country to country and is shown on each country’s page.</p><p><b>Map</b>: Natural Earth (public domain), 1:110 million scale. Borders are a rough sketch only and do not express any position.</p><p><b>Country names</b>: the English edition uses common English names.</p><p><b>Languages, neighbors, landlocked status</b>: the mledoze/countries dataset (ODbL license).</p><p><b>Locations and references of Bible places</b>: <a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> Bible Geocoding Data (CC BY 4.0), selected, merged and corrected for this app. Locations combine the views of many scholars, and uncertain ones are marked. Modern country names are only for orientation and imply no position.</p><p><b>Scripture</b>: World English Bible (public domain).</p><p><b>Church notes, Gospel Trail, Bible place introductions, journey maps</b>: written by our fellowship, keeping to generally accepted history. Uncertain dates are marked “about,” and traditional accounts are marked as tradition.</p><p class="sub">If you find a mistake, please tell your leader and we will correct it.</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ Back to Me</button></div>'}
 function vHelp(){$('ttl').textContent='How to use';var S=[['🌍 Earth','At the top is “Pray for this nation today,” with a different country each day. Below are eight short readings. Tap one to read it.','Tap “▶ Read aloud” to listen. Tap “🎵 Background music” to add music.','When you finish, tap “I have finished this reading.” The number in the list turns into a green check mark.'],
  ['🗺 Nations','Above the map are three buttons: “Continents,” “Christian share,” and “Main religion.” Tap one and the map changes color. The key is under the map.','Tap a country on the map. Its name appears under the map. Then tap “Open this country ›.”','At the top right of the map, “+” zooms in, “−” zooms out, and “⟲” resets the map. After zooming in, drag the map with one finger.','Small island nations are shown as dots. If one is hard to tap, scroll down to the list, or type its name in the “Find a country” box.','Each country page has: Key facts, Religion, How the gospel came, The church today, and a prayer. After praying, tap “🙏 I have prayed for this nation.”'],
  ['✝️ Gospel Trail','Twenty stops in order of time, starting at Pentecost. Tap a red dot on the map and its card below lights up. Tap a card and the map moves to that place.'],
  ['📖 Bible Lands','Type a place name in the box at the top. Ancient and modern names both work, and a few letters are enough.','If you do not remember the name, use the index: A–Z, by book, by type, or by country today. Tap one and choose from the list.','Tap a place to see an introduction, a key verse, a map, where it is today, all related verses, and places nearby.','Tap a reference such as 12:8 and the verse appears.','Tap “▶ Read aloud” to listen. Tap “Open in Google Maps” to see the place today.'],
+ ['👣 Journey Maps','At the top of Bible Lands, tap “The Life and Ministry of Jesus” or “Paul’s Three Missionary Journeys.”','The buttons at the top choose a stage. Numbers on the map show the order. Solid lines are by land and dashed lines are by sea.','Tap “▶ Go stop by stop,” then “Next ›.” The map follows along and the text below tells what happened there.','Tap a 📖 reference to read the passage.','Tap “🖼 Save as picture” to keep the map on your phone, share it, or project it at a meeting.'],
  ['👤 Me','Change the text size, switch to dark display, change language, see the sources, and check for updates.','The “Aa” button at the top right also changes the text size at any time.'],
  ['📲 Add to your home screen','iPhone: open in Safari, tap “Share” at the bottom center, and choose “Add to Home Screen.”','Android: open in Chrome, tap “⋮” at the top right, and choose “Add to Home screen” or “Install app.”']],h='',i,j;
  for(i=0;i<S.length;i++){h+='<div class="card"><h3>'+S[i][0]+'</h3>';for(j=1;j<S[i].length;j++)h+='<p>'+j+'. '+S[i][j]+'</p>';h+='</div>'}
@@ -403,7 +491,7 @@ function ttsInit(){if(TTSOK)return true;if(!window.TTS321)return false;
   media:{artist:'Kingdom 321 Air Fellowship',album:'321 World Geography',icon:'../icon-512.png'},
   settings:{get:function(){return ST.ttsen},save:save},clean:ttsClean,
   elFor:function(u){return u&&u.el?u.el:null},keyFor:function(u){return u&&u.key||''},bookmarkKey:'',
-  stillHere:function(sc){return (cur==='ch'||cur==='c'||cur==='p')&&(!sc||sc===arg)},toast:toast});
+  stillHere:function(sc){return (cur==='ch'||cur==='c'||cur==='p'||cur==='j')&&(!sc||sc===arg)},toast:toast});
  TTSOK=true;return true}
 function speak(){if(!ttsInit()){toast('The reader has not loaded yet. Please try again in a moment');return}
  var us=TTS321.fromDOM($('read'),{sel:'p,h2,h3',punct:'.!?;'});if(!us.length)return;
