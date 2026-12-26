@@ -66,3 +66,7 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 只刪自己前綴的快取、只註銷自己的 Service Worker（同一個網域還有其他 321 App）。
 - 「我的」頁有「檢查更新」和「強制更新」。
 - 發佈時 `index.html` 的 `APPVER`、`sw.js` 的 `V`／`VER`、`version.json` 三處版本要一致（`tools/build.py` 會一起寫）。
+
+## 經文地名連結（geolink/）
+
+`tools/geolink_build.py` 產生 `geolink/geo321.zh/zs/en.json`（哪一節的哪個名字連到哪個地名頁），執行檔是 `geolink/geo321.js`。互動聖經（bible）與讀經音樂（321biblemusic）用的是複製過去的檔案：改了 `src/places/names.txt` 就重跑、重新複製，並更新那兩個 App 的版本號。地名代號（`#/p/…`）不要改，否則連結會失效。
