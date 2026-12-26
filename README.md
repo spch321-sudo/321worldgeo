@@ -40,3 +40,12 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 譯文在 `src/en/parts/*.txt`，與中文來源逐行對齊（`church_*.txt` 依洲分成 af1、af2、eu1、eu2、am1、am2、as1、as2、oc；另有 gospel、bible、earth）。改了中文，要同步改對應的那一行。
 - 介面字串在 `src/en/ui.tsv`，語序不同的句子在 `src/en/patch.txt`，洲名與政體在 `src/en/terms.txt`。
 - 經文用 World English Bible（公有領域）。
+
+## 自動更新
+
+- 偵測：開啟後 2.5 秒、每 30 分鐘、回到前景、恢復連線、Service Worker 有新版時，讀 `version.json`（不吃快取）。
+- 套用：閒著就自動換新版；正在朗讀、播放聲音、打字時不打斷，只在下方出現「已有新版本，點這裡更新」，忙完（每 20 秒再看一次）自動換。
+- 防無限重整：同一個新版本在同一個分頁最多自動重整兩次（第二次先清掉本 App 的快取），再不行只顯示更新條。
+- 只刪自己前綴的快取、只註銷自己的 Service Worker（同一個網域還有其他 321 App）。
+- 「我的」頁有「檢查更新」和「強制更新」。
+- 發佈時 `index.html` 的 `APPVER`、`sw.js` 的 `V`／`VER`、`version.json` 三處版本要一致（`tools/build.py` 會一起寫）。

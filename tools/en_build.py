@@ -93,7 +93,7 @@ def _en():
     for x, y in [('lang="zh-TW"', 'lang="en"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
                  ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
                  ('img/cover-tc.jpg', '../img/cover-en.jpg'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
-                 ("register('sw.js')", "register('../sw.js')"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'en'})"), ('@@LANG@@', 'en'),
+                 ("register('sw.js',", "register('../sw.js',"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'en'})"), ('@@LANG@@', 'en'),
                  ('"PingFang TC","Noto Sans TC","Microsoft JhengHei",', '"Segoe UI",Roboto,"Helvetica Neue",')]:
         if x not in h: print('!! 英文版樣板找不到', x)
         h = h.replace(x, y)

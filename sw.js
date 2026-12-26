@@ -1,8 +1,10 @@
-var V='wg321-1.0.202612252259';
+var V='wg321-1.0.202612260909';
+var VER='1.0.202612260909';
 var CORE=['./','index.html','spk.css','tts321.js','bgm321.js','data/countries.json','data/map.json','data/text.json','manifest.json','icon-192.png','img/cover-tc.jpg'];
 function NK(u){var p=u.pathname,m;if(p.slice(-1)==='/')p+='index.html';m=p.match(/\/(sc|en)\/index\.html$/);if(m)return m[1]+'/index.html';return 'index.html'}
 self.addEventListener('install',function(e){e.waitUntil(caches.open(V).then(function(c){return Promise.all(CORE.map(function(u){return fetch(new Request(u,{cache:'reload'})).then(function(r){if(r&&r.ok)return c.put(u,r)}).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
-self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==V&&k.indexOf('wg321-')===0}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
+self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k!==V&&k.indexOf('wg321-')===0}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}).then(function(){return self.clients.matchAll({type:'window',includeUncontrolled:true})}).then(function(cs){cs.forEach(function(c){try{c.postMessage({t:'sw-updated',v:VER})}catch(x){}})}))});
+self.addEventListener('message',function(e){if(e.data==='skip')self.skipWaiting()});
 self.addEventListener('fetch',function(e){
  var r=e.request;if(r.method!=='GET')return;
  var u=new URL(r.url);if(u.origin!==location.origin)return;

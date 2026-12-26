@@ -288,7 +288,7 @@ function qAns(k){var q=QZ.qs[QZ.i],i;if(QZ.done)return;QZ.done=1;for(i=0;i<q.o.l
 function vMe(){$('ttl').textContent='我的';var rd=0,pr=0,k;for(k in ST.read)if(ST.read[k])rd++;for(k in ST.pray)if(ST.pray[k])pr++;
  var h='<div class="card"><h3>我的腳蹤</h3><div class="pst"><span><b>'+rd+'</b>地球篇讀完（共 '+TX.earth.length+'）</span><span><b>'+pr+'</b>已代禱的國家（共 '+C.length+'）</span><span><b>'+(ST.best||0)+'</b>測驗最高分</span></div></div>';
  h+='<div class="card"><h3>設定</h3><p>字的大小</p><div class="chips">'+['標準','大','特大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>畫面</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">淺色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><div class="acts"><button class="btn o" onclick="swLang()">🌐 語言</button><button class="btn o" onclick="BGM321.open()">🎵 背景音樂</button></div></div>';
- h+='<div class="card"><h3>更多</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 使用說明</button><button class="btn o" onclick="go(\'src\')">📚 資料來源</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321世界歷史</a><button class="btn o" onclick="chkUpd(1)">🔄 檢查更新</button></div><p class="sub">版本 '+APPVER+'<br>貴格會新埔教會 · 國度321空中團契</p></div>';
+ h+='<div class="card"><h3>更多</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 使用說明</button><button class="btn o" onclick="go(\'src\')">📚 資料來源</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321世界歷史</a><button class="btn o" onclick="chkUpd(1)">🔄 檢查更新</button><button class="btn o" onclick="forceUpd()">強制更新</button></div><p class="sub">版本 '+APPVER+'<br>貴格會新埔教會 · 國度321空中團契</p></div>';
  app.innerHTML=h}
 function vSrc(){$('ttl').textContent='資料來源';app.innerHTML='<div class="card"><h3>資料來源</h3><p><b>各國基本資訊與宗教比例</b>：美國中央情報局《世界概況》（CIA World Factbook）最後一版，屬公有領域。這份資料已在 2026 年 2 月停止更新，所以本 App 的數字是「截至 2026 年初」；每一國宗教比例的調查年份不同，寫在該國的頁面上。</p><p><b>地圖</b>：Natural Earth（公有領域），1:1.1 億比例。國界只是大略的示意，不代表任何立場。</p><p><b>國名、首都中文譯名</b>：繁體版用臺灣通用的譯名，簡體版用大陸通用的譯名。</p><p><b>語言、鄰國、內陸與否</b>：mledoze/countries 資料集（ODbL 授權）。</p><p><b>經文</b>：和合本。</p><p><b>「福音與教會」短文、福音腳蹤、聖經地理</b>：由本團契編寫，只寫公認的史實；年代不確定的寫「約」，傳統的說法寫「傳統說」。</p><p class="sub">發現錯誤，請告訴帶領的同工，我們會更正。</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ 回到我的</button></div>'}
 function vHelp(){$('ttl').textContent='使用說明';var S=[['🌍 地球','最上面是「今天為這一國禱告」，每天換一個國家。下面有八篇短文，點一篇進去讀。','按「▶ 朗讀這一篇」可以用聽的；按「🎵 背景音樂」可以配上音樂。','讀完按「我讀完這一篇了」，目錄上的號碼會變成綠色的勾。'],
@@ -322,27 +322,64 @@ function speak(){if(!ttsInit()){toast('朗讀模組還沒載入，請稍候再�
  try{TTS321.play(us,{title:CHCUR?CHCUR.t:'321世界地理',scope:arg})}catch(e){toast('朗讀沒有成功：'+e.message)}}
 function stopSpeak(){try{if(window.TTS321&&TTSOK)TTS321.stop()}catch(e){}}
 
-/* ── 自動更新（防迴圈）── */
-function chkUpd(manual){var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now());x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v}catch(e){}
- if(!v){if(manual)toast('現在連不上，稍後再試');return}
- if(v===APPVER){if(manual)toast('已經是最新版');return}
- var tried='';try{tried=sessionStorage.getItem('wg_upd')||''}catch(e){}
- if(tried===v&&!manual)return;try{sessionStorage.setItem('wg_upd',v)}catch(e){}
- if(window.TTS321&&TTSOK&&TTS321.isOn()&&!manual)return;
- var fin=function(){location.reload()};
- if(window.caches&&caches.keys)caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('wg321-')===0}).map(function(k){return caches.delete(k)}))}).then(fin,fin);else fin()};
- x.onerror=function(){if(manual)toast('現在連不上，稍後再試')};x.send()}
+/* ── 自動更新（說明見 README）── */
+var UPD={reg:null,target:'',pending:false,tm:0,pfx:'wg321-',k:'wg_upd'};
+function ssG(k){try{return sessionStorage.getItem(k)||''}catch(e){return ''}}
+function ssS(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+function updBusy(){try{
+ if(window.TTS321&&TTSOK&&TTS321.isOn())return 1;
+ if(typeof LV!=='undefined'&&LV&&LV.on)return 1;
+ if(typeof SO!=='undefined'&&SO&&SO.play)return 1;
+ var a=document.activeElement;if(a&&a.value&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&/^(text|search|)$/.test(a.type||''))))return 1;
+ var m=document.querySelectorAll('audio,video'),i;for(i=0;i<m.length;i++)if(!m[i].paused&&!m[i].ended)return 1;
+}catch(e){}return 0}
+function verFetch(ok,fail){var x=new XMLHttpRequest();x.open('GET','version.json?t='+Date.now(),true);try{x.setRequestHeader('Cache-Control','no-cache')}catch(e){}x.timeout=15000;
+ x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v||''}catch(e){}if(v)ok(v);else if(fail)fail()};
+ x.onerror=x.ontimeout=function(){if(fail)fail()};x.send()}
+function updBar(on){var b=$('updbar');if(!on){if(b)b.parentNode.removeChild(b);return}
+ if(!b){b=document.createElement('div');b.id='updbar';b.setAttribute('role','button');b.style.cssText='position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:98;background:#b8860b;color:#fff;font-weight:700;text-align:center;padding:14px 12px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer';b.onclick=function(){applyUpdate(ssG(UPD.k)===UPD.target)};document.body.appendChild(b)}
+ b.textContent='已有新版本，點這裡更新'}
+function reloadFresh(){if(window.__reloading)return;window.__reloading=1;location.replace(location.pathname+'?u='+Date.now()+location.hash)}
+function applyUpdate(hard){updBar(false);toast('正在更新到新版…');ssS(UPD.k,UPD.target||'x');
+ if(!hard&&UPD.reg){try{if(UPD.reg.waiting)UPD.reg.waiting.postMessage('skip');UPD.reg.update()}catch(e){}setTimeout(reloadFresh,900);return}
+ ssS(UPD.k+'H',UPD.target||'x');
+ var done=0,fin=function(){if(!done){done=1;reloadFresh()}};
+ try{var p=[];
+  if(window.caches&&caches.keys)p.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf(UPD.pfx)===0}).map(function(k){return caches['delete'](k)}))}));
+  if(UPD.reg)p.push(UPD.reg.unregister());
+  Promise.all(p).then(fin,fin)}catch(e){}
+ setTimeout(fin,1500)}
+function onNewVersion(v){if(!v||v===APPVER)return;UPD.target=v;
+ if(updBusy()){UPD.pending=true;updBar(true);if(!UPD.tm)UPD.tm=setInterval(updIdle,20000);return}
+ if(ssG(UPD.k+'H')===v){updBar(true);return}
+ applyUpdate(ssG(UPD.k)===v)}
+function updIdle(){if(UPD.pending&&!updBusy()){UPD.pending=false;if(UPD.tm){clearInterval(UPD.tm);UPD.tm=0}onNewVersion(UPD.target)}}
+function chkUpd(manual){if(navigator.onLine===false){if(manual)toast('現在連不上，稍後再試');return}
+ try{if(UPD.reg)UPD.reg.update()}catch(e){}
+ verFetch(function(v){if(v===APPVER){if(manual)toast('已經是最新版');return}
+  if(manual){UPD.target=v;applyUpdate(true)}else onNewVersion(v)},function(){if(manual)toast('現在連不上，稍後再試')})}
+function forceUpd(){UPD.target=UPD.target||APPVER;applyUpdate(true)}
+function initUpd(){if(!/^https?:/.test(location.protocol))return;
+ if(/[?&]u=\d+/.test(location.search)&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+ if('serviceWorker' in navigator){var sw=navigator.serviceWorker;
+  sw.register('sw.js',{updateViaCache:'none'}).then(function(reg){UPD.reg=reg;
+   var track=function(w){if(w)w.addEventListener('statechange',function(){if(w.state==='installed'&&sw.controller)chkUpd()})};
+   track(reg.installing);track(reg.waiting);reg.addEventListener('updatefound',function(){track(reg.installing)})})['catch'](function(){});
+  sw.addEventListener('message',function(e){var d=e.data||{};if(d.t==='sw-updated'&&d.v&&d.v!==APPVER)onNewVersion(d.v)});
+  sw.addEventListener('controllerchange',function(){if(UPD.target&&UPD.target!==APPVER&&!updBusy())reloadFresh()})}
+ setTimeout(chkUpd,2500);setInterval(chkUpd,30*60*1000);
+ document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chkUpd()});
+ window.addEventListener('pageshow',function(e){if(e.persisted)chkUpd()});
+ window.addEventListener('online',function(){chkUpd()})}
 
 /* ── 啟動 ── */
 function splash(){var d=document.createElement('div');d.id='splash';d.innerHTML='<img src="img/cover-tc.jpg" alt="321世界地理"><p>地和其中所充滿的，世界和住在其間的，都屬耶和華。<br>認識神所造的地球、列國，和福音在全地的腳蹤。</p><button class="btn g" style="font-size:20px;padding:12px 40px">進入</button>';d.onclick=function(){d.parentNode.removeChild(d);ST.seen=1;save()};document.body.appendChild(d)}
 app=$('app');load();skin();
 var need=3;function ready(){if(--need)return;var i,s={};for(i=0;i<MAP.length;i++)if(MAP[i][0])s[MAP[i][0]]=1;for(i=0;i<C.length;i++){C[i].shape=!!s[C[i].id];CI[C[i].id]=C[i]}
- if(!ST.seen&&!location.hash)splash();route();setTimeout(chkUpd,3000)}
+ if(!ST.seen&&!location.hash)splash();route();initUpd()}
 getj('data/countries.json',function(d){C=d||[];ready()});
 getj('data/map.json',function(d){MAP=d||[];ready()});
 getj('data/text.json',function(d){if(d)TX=d;ready()});
-document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chkUpd()});
-if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js').catch(function(){})});
 </script>
 </body>
 </html>

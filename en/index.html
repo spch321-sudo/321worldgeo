@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321 World Geography">
 <meta property="og:image" content="../img/cover-en.jpg">
-<link rel="stylesheet" href="../spk.css?v=1.0.202612252259">
+<link rel="stylesheet" href="../spk.css?v=1.0.202612260909">
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#1d2433;--sub:#667085;--line:#dbe3ef;--navy:#0b2a66;--gold:#c58a00;--sea:#cfe6f7;--land:#e9e3d2;--fs:19px;
 --spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0b2a66;--spk-bar-on:#ffd35c;--spk-now:#ffe9a8;--spk-bar-z:55;--spk-bar-gap-right:60px}
@@ -119,10 +119,10 @@ body.dark .mapw path{stroke:#0f1420}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="../tts321.js?v=1.0.202612252259"></script>
-<script src="../bgm321.js?v=1.0.202612252259"></script>
+<script src="../tts321.js?v=1.0.202612260909"></script>
+<script src="../bgm321.js?v=1.0.202612260909"></script>
 <script>
-var APPVER='1.0.202612252259',LANG='en',KEY='wg321';
+var APPVER='1.0.202612260909',LANG='en',KEY='wg321';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',hist:'https://spch321-sudo.github.io/321worldhistory/',bible:'https://spch321-sudo.github.io/bible/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},cur='earth',arg='',app;
 function $(i){return document.getElementById(i)}
@@ -288,7 +288,7 @@ function qAns(k){var q=QZ.qs[QZ.i],i;if(QZ.done)return;QZ.done=1;for(i=0;i<q.o.l
 function vMe(){$('ttl').textContent='Me';var rd=0,pr=0,k;for(k in ST.read)if(ST.read[k])rd++;for(k in ST.pray)if(ST.pray[k])pr++;
  var h='<div class="card"><h3>My progress</h3><div class="pst"><span><b>'+rd+'</b>Earth chapters read (of '+TX.earth.length+')</span><span><b>'+pr+'</b>Countries prayed for (of '+C.length+')</span><span><b>'+(ST.best||0)+'</b>Best quiz score</span></div></div>';
  h+='<div class="card"><h3>Settings</h3><p>Text size</p><div class="chips">'+['Standard','Large','Extra large'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>Display</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">Light</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">Dark</button></div><div class="acts"><button class="btn o" onclick="swLang()">🌐 Language</button><button class="btn o" onclick="BGM321.open()">🎵 Background music</button></div></div>';
- h+='<div class="card"><h3>More</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 How to use</button><button class="btn o" onclick="go(\'src\')">📚 Sources</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321 World History</a><button class="btn o" onclick="chkUpd(1)">🔄 Check for updates</button></div><p class="sub">Version '+APPVER+'<br>Xinpu Friend Church · Kingdom 321 Air Fellowship</p></div>';
+ h+='<div class="card"><h3>More</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 How to use</button><button class="btn o" onclick="go(\'src\')">📚 Sources</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321 World History</a><button class="btn o" onclick="chkUpd(1)">🔄 Check for updates</button><button class="btn o" onclick="forceUpd()">Force update</button></div><p class="sub">Version '+APPVER+'<br>Xinpu Friend Church · Kingdom 321 Air Fellowship</p></div>';
  app.innerHTML=h}
 function vSrc(){$('ttl').textContent='Sources';app.innerHTML='<div class="card"><h3>Sources</h3><p><b>Country facts and religion figures</b>: the final edition of the CIA World Factbook (public domain). The Factbook stopped being updated in February 2026, so the figures in this app are “as of early 2026.” The survey year of the religion figures differs from country to country and is shown on each country’s page.</p><p><b>Map</b>: Natural Earth (public domain), 1:110 million scale. Borders are a rough sketch only and do not express any position.</p><p><b>Country names</b>: the English edition uses common English names.</p><p><b>Languages, neighbors, landlocked status</b>: the mledoze/countries dataset (ODbL license).</p><p><b>Scripture</b>: World English Bible (public domain).</p><p><b>Church notes, Gospel Trail, Bible Lands</b>: written by our fellowship, keeping to generally accepted history. Uncertain dates are marked “about,” and traditional accounts are marked as tradition.</p><p class="sub">If you find a mistake, please tell your leader and we will correct it.</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ Back to Me</button></div>'}
 function vHelp(){$('ttl').textContent='How to use';var S=[['🌍 Earth','At the top is “Pray for this nation today,” with a different country each day. Below are eight short readings. Tap one to read it.','Tap “▶ Read aloud” to listen. Tap “🎵 Background music” to add music.','When you finish, tap “I have finished this reading.” The number in the list turns into a green check mark.'],
@@ -323,26 +323,63 @@ function speak(){if(!ttsInit()){toast('The reader has not loaded yet. Please try
 function stopSpeak(){try{if(window.TTS321&&TTSOK)TTS321.stop()}catch(e){}}
 
 
-function chkUpd(manual){var x=new XMLHttpRequest();x.open('GET','../version.json?t='+Date.now());x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v}catch(e){}
- if(!v){if(manual)toast('Cannot connect right now. Please try again later');return}
- if(v===APPVER){if(manual)toast('You have the latest version');return}
- var tried='';try{tried=sessionStorage.getItem('wg_upd')||''}catch(e){}
- if(tried===v&&!manual)return;try{sessionStorage.setItem('wg_upd',v)}catch(e){}
- if(window.TTS321&&TTSOK&&TTS321.isOn()&&!manual)return;
- var fin=function(){location.reload()};
- if(window.caches&&caches.keys)caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('wg321-')===0}).map(function(k){return caches.delete(k)}))}).then(fin,fin);else fin()};
- x.onerror=function(){if(manual)toast('Cannot connect right now. Please try again later')};x.send()}
+var UPD={reg:null,target:'',pending:false,tm:0,pfx:'wg321-',k:'wg_upd'};
+function ssG(k){try{return sessionStorage.getItem(k)||''}catch(e){return ''}}
+function ssS(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
+function updBusy(){try{
+ if(window.TTS321&&TTSOK&&TTS321.isOn())return 1;
+ if(typeof LV!=='undefined'&&LV&&LV.on)return 1;
+ if(typeof SO!=='undefined'&&SO&&SO.play)return 1;
+ var a=document.activeElement;if(a&&a.value&&(a.tagName==='TEXTAREA'||(a.tagName==='INPUT'&&/^(text|search|)$/.test(a.type||''))))return 1;
+ var m=document.querySelectorAll('audio,video'),i;for(i=0;i<m.length;i++)if(!m[i].paused&&!m[i].ended)return 1;
+}catch(e){}return 0}
+function verFetch(ok,fail){var x=new XMLHttpRequest();x.open('GET','../version.json?t='+Date.now(),true);try{x.setRequestHeader('Cache-Control','no-cache')}catch(e){}x.timeout=15000;
+ x.onload=function(){var v='';try{v=JSON.parse(x.responseText).v||''}catch(e){}if(v)ok(v);else if(fail)fail()};
+ x.onerror=x.ontimeout=function(){if(fail)fail()};x.send()}
+function updBar(on){var b=$('updbar');if(!on){if(b)b.parentNode.removeChild(b);return}
+ if(!b){b=document.createElement('div');b.id='updbar';b.setAttribute('role','button');b.style.cssText='position:fixed;left:12px;right:12px;bottom:calc(84px + env(safe-area-inset-bottom));z-index:98;background:#b8860b;color:#fff;font-weight:700;text-align:center;padding:14px 12px;border-radius:14px;box-shadow:0 4px 16px rgba(0,0,0,.4);cursor:pointer';b.onclick=function(){applyUpdate(ssG(UPD.k)===UPD.target)};document.body.appendChild(b)}
+ b.textContent='A new version is ready. Tap here to update'}
+function reloadFresh(){if(window.__reloading)return;window.__reloading=1;location.replace(location.pathname+'?u='+Date.now()+location.hash)}
+function applyUpdate(hard){updBar(false);toast('Updating to the new version…');ssS(UPD.k,UPD.target||'x');
+ if(!hard&&UPD.reg){try{if(UPD.reg.waiting)UPD.reg.waiting.postMessage('skip');UPD.reg.update()}catch(e){}setTimeout(reloadFresh,900);return}
+ ssS(UPD.k+'H',UPD.target||'x');
+ var done=0,fin=function(){if(!done){done=1;reloadFresh()}};
+ try{var p=[];
+  if(window.caches&&caches.keys)p.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf(UPD.pfx)===0}).map(function(k){return caches['delete'](k)}))}));
+  if(UPD.reg)p.push(UPD.reg.unregister());
+  Promise.all(p).then(fin,fin)}catch(e){}
+ setTimeout(fin,1500)}
+function onNewVersion(v){if(!v||v===APPVER)return;UPD.target=v;
+ if(updBusy()){UPD.pending=true;updBar(true);if(!UPD.tm)UPD.tm=setInterval(updIdle,20000);return}
+ if(ssG(UPD.k+'H')===v){updBar(true);return}
+ applyUpdate(ssG(UPD.k)===v)}
+function updIdle(){if(UPD.pending&&!updBusy()){UPD.pending=false;if(UPD.tm){clearInterval(UPD.tm);UPD.tm=0}onNewVersion(UPD.target)}}
+function chkUpd(manual){if(navigator.onLine===false){if(manual)toast('Cannot connect right now. Please try again later');return}
+ try{if(UPD.reg)UPD.reg.update()}catch(e){}
+ verFetch(function(v){if(v===APPVER){if(manual)toast('You have the latest version');return}
+  if(manual){UPD.target=v;applyUpdate(true)}else onNewVersion(v)},function(){if(manual)toast('Cannot connect right now. Please try again later')})}
+function forceUpd(){UPD.target=UPD.target||APPVER;applyUpdate(true)}
+function initUpd(){if(!/^https?:/.test(location.protocol))return;
+ if(/[?&]u=\d+/.test(location.search)&&history.replaceState){try{history.replaceState(null,'',location.pathname+location.hash)}catch(e){}}
+ if('serviceWorker' in navigator){var sw=navigator.serviceWorker;
+  sw.register('../sw.js',{updateViaCache:'none'}).then(function(reg){UPD.reg=reg;
+   var track=function(w){if(w)w.addEventListener('statechange',function(){if(w.state==='installed'&&sw.controller)chkUpd()})};
+   track(reg.installing);track(reg.waiting);reg.addEventListener('updatefound',function(){track(reg.installing)})})['catch'](function(){});
+  sw.addEventListener('message',function(e){var d=e.data||{};if(d.t==='sw-updated'&&d.v&&d.v!==APPVER)onNewVersion(d.v)});
+  sw.addEventListener('controllerchange',function(){if(UPD.target&&UPD.target!==APPVER&&!updBusy())reloadFresh()})}
+ setTimeout(chkUpd,2500);setInterval(chkUpd,30*60*1000);
+ document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chkUpd()});
+ window.addEventListener('pageshow',function(e){if(e.persisted)chkUpd()});
+ window.addEventListener('online',function(){chkUpd()})}
 
 
 function splash(){var d=document.createElement('div');d.id='splash';d.innerHTML='<img src="../img/cover-en.jpg" alt="321 World Geography"><p>The earth is Yahweh’s, with its fullness; the world, and those who dwell in it.<br>Get to know the earth God made, the nations, and the footsteps of the gospel.</p><button class="btn g" style="font-size:20px;padding:12px 40px">Enter</button>';d.onclick=function(){d.parentNode.removeChild(d);ST.seen=1;save()};document.body.appendChild(d)}
 app=$('app');load();skin();
 var need=3;function ready(){if(--need)return;var i,s={};for(i=0;i<MAP.length;i++)if(MAP[i][0])s[MAP[i][0]]=1;for(i=0;i<C.length;i++){C[i].shape=!!s[C[i].id];CI[C[i].id]=C[i]}
- if(!ST.seen&&!location.hash)splash();route();setTimeout(chkUpd,3000)}
+ if(!ST.seen&&!location.hash)splash();route();initUpd()}
 getj('data/countries.json',function(d){C=d||[];ready()});
 getj('data/map.json',function(d){MAP=d||[];ready()});
 getj('data/text.json',function(d){if(d)TX=d;ready()});
-document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')chkUpd()});
-if('serviceWorker' in navigator)window.addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})});
 </script>
 </body>
 </html>
