@@ -70,3 +70,7 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 ## 經文地名連結（geolink/）
 
 `tools/geolink_build.py` 產生 `geolink/geo321.zh/zs/en.json`（哪一節的哪個名字連到哪個地名頁），執行檔是 `geolink/geo321.js`。互動聖經（bible）與讀經音樂（321biblemusic）用的是複製過去的檔案：改了 `src/places/names.txt` 就重跑、重新複製，並更新那兩個 App 的版本號。地名代號（`#/p/…`）不要改，否則連結會失效。
+
+## 聖經講義的單卷地名連結（geobook321.js）
+
+`python3 tools/geobook_build.py <書卷序號，0 起> <講義 repo>/geobook321.js`：把 `geolink/geo321.js`、`geolink/geobook.js` 和那一卷的繁／簡／英資料合成一個檔，講義在 `</body>` 前載入即可，不必改講義原本的程式。先跑 `tools/geolink_build.py`。地名資料有更新時，要重新產生各卷的檔並升版本。腓利門書、雅各書、約翰一二三書的經文沒有地名，不產生。
