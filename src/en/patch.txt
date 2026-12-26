@@ -177,9 +177,9 @@ esc(p.e)+(p.o?'　'+esc(p.o):'')
 ====
 '<p class="sub">Stop '+(i+1)+' of '+n+' · '+
 @@@@
-(j.g==='jesus'?'耶穌':'保羅')+'：'+
+esc(JG[j.g][1])+'：'+
 ====
-(j.g==='jesus'?'Jesus':'Paul')+': '+
+esc(JG[j.g][1])+': '+
 @@@@
 t.charCodeAt(i)>255?1:.56
 ====

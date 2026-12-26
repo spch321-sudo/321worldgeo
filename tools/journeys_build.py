@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 行蹤地圖：由 build.py 最後 exec。來源 src/journeys.txt；產出 data/journeys.json、sc/、en/。加 --sea 會列出海路壓到陸地、陸路走進海裡的路段。
+# 行蹤地圖：由 build.py 最後 exec。「@站序（0 起）|顏色|緯度,經度;…」是支派地業的範圍，照地圖的海岸線裁切。走法 x＝不畫路線。來源 src/journeys.txt；產出 data/journeys.json、sc/、en/。加 --sea 會列出海路壓到陸地、陸路走進海裡的路段。
 def _journeys():
     PP = dict((p['k'], p) for p in json.load(io.open(ROOT + '/data/places.json', encoding='utf-8')))
     BIX = dict((b['azh'], i) for i, b in enumerate(toc))
@@ -19,7 +19,26 @@ def _journeys():
                 o.append(L(L(A1, A2, T[0], T[2], t), L(A2, A3, T[1], T[3], t), T[1], T[2], t))
         return o
     Z = []; E = []; J = K = None
+    def land():
+        from shapely.geometry import Polygon
+        from shapely.ops import unary_union
+        a = []
+        for c in json.load(io.open(ROOT + '/data/holymap.json', encoding='utf-8'))['c']:
+            for ring in c[1].split('M'):
+                q = [tuple(float(v) for v in w.split()) for w in ring.replace('Z', '').split('L') if w.strip()]
+                if len(q) > 3 and max(v[0] for v in q) > 592 and min(v[0] for v in q) < 603: a.append(Polygon(q).buffer(0))
+        return unary_union(a).buffer(.004)
+    LAND = None
     for l in lines('src/journeys.txt'):
+        if l.startswith('@'):
+            from shapely.geometry import Polygon
+            if LAND is None: LAND = land()
+            i, col, q = l[1:].split('|'); g = Polygon([xy(*[float(v) for v in w.split(',')]) for w in q.split(';')])
+            if not g.is_valid: print('!! 地業範圍交叉', J['st'][int(i)]['n'])
+            g = g.buffer(0).intersection(LAND)
+            d = ''.join('M' + 'L'.join('%.3f %.3f' % v for v in list(h.exterior.coords)[:-1]) + 'Z' for h in (g.geoms if hasattr(g, 'geoms') else [g]) if h.geom_type == 'Polygon' and h.area > .002)
+            for O in (J, K): O.setdefault('a', []).append([int(i), col, d])
+            continue
         if l.startswith('## '):
             p = [x.strip() for x in l[3:].split('|')] + ['']
             b = {'id': p[0], 'g': p[1], 'c': p[2], 'b': p[9], 'st': []}
@@ -34,8 +53,8 @@ def _journeys():
         pt = xy(la, lo); r = [BIX[m.group(1)], int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))]
         dg = 5 if J['b'] else 3; s = {'x': [round(v, dg) for v in pt], 'r': r}
         if k: s['k'] = k
-        if p[4]: s['m'] = p[4]
-        if prev: s['l'] = [[round(v, dg) for v in q] for q in curve([prev] + [xy(*[float(x) for x in w.split(',')]) for w in p[5].split(';') if w] + [pt])]
+        if p[4] and p[4] != 'x': s['m'] = p[4]
+        if prev and p[4] != 'x': s['l'] = [[round(v, dg) for v in q] for q in curve([prev] + [xy(*[float(x) for x in w.split(',')]) for w in p[5].split(';') if w] + [pt])]
         prev = pt; J['st'].append(dict(s, n=p[1], t=p[6], d=p[7])); K['st'].append(dict(s, n=p[2], t=p[8], d=p[9]))
         if re.search(u'[\u3400-\u9fff]', p[2] + p[8] + p[9]): print('!! 行蹤英文有中文', l[:30])
     dump(ROOT + '/data', 'journeys.json', Z); dump(ROOT + '/en/data', 'journeys.json', E)
@@ -47,7 +66,7 @@ def _journeys():
         from shapely.ops import unary_union
         land = unary_union([shape(f['geometry']).buffer(0) for f in json.load(io.open('/home/claude/ext/ne/geojson/ne_10m_land.geojson'))['features']]); ll = lambda q: (q[0] / 1000 * 360 - 180, 90 - q[1] / 500 * 180)
         for j in Z:
-            if j['b']: continue
+            if j['b'] or 'a' in j: continue
             for i, s in enumerate(j['st'][1:], 2):
                 L = LineString([ll(q) for q in s['l']]); d = L.intersection(land).length if s.get('m') else L.difference(land).length
                 if d > .12: print('  ', j['id'], i, s['n'], '海路壓陸地' if s.get('m') else '陸路進海', round(d, 2), '/', round(L.length, 2))

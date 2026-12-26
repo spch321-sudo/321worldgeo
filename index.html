@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321世界地理">
 <meta property="og:image" content="img/cover-tc.jpg">
-<link rel="stylesheet" href="spk.css?v=1.0.202612262116">
+<link rel="stylesheet" href="spk.css?v=1.0.202612270751">
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#1d2433;--sub:#667085;--line:#dbe3ef;--navy:#0b2a66;--gold:#c58a00;--sea:#cfe6f7;--land:#e9e3d2;--fs:19px;
 --spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0b2a66;--spk-bar-on:#ffd35c;--spk-now:#ffe9a8;--spk-bar-z:55;--spk-bar-gap-right:60px}
@@ -103,6 +103,7 @@ body.dark .mapw path.lk{stroke:#35547c}body.dark .mapw path.rv{stroke:#3f6ea6}
 .mapw .nb{fill:#4a6fa5;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}
 .mapw .jl{fill:none;stroke-width:3px;stroke-linejoin:round;stroke-linecap:round;opacity:.9}.mapw .jl.sea{stroke-dasharray:7 5}
 .mapw .jl.off,.mapw .jg.off{opacity:.18}.mapw .jl.on{stroke-width:5px;opacity:1}
+.mapw .ja{stroke:#6b7280;stroke-width:1px;fill-opacity:.85}.mapw .ja.off{fill-opacity:.35}.mapw .ja.on{fill-opacity:1;stroke:#c21;stroke-width:2.5px}body.dark .mapw .ja{fill-opacity:.45;stroke:#cbd5e1}body.dark .mapw .ja.off{fill-opacity:.18}body.dark .mapw .ja.on{fill-opacity:.75;stroke:#ffb08a}
 .mapw .jg path{stroke:none}.mapw .jg rect{stroke:#fff;stroke-width:1.5px;vector-effect:non-scaling-stroke}.mapw .jg .n{fill:#fff;stroke:none;font-weight:700}
 .mapw .jg.on rect{fill:#ffb300;stroke:#111}.mapw .jg.on .n{fill:#111}.mapw .jg.on .lb{fill:#c21;font-weight:800}body.dark .mapw .jg.on .lb{fill:#ffb08a}
 .mapw .jw{fill:#fffaf0;stroke:#8a6d3b;stroke-width:2.5px}.mapw .jt{fill:#f0dfae;stroke:#8a6d3b;stroke-width:1.5px}.mapw .jo{fill:#cfdcb4;stroke:none}.mapw .jv{fill:none;stroke:#8fbbdc;stroke-width:3px}.mapw .js{fill:#6b5a36;font-weight:500}
@@ -147,10 +148,10 @@ body.dark .mapw .jw{fill:#3a3f52}body.dark .mapw .jt{fill:#57502f}body.dark .map
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.0.202612262116"></script>
-<script src="bgm321.js?v=1.0.202612262116"></script>
+<script src="tts321.js?v=1.0.202612270751"></script>
+<script src="bgm321.js?v=1.0.202612270751"></script>
 <script>
-var APPVER='1.0.202612262116',LANG='tc',KEY='wg321';
+var APPVER='1.0.202612270751',LANG='tc',KEY='wg321';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',hist:'https://spch321-sudo.github.io/321worldhistory/',bible:'https://spch321-sudo.github.io/bible/'};
 var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},PL=null,PI={},HM=null,cur='earth',arg='',app;
 function $(i){return document.getElementById(i)}
@@ -356,7 +357,7 @@ function vPlace(){if(!PL||!HM){app.innerHTML='<div class="card"><p class="sub">�
  var same=PL.filter(function(a){return a!==p&&a.n===p.n});if(same.length)h+='<div class="card"><h3>同名的其他地方</h3><div class="pl">'+same.map(pBtn).join('')+'</div></div>';
  h+='<div class="acts"><button class="btn o" onclick="go(\'bible\')">‹ 回到地名搜尋</button></div>';
  app.innerHTML=h;if(p.x)mapBind('pm',vb,function(c,m){if(m!=null)go('p',near[+m].k)},1);
- needJ(function(){if(cur!=='p'||arg!==p.k||!$('pj'))return;var h='';JR.forEach(function(j){j.st.forEach(function(t,i){if(t.k===p.k)h+='<button class="chip" onclick="JS={id:\''+j.id+'\',i:'+i+'};go(\'j\',\''+j.id+'\')">'+(j.g==='jesus'?'耶穌':'保羅')+'：'+esc(t.t)+'</button>'})});if(h)$('pj').innerHTML='<div class="card"><h3>耶穌和保羅在這裡</h3><div class="chips">'+h+'</div></div>'},1)}
+ needJ(function(){if(cur!=='p'||arg!==p.k||!$('pj'))return;var h='';JR.forEach(function(j){j.st.forEach(function(t,i){if(t.k===p.k)h+='<button class="chip" onclick="JS={id:\''+j.id+'\',i:'+i+'};go(\'j\',\''+j.id+'\')">'+esc(JG[j.g][1])+'：'+esc(t.t)+'</button>'})});if(h)$('pj').innerHTML='<div class="card"><h3>行蹤地圖上的這裡</h3><div class="chips">'+h+'</div></div>'},1)}
 function rfHTML(p,max){var h='',n=0,B=p.r.split('|'),i,j,k;for(i=0;i<B.length&&n<max;i++){var x=B[i].indexOf(':'),b=+B[i].slice(0,x),cs=B[i].slice(x+1).split(';');h+='<h4>'+BKS[b]+'</h4>';
   for(j=0;j<cs.length&&n<max;j++){var y=cs[j].split(':'),vs=y[1].split(',');for(k=0;k<vs.length&&n<max;k++){n++;h+='<button onclick="vSheet('+b+','+y[0]+','+vs[k]+')">'+y[0]+':'+vs[k]+'</button>'}}}
  if(p.z>max)h+='<div class="acts"><button class="btn o" onclick="$(\'rfs\').innerHTML=rfHTML(PI[\''+p.k+'\'],9999)">看全部 '+p.z+' 節</button></div>';return h}
@@ -369,10 +370,20 @@ function vSheet(b,c,v,z){var s=shOf(b),lg={tc:'zh',sc:'zs',en:'en'}[LANG],t=BKS[
  vSheet.c=location.hash;if(SHD[s]){fin();return}show('正在取經文…');
  var x=new XMLHttpRequest();x.open('GET','/bible/bible.'+lg+'.'+s+'.json');x.onload=function(){try{SHD[s]=JSON.parse(x.responseText);fin()}catch(e){x.onerror()}};x.onerror=function(){if(vSheet.w===t)show('現在取不到經文，請連上網路再試。')};x.send()}
 
-/* ── 行蹤地圖：耶穌的服侍、保羅三次宣教（資料由 tools/journeys_build.py 產生）── */
-var JR=null,JS={id:'',i:-1},JLIM=[597.78,161.60,598.02,161.78],JG={jesus:['耶穌一生的服侍行蹤','耶穌'],paul:['保羅三次宣教行程','保羅']};
+/* ── 行蹤地圖：出埃及、得地為業、耶穌的服侍、保羅三次宣教（資料由 tools/journeys_build.py 產生）── */
+var JR=null,JS={id:'',i:-1},JLIM=[597.78,161.60,598.02,161.78],JGO=['exodus','joshua','jesus','paul'],JG={
+ exodus:['以色列人出埃及的行蹤','出埃及','🐑','從蘭塞到摩押平原，走了四十年，分成四段。站口照民數記第 33 章，再加上出埃及記、民數記、申命記所記的事。許多地點今天已經不能確定，路線和年代都是大約。'],
+ joshua:['約書亞帶領得地為業的行蹤','得地為業','🌾','從過約旦河到分地為業，照約書亞記分成四段行程，另有一張十二支派地業的圖。路線、年代和界線都是大約。'],
+ jesus:['耶穌一生的服侍行蹤','耶穌','✝️','從伯利恆到橄欖山，分成七個階段。福音書不完全照時間排，先後次序是綜合四卷福音書的一種常見排法，年代都是大約。受難週另有一張耶路撒冷的圖。'],
+ paul:['保羅三次宣教行程','保羅','⛵','從安提阿出發，三次往外邦去。年代都是大約，陸路的走法是照當時的道路推想的。']};
+function jGrp(){if(JG[arg])return arg;var j=JR.filter(function(x){return x.id===arg})[0];return j?j.g:'jesus'}
+function jGB(g,c){return '<button class="btn '+c+'" onclick="go(\'j\',\''+g+'\')">'+JG[g][2]+' '+JG[g][0]+'</button>'}
+/* ── 圖例：出埃及和得地為業的虛線是走乾地過去 ── */
+function jLg(j){return j.a?['支派的界線都是大約']:j.g==='exodus'||j.g==='joshua'?['━ 行走的路線'].concat(j.id==='x1'?['┅ 走乾地過紅海']:j.id==='u1'?['┅ 走乾地過約旦河']:[]):['━ 陸路','┅ 海路']}
+/* ── 支派的地業：畫在地上、湖海和路線下面 ── */
+function jArea(j){return (j.a||[]).map(function(a){return '<path class="ja" data-i="'+a[0]+'" fill="'+a[1]+'" d="'+a[2]+'"/>'}).join('')}
 function needJ(ok,quiet){if(JR){ok();return}getj('data/journeys.json',function(d){if(d&&d.length){JR=d;ok()}else if(!quiet)app.innerHTML='<div class="card"><p>行蹤資料沒有載入。</p><div class="acts"><button class="btn g" onclick="route()">再試一次</button></div></div>'})}
-function jEntry(){return '<div class="card"><h3>行蹤地圖</h3><div class="acts" style="margin-bottom:0"><button class="btn g" onclick="go(\'j\',\'jesus\')">✝️ 耶穌一生的服侍行蹤</button><button class="btn g" onclick="go(\'j\',\'paul\')">⛵ 保羅三次宣教行程</button></div></div>'}
+function jEntry(){return '<div class="card"><h3>行蹤地圖</h3><div class="acts" style="margin-bottom:0">'+JGO.map(function(g){return jGB(g,'g')}).join('')+'</div></div>'}
 function jW(t){var w=0,i;for(i=0;i<t.length;i++)w+=t.charCodeAt(i)>255?1:.56;return w}
 /* ── 耶路撒冷示意圖：第一世紀城牆的大略位置 ── */
 function jXY(a){return a.map(function(p){return ((p[1]+180)/.36).toFixed(4)+' '+((90-p[0])/.36).toFixed(4)})}
@@ -385,8 +396,8 @@ function jJer(){function pg(a){return 'M'+jXY(a).join('L')}function lb(la,lo,t){
 /* ── 畫出路線；o：jr 行程、sel 選到的站、w 畫面寬（地圖單位）、h 高、k 字的比例、multi 總覽 ── */
 function jDraw(o){var h='',i,j,q,J=o.jr,W=o.vb[2],f=W*o.k/1000,G=[],GI={},m,box=[],pad=5;
  if(J[0].b)h+='<path d="M'+JLIM[0]+' '+JLIM[1]+'H'+JLIM[2]+'V'+JLIM[3]+'H'+JLIM[0]+'Z" fill="var(--land)" style="stroke:none"/>'+jJer();
- else{for(i=0;i<HM.c.length;i++)h+='<path d="'+HM.c[i][1]+'" fill="var(--land)"/>';for(i=0;i<HM.l.length;i++)h+='<path class="lk" d="'+HM.l[i]+'"/>';for(i=0;i<HM.r.length;i++)h+='<path class="rv" d="'+HM.r[i]+'"/>'}
- J.forEach(function(jr){if(o.multi&&jr.b)return;jr.st.forEach(function(t,n){if(t.l){h+='<path class="jl'+(t.m?' sea':'')+'" data-i="'+n+'" stroke="'+jr.c+'" style="stroke:'+jr.c+'" d="M'+t.l.map(function(p){return p[0]+' '+p[1]}).join('L')+'"/>';
+ else{for(i=0;i<HM.c.length;i++)h+='<path d="'+HM.c[i][1]+'" fill="var(--land)"/>';if(!o.multi)h+=jArea(J[0]);for(i=0;i<HM.l.length;i++)h+='<path class="lk" d="'+HM.l[i]+'"/>';for(i=0;i<HM.r.length;i++)h+='<path class="rv" d="'+HM.r[i]+'"/>'}
+ J.forEach(function(jr){if(o.multi&&(jr.b||jr.a))return;jr.st.forEach(function(t,n){if(t.l){h+='<path class="jl'+(t.m?' sea':'')+'" data-i="'+n+'" stroke="'+jr.c+'" style="stroke:'+jr.c+'" d="M'+t.l.map(function(p){return p[0]+' '+p[1]}).join('L')+'"/>';
    var len=0,L=t.l,a,b,d,z;for(z=1;z<L.length;z++)len+=Math.sqrt(Math.pow(L[z][0]-L[z-1][0],2)+Math.pow(L[z][1]-L[z-1][1],2));
    if(len>60*f){d=0;for(z=1;z<L.length;z++){a=L[z-1];b=L[z];var e=Math.sqrt(Math.pow(b[0]-a[0],2)+Math.pow(b[1]-a[1],2));if(d+e>=len*.55)break;d+=e}
     h+='<g class="jg ar" data-i="'+n+'" data-x="'+((a[0]+b[0])/2)+'" data-y="'+((a[1]+b[1])/2)+'" data-r="'+(Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI).toFixed(1)+'"><path d="M16 0L-12 13L-5 0L-12 -13Z" style="fill:'+jr.c+'"/></g>'}}
@@ -404,26 +415,27 @@ function jDraw(o){var h='',i,j,q,J=o.jr,W=o.vb[2],f=W*o.k/1000,G=[],GI={},m,box=
   g.l=best[1];g.lw=w;g.fs=fs;g.lh=H;box.push([cx+g.l[0],cy+g.l[1],w,H,g,1])});
  G.forEach(function(g){h+='<g class="jg st1" data-x="'+g.x[0]+'" data-y="'+g.x[1]+'" data-v="'+g.v.join(',')+'"'+(o.multi?'':' data-m="'+g.v[0]+'"')+'>'+(Math.abs(g.dx)+Math.abs(g.dy)>6?'<path d="M0 0L'+g.dx.toFixed(1)+' '+g.dy.toFixed(1)+'" style="stroke:'+g.c+';stroke-width:2px;fill:none"/><circle class="jd" r="8" fill="'+g.c+'"/>':'')+'<rect x="'+(g.dx-g.w/2)+'" y="'+(g.dy-g.h/2)+'"width="'+g.w+'" height="'+g.h+'" rx="'+g.h/2+'" fill="'+(o.multi?'#444':g.c)+'"/>'+(g.t?'<text class="n" x="'+g.dx+'" y="'+(g.dy+10)+'" font-size="28">'+g.t+'</text>':'')+(g.n?'<text class="lb" x="'+(g.dx+g.l[0]+g.lw/2)+'" y="'+(g.dy+g.l[1]+g.lh*.8)+'" font-size="'+g.fs+'">'+esc(g.n)+'</text>':'')+'</g>'});
  return h}
-function jBox(J,ar,k){var a=[],W,H,cx,cy;if(J.length>1)J=J.filter(function(j){return j.id!=='j1'});/* ── 總覽不把埃及算進範圍，免得以色列太小 ── */
- J.forEach(function(j){j.st.forEach(function(t){a.push(t.x);if(t.l)a=a.concat(t.l)})});
+function jBox(J,ar,k){var a=[],W,H,cx,cy;if(J.length>1)J=J.filter(function(j){return j.id!=='j1'&&!j.a});/* ── 總覽不把埃及算進範圍，免得以色列太小 ── */
+ J.forEach(function(j){j.st.forEach(function(t){a.push(t.x);if(t.l)a=a.concat(t.l)});(j.a||[]).forEach(function(t){(t[2].match(/[\d.]+ [\d.]+/g)||[]).forEach(function(q){a.push(q.split(' ').map(Number))})})});
  var x0=1e9,x1=-1e9,y0=1e9,y1=-1e9;a.forEach(function(p){x0=Math.min(x0,p[0]);x1=Math.max(x1,p[0]);y0=Math.min(y0,p[1]);y1=Math.max(y1,p[1])});
  W=(x1-x0)*(1+.24/ (k===1?1:1.6));H=(y1-y0)*(1+(J[0].b?.42:k===1?.16:.12));if(!ar)ar=Math.max(.72,Math.min(1.2,H/W));if(H/W>ar)W=H/ar;H=W*ar;cx=(x0+x1)/2;cy=(y0+y1)/2;return [cx-W/2,cy-H/2,W,H]}
 function vJour(){$('ttl').textContent='行蹤地圖';if(!HM||!PL||!JR){app.innerHTML='<div class="card"><p class="sub">正在載入行蹤地圖…</p></div>';needP.fail=function(){if(cur==='j')app.innerHTML='<div class="card"><p>行蹤資料沒有載入。</p><div class="acts"><button class="btn g" onclick="vJour()">再試一次</button></div></div>'};needP(function(){needJ(function(){if(cur==='j')vJour()})});return}
- var g=arg==='paul'||arg.charAt(0)==='p'?'paul':'jesus',L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,h,vb,i;
+ var g=jGrp(),L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,h,vb,i;
  $('ttl').textContent=JG[g][0];CHCUR={t:one?one.t:JG[g][0]};
  h='<div class="chips"><button class="chip'+(one?'':' on')+'" onclick="go(\'j\',\''+g+'\')">總覽</button>'+L.map(function(j){return '<button class="chip'+(j===one?' on':'')+'" onclick="go(\'j\',\''+j.id+'\')">'+esc(j.t)+'</button>'}).join('')+'</div>';
  if(one)h+='<div class="card"><h3>'+esc(one.t)+'</h3><p class="sub">'+esc(one.y)+'</p><p>'+esc(one.s)+'</p></div>';
- else h+='<div class="card"><h3>'+JG[g][0]+'</h3><p>'+(g==='jesus'?'從伯利恆到橄欖山，分成七個階段。福音書不完全照時間排，先後次序是綜合四卷福音書的一種常見排法，年代都是大約。受難週另有一張耶路撒冷的圖。':'從安提阿出發，三次往外邦去。年代都是大約，陸路的走法是照當時的道路推想的。')+'</p><p class="sub">點上面的階段，或下面的卡片，就能一站一站地走。</p></div>';
- vb=jBox(J,0,1);h+='<div class="mapw"><svg id="jm" viewBox="'+vb.join(' ')+'" xmlns="http://www.w3.org/2000/svg">'+jDraw({jr:J,vb:vb,k:1,multi:!one,fs:one?34:30})+'</svg></div><div class="mapb jmb"><button onclick="mapZoom(\'jm\',.6)" aria-label="放大">＋</button><button onclick="mapZoom(\'jm\',1.67)" aria-label="縮小">－</button><button onclick="mapSet(\'jm\',MV.jm.home)" aria-label="回到原來大小">⟲</button><div class="lg">'+(one?one.b?'<span>示意圖，不是精確的地圖</span>':'<span>━ 陸路</span><span>┅ 海路</span>':L.filter(function(j){return !j.b}).map(function(j){return '<span><i style="background:'+j.c+'"></i>'+esc(j.t)+'</span>'}).join(''))+'</div></div>';
+ else h+='<div class="card"><h3>'+JG[g][0]+'</h3><p>'+JG[g][3]+'</p><p class="sub">點上面的階段，或下面的卡片，就能一站一站地走。</p></div>';
+ vb=jBox(J,0,1);h+='<div class="mapw"><svg id="jm" viewBox="'+vb.join(' ')+'" xmlns="http://www.w3.org/2000/svg">'+jDraw({jr:J,vb:vb,k:1,multi:!one,fs:one?34:30})+'</svg></div><div class="mapb jmb"><button onclick="mapZoom(\'jm\',.6)" aria-label="放大">＋</button><button onclick="mapZoom(\'jm\',1.67)" aria-label="縮小">－</button><button onclick="mapSet(\'jm\',MV.jm.home)" aria-label="回到原來大小">⟲</button><div class="lg">'+(one?one.b?'<span>示意圖，不是精確的地圖</span>':jLg(one).map(function(t){return '<span>'+t+'</span>'}).join(''):L.filter(function(j){return !j.b&&!j.a}).map(function(j){return '<span><i style="background:'+j.c+'"></i>'+esc(j.t)+'</span>'}).join(''))+'</div></div>';
  if(one)h+='<div id="jp"></div><div class="acts"><button class="btn o" onclick="jSave()">🖼 存成圖片</button><button class="btn g" onclick="speak()">▶ 朗讀</button></div><div id="read"><div class="tl">'+one.st.map(function(t,i){return '<div class="st" id="s'+i+'"><i style="background:'+one.c+'">'+(i+1)+'</i><small>'+esc(t.n)+'</small><h3 style="margin:0">'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p><div class="acts" data-noread>'+jBtns(t,i)+'</div></div>'}).join('')+'</div></div>';
  else h+='<div class="acts"><button class="btn o" onclick="jSave()">🖼 存成圖片</button></div><div class="pl">'+L.map(function(j){return '<button onclick="go(\'j\',\''+j.id+'\')" style="border-left:6px solid '+j.c+'"><b>'+esc(j.t)+'</b><i>'+esc(j.y)+'</i><small>'+esc(j.s)+'</small></button>'}).join('')+'</div>';
- i=L.indexOf(one);h+='<div class="acts">'+(one&&L[i+1]?'<button class="btn g" onclick="go(\'j\',\''+L[i+1].id+'\')">下一段：'+esc(L[i+1].t)+' ›</button>':'')+'<button class="btn o" onclick="go(\'j\',\''+(g==='jesus'?'paul':'jesus')+'\')">'+JG[g==='jesus'?'paul':'jesus'][0]+' ›</button><button class="btn o" onclick="go(\'bible\')">‹ 回到聖經地理</button></div>';
+ i=L.indexOf(one);h+='<div class="acts">'+(one&&L[i+1]?'<button class="btn g" onclick="go(\'j\',\''+L[i+1].id+'\')">下一段：'+esc(L[i+1].t)+' ›</button>':'')+JGO.filter(function(x){return x!==g}).map(function(x){return jGB(x,'o')}).join('')+'<button class="btn o" onclick="go(\'bible\')">‹ 回到聖經地理</button></div>';
  app.innerHTML=h;mapBind('jm',vb,function(c,m){if(!one||m==null)return;var v=[],k=+m;one.st.forEach(function(t,n){if(t.x.join()===one.st[k].x.join())v.push(n)});var a=v.indexOf(JS.i);jSel(v[(a+1)%v.length])},J[0].b?2:1);
  if(one){var keep=JS.id===one.id?JS.i:-1;JS={id:one.id,i:-1};jSel(keep)}}
 function jRef(t){return BKS[t.r[0]]+' '+t.r[1]+':'+t.r[2]+(t.r[3]>t.r[2]?'-'+t.r[3]:'')}
 function jBtns(t,i){return '<button class="btn o" onclick="vSheet('+t.r.join(',')+')">📖 '+jRef(t)+'</button><button class="btn o" onclick="jSel('+i+',1)">🗺 看地圖</button>'+(t.k&&PI[t.k]?'<button class="btn o" onclick="go(\'p\',\''+t.k+'\')">地名介紹 ›</button>':'')}
 function jSel(i,up){var one=JR.filter(function(j){return j.id===arg})[0],s=$('jm'),n,e,k,v;if(!one||!s)return;n=one.st.length;JS={id:one.id,i:i};var t=one.st[i],nv='<div class="jnv">';
  e=s.querySelectorAll('.jl,.ar');for(k=0;k<e.length;k++){v=+e[k].getAttribute('data-i');var c=e[k].getAttribute('class').replace(/ (on|off)/g,'');e[k].setAttribute('class',c+(i>=0?v===i?' on':v>i?' off':'':''))}
+ e=s.querySelectorAll('.ja');for(k=0;k<e.length;k++)e[k].setAttribute('class','ja'+(i>=0?+e[k].getAttribute('data-i')===i?' on':' off':''));
  e=s.querySelectorAll('.st1');for(k=0;k<e.length;k++){v=e[k].getAttribute('data-v').split(',').map(Number);e[k].setAttribute('class','jg st1'+(i>=0?v.indexOf(i)>=0?' on':v[0]>i?' off':'':''));if(v.indexOf(i)>=0)s.appendChild(e[k])}
  for(k=0;k<n;k++)$('s'+k).className='st'+(k===i?' on':'');
  if(t){var b=MV.jm.vb;if(b[2]<MV.jm.home[2]-.0001&&(t.x[0]<b[0]+b[2]*.1||t.x[0]>b[0]+b[2]*.9||t.x[1]<b[1]+b[3]*.1||t.x[1]>b[1]+b[3]*.9))mapSet('jm',[t.x[0]-b[2]/2,t.x[1]-b[3]/2,b[2],0])}
@@ -431,11 +443,11 @@ function jSel(i,up){var one=JR.filter(function(j){return j.id===arg})[0],s=$('jm
  $('jp').innerHTML='<div class="card jst">'+(t?'<p class="sub">第 '+(i+1)+' 站／共 '+n+' 站　'+esc(t.n)+'</p><h3 style="margin:0">'+esc(t.t)+'</h3><p>'+esc(t.d)+'</p><div class="acts"><button class="btn o" onclick="vSheet('+t.r.join(',')+')">📖 '+jRef(t)+'</button></div>':'')+nv+'</div></div>';
  if(up){s.parentNode.scrollIntoView({block:'start'});window.scrollBy(0,-70)}}
 /* ── 存成 16:9 的圖片，可以投影或分享 ── */
-function jSave(){var g=arg==='paul'||arg.charAt(0)==='p'?'paul':'jesus',L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,vb=jBox(J,880/1920,.42),T=one?one.t:JG[g][0],n='http://www.w3.org/2000/svg',d=document.createElement('div'),lg='',x=60;
- var tw=0,F;if(!one){J=L=L.filter(function(j){return !j.b});L.forEach(function(j){tw+=jW(j.t)});F=Math.min(26,(1800-L.length*62)/tw)}
+function jSave(){var g=jGrp(),L=JR.filter(function(j){return j.g===g}),one=L.filter(function(j){return j.id===arg})[0],J=one?[one]:L,vb=jBox(J,880/1920,.42),T=one?one.t:JG[g][0],n='http://www.w3.org/2000/svg',d=document.createElement('div'),lg='',x=60;
+ var tw=0,F;if(!one){J=L=L.filter(function(j){return !j.b&&!j.a});L.forEach(function(j){tw+=jW(j.t)});F=Math.min(26,(1800-L.length*62)/tw)}
  if(!one)L.forEach(function(j){lg+='<rect x="'+x+'" y="1034" width="26" height="26" rx="5" fill="'+j.c+'"/><text x="'+(x+36)+'" y="1056" font-size="'+F+'" fill="#1d2433">'+esc(j.t)+'</text>';x+=jW(j.t)*F+62});
- else lg='<text x="60" y="1056" font-size="26" fill="#1d2433">'+(one.b?'示意圖，不是精確的地圖':'━ 陸路　┅ 海路')+'　年代與路線都是大約</text>';
- d.innerHTML='<svg xmlns="'+n+'" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PingFang TC,PingFang SC,Noto Sans CJK TC,Noto Sans TC,Microsoft JhengHei,sans-serif"><style>path{stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}.lk{fill:#cfe6f5;stroke:#8fbbdc}.rv{fill:none;stroke:#7fb2d8;stroke-width:2px}.jl{fill:none;stroke-width:6px;stroke-linejoin:round;stroke-linecap:round}.sea{stroke-dasharray:14 10}.jg path{stroke:none}.jg rect{stroke:#fff;stroke-width:3px;vector-effect:non-scaling-stroke}.jg text{text-anchor:middle;font-weight:700;fill:#1d2433;paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round;vector-effect:non-scaling-stroke}.jg .n{fill:#fff;stroke:none}.jw{fill:#fffaf0;stroke:#8a6d3b;stroke-width:5px}.jt{fill:#f0dfae;stroke:#8a6d3b;stroke-width:3px}.jo{fill:#cfdcb4;stroke:none}.jv{fill:none;stroke:#8fbbdc;stroke-width:6px}.jg .js{fill:#6b5a36;font-weight:500}</style><rect width="1920" height="1080" fill="#fff"/><rect width="1920" height="120" fill="#0b2a66"/><text x="60" y="80" font-size="54" font-weight="800" fill="#fff">'+esc(T)+'</text><text x="1860" y="78" font-size="32" fill="#ffd77a" text-anchor="end">'+(one?esc(one.y):'貴格會新埔教會 · 國度321空中團契')+'</text><svg x="0" y="120" width="1920" height="880" viewBox="'+vb.join(' ')+'" data-k="0.42"><rect x="'+vb[0]+'" y="'+vb[1]+'" width="'+vb[2]+'" height="'+vb[3]+'" fill="#cfe6f5"/>'+jDraw({jr:J,vb:vb,k:.42,multi:!one}).replace(/var\(--land\)/g,'#ece4cf')+'</svg>'+lg+(one?'<text x="1860" y="1056" font-size="24" fill="#667085" text-anchor="end">貴格會新埔教會 · 國度321空中團契</text>':'')+'</svg>';
+ else lg='<text x="60" y="1056" font-size="26" fill="#1d2433">'+(one.b?'示意圖，不是精確的地圖':jLg(one).join('　'))+(one.a?'':'　年代與路線都是大約')+'</text>';
+ d.innerHTML='<svg xmlns="'+n+'" width="1920" height="1080" viewBox="0 0 1920 1080" font-family="PingFang TC,PingFang SC,Noto Sans CJK TC,Noto Sans TC,Microsoft JhengHei,sans-serif"><style>path{stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}.lk{fill:#cfe6f5;stroke:#8fbbdc}.rv{fill:none;stroke:#7fb2d8;stroke-width:2px}.jl{fill:none;stroke-width:6px;stroke-linejoin:round;stroke-linecap:round}.sea{stroke-dasharray:14 10}.ja{stroke:#6b7280;stroke-width:2px;fill-opacity:.85}.jg path{stroke:none}.jg rect{stroke:#fff;stroke-width:3px;vector-effect:non-scaling-stroke}.jg text{text-anchor:middle;font-weight:700;fill:#1d2433;paint-order:stroke;stroke:#fff;stroke-width:6px;stroke-linejoin:round;vector-effect:non-scaling-stroke}.jg .n{fill:#fff;stroke:none}.jw{fill:#fffaf0;stroke:#8a6d3b;stroke-width:5px}.jt{fill:#f0dfae;stroke:#8a6d3b;stroke-width:3px}.jo{fill:#cfdcb4;stroke:none}.jv{fill:none;stroke:#8fbbdc;stroke-width:6px}.jg .js{fill:#6b5a36;font-weight:500}</style><rect width="1920" height="1080" fill="#fff"/><rect width="1920" height="120" fill="#0b2a66"/><text x="60" y="80" font-size="54" font-weight="800" fill="#fff">'+esc(T)+'</text><text x="1860" y="78" font-size="32" fill="#ffd77a" text-anchor="end">'+(one?esc(one.y):'貴格會新埔教會 · 國度321空中團契')+'</text><svg x="0" y="120" width="1920" height="880" viewBox="'+vb.join(' ')+'" data-k="0.42"><rect x="'+vb[0]+'" y="'+vb[1]+'" width="'+vb[2]+'" height="'+vb[3]+'" fill="#cfe6f5"/>'+jDraw({jr:J,vb:vb,k:.42,multi:!one}).replace(/var\(--land\)/g,'#ece4cf')+'</svg>'+lg+(one?'<text x="1860" y="1056" font-size="24" fill="#667085" text-anchor="end">貴格會新埔教會 · 國度321空中團契</text>':'')+'</svg>';
  var S=d.firstChild;jScale(S.querySelector('svg'),vb[2]);toast('正在製作圖片…');
  var im=new Image();im.onerror=function(){toast('圖片沒有做成，請再試一次')};im.onload=function(){var c=document.createElement('canvas');c.width=1920;c.height=1080;var u;try{c.getContext('2d').drawImage(im,0,0,1920,1080);u=c.toDataURL('image/png')}catch(e){im.onerror();return}jSave.u=u;jSave.n=T+'.png';
   sheet('<button class="x" onclick="shut()">✕</button><h3>'+esc(T)+'</h3><img src="'+u+'" alt="'+esc(T)+'" style="width:100%;border-radius:10px;border:1px solid var(--line)"><p class="sub">按「下載」；如果沒有反應，用手指長按圖片，選「儲存圖片」。</p><div class="acts"><a class="btn g" style="text-decoration:none" download="'+esc(jSave.n)+'" href="'+u+'">⬇ 下載</a>'+(navigator.canShare?'<button class="btn o" onclick="jShare()">分享 ›</button>':'')+'</div>')};
@@ -470,7 +482,7 @@ function vHelp(){$('ttl').textContent='使用說明';var S=[['🌍 地球','最�
  ['🗺 列國','地圖上方有三個按鈕：「各洲」「基督信仰比例」「主要宗教」，按了地圖會換顏色，下面有顏色的說明。','點地圖上的國家，地圖下面會出現這一國的名字，再按「看這一國 ›」。','地圖右上角的「＋」放大、「－」縮小、「⟲」回到原來的大小。放大以後，用一根手指拖動地圖。','小的島國用圓點表示。不好點的話，往下在名單裡找，或在「找國家」那一格輸入國名。','每一國的頁面有：基本資訊、宗教情況、福音怎樣來到這裡、教會今天的光景、為這一國禱告。禱告完按「🙏 我為這一國禱告了」。'],
  ['✝️ 福音腳蹤','從五旬節開始，照年代排了二十站。點地圖上的紅點，下面對應的卡片會亮起來；點卡片，地圖會移到那個地方。'],
  ['📖 聖經地理','在上面的格子輸入地名，就會列出來。中文、英文、今天的地名、舊的譯名（例如「推羅」「居比路」）都可以。只打一兩個字也找得到。','不記得名字，就用下面的索引：「依注音」「依書卷」「依類別」「依今天的國家」，點一個，再從名單裡找。','點一個地名，會看到介紹、主要經文、地圖、今天在哪裡、所有相關經文，和附近的地方。','點經文的出處，例如「12:8」，那一節就會跳出來。','按「▶ 朗讀」可以用聽的。按「在 Google 地圖打開」可以看今天的樣子。'],
- ['👣 行蹤地圖','在「聖經地理」最上面，按「耶穌一生的服侍行蹤」或「保羅三次宣教行程」。','上面的按鈕可以選一個階段。地圖上的號碼就是走的順序，實線是陸路，虛線是海路。','按「▶ 一站一站走」，再按「下一站 ›」，地圖會跟著走，下面說明在那裡發生的事。','按「📖」的出處可以讀那一段經文。','按「🖼 存成圖片」，可以把地圖存到手機、分享，或在聚會時投影。'],
+ ['👣 行蹤地圖','在「聖經地理」最上面，有四組地圖：以色列人出埃及、約書亞帶領得地為業、耶穌一生的服侍、保羅三次宣教。點一個進去。','上面的按鈕可以選一個階段。地圖上的號碼就是走的順序，實線是陸路，虛線是海路（過紅海、過約旦河也用虛線）。「十二支派的地業」用顏色分出每個支派的地。','按「▶ 一站一站走」，再按「下一站 ›」，地圖會跟著走，下面說明在那裡發生的事。','按「📖」的出處可以讀那一段經文。','按「🖼 存成圖片」，可以把地圖存到手機、分享，或在聚會時投影。'],
  ['👤 我的','可以調整字的大小、換深色畫面、換繁體或簡體、看資料來源、檢查更新。','右上角的「Aa」也可以隨時換字的大小。'],
  ['📲 加到手機桌面','iPhone：用 Safari 打開，按下面中間的「分享」，選「加入主畫面」。','Android：用 Chrome 打開，按右上角「⋮」，選「加到主畫面」或「安裝應用程式」。']],h='',i,j;
  for(i=0;i<S.length;i++){h+='<div class="card"><h3>'+S[i][0]+'</h3>';for(j=1;j<S[i].length;j++)h+='<p>'+j+'. '+S[i][j]+'</p>';h+='</div>'}

@@ -26,9 +26,11 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 不要手改 `index.html`、`data/`、`sc/`，改 `tools/index.html` 和 `src/` 以後重跑 `build.py`。
 - 程式一律用 ES5。`tts321.js`、`bgm321.js`、`spk.css` 是各 321 App 共用的模組，不在這裡修改。
 
-## 行蹤地圖（耶穌的服侍、保羅三次宣教）
+## 行蹤地圖（出埃及、得地為業、耶穌的服侍、保羅三次宣教）
 
-- 來源 `src/journeys.txt`（繁英同一行，簡體自動轉），由 `tools/journeys_build.py` 產出 `data/journeys.json`。網址 `#/j/jesus`、`#/j/j1`…`j7`、`#/j/paul`、`#/j/p1`…`p3`。
+- 來源 `src/journeys.txt`（繁英同一行，簡體自動轉），由 `tools/journeys_build.py` 產出 `data/journeys.json`。網址 `#/j/jesus`、`#/j/j1`…`j7`、`#/j/paul`、`#/j/p1`…`p3`、`#/j/exodus`、`#/j/x1`…`x4`、`#/j/joshua`、`#/j/u1`…`u5`。
+- `u5` 是十二支派的地業：`@站序|顏色|緯度,經度;…` 是各支派的範圍，照書 13–19 章的城邑推想，照海岸線自動裁切；走法 `x` 表示不畫路線。
+- 出埃及的路線採傳統說法（西奈山＝穆薩山）；`x2`、`x3` 許多站的位置沒有定論，說明裡都有註明。
 - 改路線：改「中間經過的點」。`python3 tools/build.py --sea` 會列出海路壓到陸地、陸路走進海裡的路段。
 - `j6`（受難週）用程式畫的耶路撒冷示意圖，城牆是大略位置。
 
