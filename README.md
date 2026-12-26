@@ -13,7 +13,7 @@
 | 地球 | 八篇短文（經文、想一想、禱告），每天一國代禱 | `src/earth.txt` |
 | 列國 | 197 個國家與地區：基本資訊、宗教比例、福音與教會、代禱 | `src/names.txt`、`src/relfix.json`、`src/church_*.txt` |
 | 福音腳蹤 | 從五旬節到今天的二十站 | `src/gospel.txt` |
-| 聖經地理 | 聖經地名在今天的哪一國 | `src/bible.txt` |
+| 聖經地理 | 1,163 個聖經地名：搜尋、索引（注音／書卷／類別／今天的國家）、介紹、主要經文、細地圖、全部相關經文；另有二十七個重要地方 | `src/places/`、`src/bible.txt` |
 
 ## 製作
 
@@ -26,7 +26,18 @@ python3 tools/build.py   # 產生 data/、index.html、sw.js、version.json 和 
 - 不要手改 `index.html`、`data/`、`sc/`，改 `tools/index.html` 和 `src/` 以後重跑 `build.py`。
 - 程式一律用 ES5。`tts321.js`、`bgm321.js`、`spk.css` 是各 321 App 共用的模組，不在這裡修改。
 
+## 聖經地名
+
+- `src/places/names.txt`：英文識別名對應和合本地名、別名（舊譯名、今名）。`>` 併入另一處，`-` 不收。
+- `src/places/intro*.txt`：介紹，每行「識別名|主要經文|中文|英文」。沒有專文的，由 `tools/places_build.py` 按經文的上下文（支派地業、曠野行程、歸回名單等）寫一兩句。
+- `src/places/fix.txt`：類別、國家、確定程度的更正。
+- `tools/places_data.py` 從 OpenBible.info 與 Natural Earth 產生 `src/gen/places.json`、`src/gen/holymap.json`；改了 `names.txt` 要重跑。只改介紹，跑 `build.py` 就可以。
+- 需要：`pip install opencc pypinyin shapely`；經文放在 `/home/claude/cuv`（bible 倉庫的 `bible.zh.*.json` 改名為 `law.json` 等，加 `toc.json`）和 `/home/claude/web`（`bible.en.*.json`）。
+- 點經文出處時，向同網域的 `/bible/` 取整批經文，所以第一次看要連網，看過的會快取。
+
 ## 資料來源
+
+- 聖經地名的位置與出處：OpenBible.info Bible Geocoding Data（CC BY 4.0），有挑選、合併和更正。
 
 - 各國資訊與宗教比例：CIA World Factbook 最後一版（公有領域，2026 年 2 月停止更新）。
 - 地圖：Natural Earth（公有領域）。

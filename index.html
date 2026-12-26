@@ -15,7 +15,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta property="og:title" content="321世界地理">
 <meta property="og:image" content="img/cover-tc.jpg">
-<link rel="stylesheet" href="spk.css?v=1.0.202612260909">
+<link rel="stylesheet" href="spk.css?v=1.0.202612260936">
 <style>
 :root{--bg:#f4f7fb;--card:#fff;--ink:#1d2433;--sub:#667085;--line:#dbe3ef;--navy:#0b2a66;--gold:#c58a00;--sea:#cfe6f7;--land:#e9e3d2;--fs:19px;
 --spk-bar-bottom:calc(66px + env(safe-area-inset-bottom));--spk-bar-bg:#0b2a66;--spk-bar-on:#ffd35c;--spk-now:#ffe9a8;--spk-bar-z:55;--spk-bar-gap-right:60px}
@@ -95,6 +95,22 @@ body.dark .mapw path{stroke:#0f1420}
 .q button.ok{border-color:#2e7d32;background:#e3f4e4;color:#123}
 .q button.no{border-color:#c62828;background:#fde7e7;color:#311}
 .pst{display:flex;gap:8px;margin:10px 0}.pst span{flex:1;text-align:center;background:var(--bg);border-radius:12px;padding:8px 4px;font-size:.85em}.pst b{display:block;font-size:1.7em;color:var(--gold)}
+.mapw path.lk{fill:var(--sea);stroke:#8fbbdc;stroke-width:.5px}
+.mapw path.rv{fill:none;stroke:#7fb2d8;stroke-width:1.1px}
+body.dark .mapw path.lk{stroke:#35547c}body.dark .mapw path.rv{stroke:#3f6ea6}
+.mapw text{fill:var(--ink);paint-order:stroke;stroke:var(--card);stroke-width:3px;vector-effect:non-scaling-stroke;stroke-linejoin:round;text-anchor:middle;pointer-events:none;font-weight:600}
+.mapw text.me{fill:#c21;font-weight:800}body.dark .mapw text.me{fill:#ffb08a}
+.mapw .nb{fill:#4a6fa5;stroke:#fff;stroke-width:1px;vector-effect:non-scaling-stroke}
+#bgo button:before{display:none}
+.ix{display:grid;grid-template-columns:repeat(auto-fill,minmax(52px,1fr));gap:6px;margin:8px 0}
+.ix button{border:2px solid var(--line);background:var(--card);border-radius:10px;min-height:48px;padding:2px 4px;font-size:1em}
+.ix.w{grid-template-columns:repeat(auto-fill,minmax(112px,1fr))}.ix.w button{font-size:.86em;line-height:1.3}
+.ix button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.pl button{display:block;width:100%;text-align:left;border:0;background:var(--card);border-radius:12px;padding:9px 14px;margin:8px 0;min-height:56px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.pl b{font-size:1.05em}.pl small{color:var(--sub);font-size:.82em;line-height:1.5;display:block}.pl i{font-style:normal;color:var(--sub);font-size:.8em;margin-left:6px}
+.pl .more{text-align:center;background:none;border:2px solid var(--line);box-shadow:none}
+.rfs{line-height:2.5}.rfs h4{margin:10px 0 0;font-size:.95em;line-height:1.6}
+.rfs button{border:1px solid var(--line);background:var(--bg);border-radius:9px;padding:4px 10px;margin:0 6px 6px 0;min-height:40px;font-size:.88em;line-height:1.4}
 #ov{position:fixed;inset:0;z-index:90;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center}
 #ov.on{display:flex}
 #sheet{background:var(--card);width:100%;max-width:640px;max-height:84vh;overflow:auto;border-radius:18px 18px 0 0;padding:16px 18px calc(20px + env(safe-area-inset-bottom))}
@@ -119,12 +135,12 @@ body.dark .mapw path{stroke:#0f1420}
 </div>
 <div id="ov" onclick="if(event.target===this)shut()"><div id="sheet"></div></div>
 <div id="toast"></div>
-<script src="tts321.js?v=1.0.202612260909"></script>
-<script src="bgm321.js?v=1.0.202612260909"></script>
+<script src="tts321.js?v=1.0.202612260936"></script>
+<script src="bgm321.js?v=1.0.202612260936"></script>
 <script>
-var APPVER='1.0.202612260909',LANG='tc',KEY='wg321';
+var APPVER='1.0.202612260936',LANG='tc',KEY='wg321';
 var CFG={tts:'https://azure-tts.spch321.workers.dev',hist:'https://spch321-sudo.github.io/321worldhistory/',bible:'https://spch321-sudo.github.io/bible/'};
-var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},cur='earth',arg='',app;
+var ST={fs:0,dark:0,read:{},pray:{},best:0},C=[],CI={},MAP=[],TX={earth:[],gospel:[],bible:[],verses:{}},PL=null,PI={},HM=null,cur='earth',arg='',app;
 function $(i){return document.getElementById(i)}
 function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
 function load(){try{var o=JSON.parse(localStorage.getItem(KEY)||'{}');for(var k in o)ST[k]=o[k]}catch(e){}if(!ST.tts)ST.tts={human:1,voice:'xc',rate:0,follow:1};if(!ST.read)ST.read={};if(!ST.pray)ST.pray={}}
@@ -140,10 +156,11 @@ function swLang(){var L=[['繁體中文','tc'],['简体中文','sc'],['English',
 function num(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function popTxt(n){if(n>=1e8)return (Math.round(n/1e6)/100)+' 億';if(n>=1e4)return num(n/1e4)+' 萬';return num(n)}
 function go(t,a){stopSpeak();location.hash='#/'+t+(a!=null?'/'+a:'')}
-function route(){var h=(location.hash||'#/earth').replace(/^#\//,'').split('/');cur=h[0]||'earth';arg=h[1]||'';
- var tab={ch:'earth',c:'world',quiz:'world'}[cur]||cur,b=$('nav').getElementsByTagName('button'),i;for(i=0;i<b.length;i++)b[i].className=b[i].getAttribute('data-t')===tab?'on':'';
- ({earth:vEarth,ch:vCh,world:vWorld,c:vCountry,gospel:vGospel,bible:vBible,me:vMe,quiz:vQuiz,src:vSrc,help:vHelp}[cur]||vEarth)();
- if(cur!=='world'||!route.keep)window.scrollTo(0,0);route.keep=0}
+function route(){shut();var h=(location.hash||'#/earth').replace(/^#\//,'').split('/');cur=h[0]||'earth';arg=h[1]||'';
+ var tab={ch:'earth',c:'world',quiz:'world',p:'bible'}[cur]||cur,b=$('nav').getElementsByTagName('button'),i;for(i=0;i<b.length;i++)b[i].className=b[i].getAttribute('data-t')===tab?'on':'';
+ ({earth:vEarth,ch:vCh,world:vWorld,c:vCountry,gospel:vGospel,bible:vBible,p:vPlace,me:vMe,quiz:vQuiz,src:vSrc,help:vHelp}[cur]||vEarth)();
+ if((cur!=='world'&&cur!=='bible')||!route.keep)window.scrollTo(0,0);route.keep=0;
+ if(cur==='bible'&&BM.y&&BM.back){window.scrollTo(0,BM.y)}BM.back=0}
 window.addEventListener('hashchange',route);
 
 /* ── 宗教分類與顏色 ── */
@@ -161,24 +178,27 @@ function fillOf(c,mode){if(!c)return 'var(--land)';if(mode==='ct')return CTC[c.c
 /* ── 地圖 ── */
 var FULL=[0,0,1000,417],MV={};
 function mapHTML(id,vb,o){o=o||{};var h='<div class="mapw"><svg id="'+id+'" viewBox="'+vb.join(' ')+'" xmlns="http://www.w3.org/2000/svg">',i,m,c,dots='';
- for(i=0;i<MAP.length;i++){m=MAP[i];c=CI[m[0]];h+='<path d="'+m[1]+'" fill="'+(o.fill?o.fill(c):'var(--land)')+'"'+(c?' data-c="'+c.id+'"':'')+(o.hi&&c&&c.id===o.hi?' class="hi"':'')+'/>'}
+ if(o.holy&&HM){for(i=0;i<HM.c.length;i++)h+='<path d="'+HM.c[i][1]+'" fill="var(--land)"/>';for(i=0;i<HM.l.length;i++)h+='<path class="lk" d="'+HM.l[i]+'"/>';for(i=0;i<HM.r.length;i++)h+='<path class="rv" d="'+HM.r[i]+'"/>'}
+ else for(i=0;i<MAP.length;i++){m=MAP[i];c=CI[m[0]];h+='<path d="'+m[1]+'" fill="'+(o.fill?o.fill(c):'var(--land)')+'"'+(c?' data-c="'+c.id+'"':'')+(o.hi&&c&&c.id===o.hi?' class="hi"':'')+'/>'}
  if(o.dots)for(i=0;i<C.length;i++){c=C[i];if(c.shape)continue;dots+='<circle class="dot'+(o.hi===c.id?' hi':'')+'" cx="'+c.xy[0]+'" cy="'+c.xy[1]+'" r="3" fill="'+(o.fill?o.fill(c):'#888')+'" data-c="'+c.id+'"/>'}
  h+=dots;
  if(o.route){var p='';for(i=0;i<o.marks.length;i++)p+=(i?'L':'M')+o.marks[i].xy[0]+' '+o.marks[i].xy[1];h+='<path class="rt" d="'+p+'"/>'}
  if(o.marks)for(i=0;i<o.marks.length;i++)h+='<circle class="mk" cx="'+o.marks[i].xy[0]+'" cy="'+o.marks[i].xy[1]+'" r="3" data-m="'+i+'"/>';
- if(o.pin)h+='<circle class="mk on" cx="'+o.pin[0]+'" cy="'+o.pin[1]+'" r="3"/>';
+ if(o.near)for(i=0;i<o.near.length;i++)h+='<circle class="nb" cx="'+o.near[i].x[0]+'" cy="'+o.near[i].x[1]+'" r="2" data-m="'+i+'"/><text data-x="'+o.near[i].x[1]+'" x="'+o.near[i].x[0]+'">'+esc(o.near[i].n)+'</text>';
+ if(o.pin)h+='<circle class="mk on" cx="'+o.pin[0]+'" cy="'+o.pin[1]+'" r="3"/>'+(o.pinName?'<text class="me" data-x="'+o.pin[1]+'" x="'+o.pin[0]+'">'+esc(o.pinName)+'</text>':'');
  h+='</svg>'+(o.zoom===false?'':'<div class="mapb"><button onclick="mapZoom(\''+id+'\',.6)" aria-label="放大">＋</button><button onclick="mapZoom(\''+id+'\',1.67)" aria-label="縮小">－</button><button onclick="mapSet(\''+id+'\',MV[\''+id+'\'].home)" aria-label="回到原來大小">⟲</button></div>')+'</div>';return h}
-function mapSet(id,vb){var s=$(id),v=MV[id];if(!s||!v)return;var w=Math.max(18,Math.min(1000,vb[2])),hh=w*v.ar,x=Math.max(0,Math.min(1000-w,vb[0])),y=Math.max(0,Math.min(417-hh,vb[1]));if(hh>417){y=(417-hh)/2}
+function mapSet(id,vb){var s=$(id),v=MV[id];if(!s||!v)return;var L=v.lim,w=Math.max(v.min,Math.min(L[2]-L[0],vb[2])),hh=w*v.ar,x=Math.max(L[0],Math.min(L[2]-w,vb[0])),y=Math.max(L[1],Math.min(L[3]-hh,vb[1]));if(hh>L[3]-L[1]){y=(L[1]+L[3]-hh)/2}
  v.vb=[x,y,w,hh];s.setAttribute('viewBox',x+' '+y+' '+w+' '+hh);s.setAttribute('class',w<v.home[2]-1?'z':'');
- var cs=s.getElementsByTagName('circle'),i,r=w*0.011;for(i=0;i<cs.length;i++)cs[i].setAttribute('r',cs[i].getAttribute('class').indexOf('mk')>=0?r*1.25:r)}
-function mapZoom(id,f,cx,cy){var v=MV[id].vb;if(cx==null){cx=v[0]+v[2]/2;cy=v[1]+v[3]/2}var w=v[2]*f;w=Math.max(18,Math.min(1000,w));f=w/v[2];mapSet(id,[cx-(cx-v[0])*f,cy-(cy-v[1])*f,w,0])}
-function mapBind(id,vb,onTap){var s=$(id);if(!s)return;MV[id]={home:vb.slice(),vb:vb.slice(),ar:vb[3]/vb[2]};mapSet(id,vb);
+ var cs=s.getElementsByTagName('circle'),i,r=w*0.011;for(i=0;i<cs.length;i++)cs[i].setAttribute('r',cs[i].getAttribute('class').indexOf('mk')>=0?r*1.25:r);
+ cs=s.getElementsByTagName('text');for(i=0;i<cs.length;i++){cs[i].setAttribute('font-size',w*0.04);cs[i].setAttribute('y',+cs[i].getAttribute('data-x')-w*0.022)}}
+function mapZoom(id,f,cx,cy){var v=MV[id].vb;if(cx==null){cx=v[0]+v[2]/2;cy=v[1]+v[3]/2}var w=v[2]*f;w=Math.max(MV[id].min,Math.min(MV[id].lim[2]-MV[id].lim[0],w));f=w/v[2];mapSet(id,[cx-(cx-v[0])*f,cy-(cy-v[1])*f,w,0])}
+function mapBind(id,vb,onTap,holy){var s=$(id);if(!s)return;MV[id]={home:vb.slice(),vb:vb.slice(),ar:vb[3]/vb[2],lim:holy?[467,117,708,222]:[0,0,1000,417],min:holy?1:18};mapSet(id,vb);
  var st=null,moved=0;
  function pt(t){var r=s.getBoundingClientRect(),v=MV[id].vb;return [v[0]+(t.clientX-r.left)/r.width*v[2],v[1]+(t.clientY-r.top)/r.height*v[3]]}
  function dist(a,b){var dx=a.clientX-b.clientX,dy=a.clientY-b.clientY;return Math.sqrt(dx*dx+dy*dy)}
  s.addEventListener('touchstart',function(e){moved=0;var t=e.touches;if(t.length===2){st={d:dist(t[0],t[1]),v:MV[id].vb.slice(),c:pt({clientX:(t[0].clientX+t[1].clientX)/2,clientY:(t[0].clientY+t[1].clientY)/2})}}else if(t.length===1){st={x:t[0].clientX,y:t[0].clientY,v:MV[id].vb.slice()}}},{passive:true});
  s.addEventListener('touchmove',function(e){if(!st)return;var t=e.touches,r=s.getBoundingClientRect();
-  if(t.length===2&&st.d){var f=st.d/dist(t[0],t[1]),w=Math.max(18,Math.min(1000,st.v[2]*f));f=w/st.v[2];moved=1;e.preventDefault();mapSet(id,[st.c[0]-(st.c[0]-st.v[0])*f,st.c[1]-(st.c[1]-st.v[1])*f,w,0])}
+  if(t.length===2&&st.d){var f=st.d/dist(t[0],t[1]),w=Math.max(MV[id].min,Math.min(MV[id].lim[2]-MV[id].lim[0],st.v[2]*f));f=w/st.v[2];moved=1;e.preventDefault();mapSet(id,[st.c[0]-(st.c[0]-st.v[0])*f,st.c[1]-(st.c[1]-st.v[1])*f,w,0])}
   else if(t.length===1&&st.x!=null){var dx=t[0].clientX-st.x,dy=t[0].clientY-st.y;if(Math.abs(dx)+Math.abs(dy)>8)moved=1;if(MV[id].vb[2]<MV[id].home[2]-1){e.preventDefault();mapSet(id,[st.v[0]-dx/r.width*st.v[2],st.v[1]-dy/r.height*st.v[3],st.v[2],0])}}},{passive:false});
  s.addEventListener('touchend',function(){st=null});
  var md=null;s.addEventListener('mousedown',function(e){md={x:e.clientX,y:e.clientY,v:MV[id].vb.slice()};moved=0});
@@ -241,9 +261,11 @@ function vCountry(){var c=CI[arg],i,ix=0;if(!c){vWorld();return}for(i=0;i<C.leng
  h+='</div><div class="acts" data-noread>'+(c.ch?'<button class="btn o" onclick="speak()">▶ 朗讀</button>':'')+'<button class="btn'+(ST.pray[c.id]?' o':' g')+'" onclick="ST.pray[\''+c.id+'\']=ST.pray[\''+c.id+'\']?0:1;save();vCountry()">'+(ST.pray[c.id]?'🙏 已經為這一國禱告（再按一次取消）':'🙏 我為這一國禱告了')+'</button></div>';
  var bs='',gs='';for(i=0;i<TX.bible.length;i++)if(TX.bible[i].c===c.id)bs+='<p><b>'+esc(TX.bible[i].n)+'</b>　'+esc(TX.bible[i].d)+'</p>';
  for(i=0;i<TX.gospel.length;i++)if(TX.gospel[i].c===c.id)gs+='<p><b>'+yr(TX.gospel[i].y)+'　'+esc(TX.gospel[i].t)+'</b><br>'+esc(TX.gospel[i].d)+'</p>';
- if(bs)h+='<div class="card"><h3>聖經裡的地方</h3>'+bs+'</div>';if(gs)h+='<div class="card"><h3>福音腳蹤</h3>'+gs+'</div>';
+ if(bs)h+='<div class="card"><h3>聖經裡的地方</h3>'+bs+'</div>';h+='<div id="cpl"></div>';if(gs)h+='<div class="card"><h3>福音腳蹤</h3>'+gs+'</div>';
  h+='<div class="acts"><button class="btn o" onclick="go(\'c\',\''+C[(ix+C.length-1)%C.length].id+'\')">‹ '+esc(C[(ix+C.length-1)%C.length].n)+'</button><button class="btn o" onclick="go(\'c\',\''+C[(ix+1)%C.length].id+'\')">'+esc(C[(ix+1)%C.length].n)+' ›</button><button class="btn o" onclick="go(\'world\')">回到列國</button></div>';
- app.innerHTML=h;CHCUR={t:c.n};mapBind('cm',vb,function(cid){if(cid&&cid!==c.id)go('c',cid)})}
+ app.innerHTML=h;CHCUR={t:c.n};mapBind('cm',vb,function(cid){if(cid&&cid!==c.id)go('c',cid)});
+ needP(function(){if(cur!=='c'||arg!==c.id||!$('cpl'))return;var l=PL.filter(function(p){return p.c===c.id}).sort(function(a,b){return b.z-a.z}),n=l.length;if(!n)return;
+  $('cpl').innerHTML='<div class="card"><h3>這一國境內的聖經地名</h3><div class="chips">'+l.slice(0,12).map(function(p){return '<button class="chip" onclick="go(\'p\',\''+p.k+'\')">'+esc(p.n)+'</button>'}).join('')+'</div><div class="acts"><button class="btn o" onclick="BM={by:\'c\',sel:\''+c.id+'\',q:\'\',n:40};go(\'bible\')">查看全部 '+n+' 處 ›</button></div></div>'},1)}
 
 /* ── 福音腳蹤 ── */
 function yr(y){return (y[1]?'約':'')+(y[0]<0?'主前 '+(-y[0]):'主後 '+y[0])+' 年'}
@@ -258,14 +280,80 @@ function gsel(i,fromList){var G=TX.gospel,s=$('gm'),ms=s.querySelectorAll('.mk')
  for(j=0;j<G.length;j++)$('g'+j).className=j===i?'on':'';GSEL=i;
  if(fromList){mapSet('gm',[G[i].xy[0]-110,G[i].xy[1]-55,220,0]);s.parentNode.scrollIntoView({block:'start'});window.scrollBy(0,-70)}else{$('g'+i).scrollIntoView({block:'center'})}}
 
-/* ── 聖經地理 ── */
-function vBible(){$('ttl').textContent='聖經地理';var B=TX.bible,i,b,vb=[525,112,128,64];
- var h='<div class="card"><h3>聖經裡的地方，在今天的哪一國？</h3><p class="sub">聖經的故事發生在真實的土地上。點紅點或下面的地名，看它在今天的地圖上是哪裡。</p></div>'+mapHTML('bm',vb,{marks:B})+'<div class="tl">';
- for(i=0;i<B.length;i++){b=B[i];h+='<button id="b'+i+'" data-n="'+(i+1)+'" onclick="bsel('+i+',1)"><b>'+esc(b.n)+'</b><small>今 '+esc(CI[b.c]?CI[b.c].n:'')+'</small><span>'+esc(b.d)+'</span>'+(TX.verses[b.r]?'<span class="sub">'+esc(TX.verses[b.r][1])+'（'+esc(TX.verses[b.r][0])+'）</span>':'')+'</button>'}
- h+='</div>';app.innerHTML=h;mapBind('bm',vb,function(c,m){if(m!=null)bsel(+m,0)})}
+/* ── 聖經地理：地名搜尋、索引、介紹（資料由 tools/places_build.py 產生）── */
+var UP=LANG==='tc'?'':'../',BM={by:'i',sel:'',q:'',n:40},BVB=[525,112,128,64];
+var PT={city:['🏘','城鎮'],land:['🗺','地區'],hill:['⛰','山'],vall:['🏞','山谷'],water:['💧','河海與水泉'],isle:['🏝','海島'],camp:['⛺','曠野營地'],bldg:['🚪','城門與建築']},PTS=['city','land','hill','vall','water','isle','camp','bldg'];
+function needP(ok,quiet){if(PL&&HM){ok();return}var n=2,bad=0;function dn(){if(--n)return;if(!PL||!PL.length){PL=null;if(!quiet)toast('地名資料沒有載入，請連上網路再試');if(needP.fail&&!quiet)needP.fail();return}
+  for(var i=0;i<PL.length;i++){var p=PL[i];PI[p.k]=p;p.s=nzp(p.n+'|'+p.e+'|'+(p.a||'')+'|'+(p.m||''));p.bk={};p.r.split('|').forEach(function(x){p.bk[x.split(':')[0]]=1})}ok()}
+ getj('data/places.json',function(d){PL=d;dn()});getj(UP+'data/holymap.json',function(d){HM=d||{c:[],l:[],r:[]};dn()})}
+function nzp(s){return String(s).toLowerCase().replace(/[\s\u2027\u00b7\uff0e.\u2018\u2019'`\-]/g,'').replace(/\u53f0/g,'\u81fa')}
+function pSub(p){return (p.o?p.o+'　':'')+(p.c&&CI[p.c]?'今 '+CI[p.c].n+'　':'')+p.z+' 節經文'}
+function pBtn(p){return '<button onclick="BM.y=window.pageYOffset;BM.keep=1;go(\'p\',\''+p.k+'\')"><b>'+PT[p.t][0]+' '+esc(p.n)+'</b><i>'+esc(p.e)+'</i><small>'+esc(pSub(p))+'</small></button>'}
+function pFind(){var q=nzp(BM.q),l,i,p,a;if(q){a=[];for(i=0;i<PL.length;i++){p=PL[i];l=p.s.indexOf(q);if(l<0)continue;var nm=nzp(p.n),en=nzp(p.e),w=nm===q||en===q?0:nm.indexOf(q)===0||en.indexOf(q)===0?1:nm.indexOf(q)>=0||en.indexOf(q)>=0?2:3;a.push([w,-p.z,p])}
+  a.sort(function(x,y){return x[0]-y[0]||x[1]-y[1]});return a.map(function(x){return x[2]})}
+ if(!BM.sel)return null;
+ l=PL.filter(function(p){return BM.by==='i'?p.i===BM.sel:BM.by==='t'?p.t===BM.sel:BM.by==='b'?p.bk[BM.sel]:p.c===BM.sel});
+ if(BM.by==='i')l.sort(function(a,b){return a.n<b.n?-1:a.n>b.n?1:0});else l.sort(function(a,b){return b.z-a.z});return l}
+function ixHTML(){var k={},ks=[],i,h='',lb,w='';if(BM.by==='t'){w=' w';for(i=0;i<PTS.length;i++)ks.push([PTS[i],PT[PTS[i]][0]+' '+PT[PTS[i]][1]])}
+ else if(BM.by==='b'){w=' w';for(i=0;i<66;i++){lb=0;for(var j=0;j<PL.length&&!lb;j++)lb=PL[j].bk[i];if(lb)ks.push([String(i),BKS[i]])}}
+ else if(BM.by==='c'){w=' w';for(i=0;i<PL.length;i++)if(PL[i].c&&CI[PL[i].c])k[PL[i].c]=(k[PL[i].c]||0)+1;for(i in k)ks.push([i,CI[i].f+' '+CI[i].n,k[i]]);ks.sort(function(a,b){return b[2]-a[2]})}
+ else{for(i=0;i<PL.length;i++)k[PL[i].i]=1;for(i in k)ks.push([i,i]);ks.sort(function(a,b){return a[0]<b[0]?-1:1})}
+ for(i=0;i<ks.length;i++)h+='<button'+(BM.sel===ks[i][0]?' class="on"':'')+' onclick="bSel(\''+ks[i][0]+'\')">'+esc(ks[i][1])+'</button>';return '<div class="ix'+w+'">'+h+'</div>'}
+var BKS='創世記,出埃及記,利未記,民數記,申命記,約書亞記,士師記,路得記,撒母耳記上,撒母耳記下,列王紀上,列王紀下,歷代志上,歷代志下,以斯拉記,尼希米記,以斯帖記,約伯記,詩篇,箴言,傳道書,雅歌,以賽亞書,耶利米書,耶利米哀歌,以西結書,但以理書,何西阿書,約珥書,阿摩司書,俄巴底亞書,約拿書,彌迦書,那鴻書,哈巴谷書,西番雅書,哈該書,撒迦利亞書,瑪拉基書,馬太福音,馬可福音,路加福音,約翰福音,使徒行傳,羅馬書,哥林多前書,哥林多後書,加拉太書,以弗所書,腓立比書,歌羅西書,帖撒羅尼迦前書,帖撒羅尼迦後書,提摩太前書,提摩太後書,提多書,腓利門書,希伯來書,雅各書,彼得前書,彼得後書,約翰一書,約翰二書,約翰三書,猶大書,啟示錄'.split(',');
+function bBy(b){BM.by=b;BM.sel='';BM.q='';BM.n=40;route.keep=1;vBible()}
+function bSel(v){BM.sel=BM.sel===v?'':v;BM.q='';BM.n=40;var y=window.pageYOffset;vBible();window.scrollTo(0,BM.sel?$('bmw').offsetTop-70:y)}
+function bType(v){BM.q=v;BM.n=40;clearTimeout(bType.t);bType.t=setTimeout(bList,180)}
+function bList(){if(cur!=='bible'||!$('bl'))return;var l=pFind(),B=TX.bible,h='',i,mk,vb=BVB;
+ $('bix').style.display=BM.q?'none':'';$('bqx').style.display=BM.q?'':'none';
+ if(l){mk=l.filter(function(p){return p.x}).slice(0,150);
+  h='<p class="sub">'+(l.length?'找到 '+l.length+' 處。點地名看介紹；地圖上的紅點也可以點。':'找不到這個地名。可以少打一個字，或改用英文名、今天的地名來找。')+'</p><div class="pl">';
+  for(i=0;i<l.length&&i<BM.n;i++)h+=pBtn(l[i]);if(l.length>BM.n)h+='<button class="more" onclick="BM.n+=80;bList()">再看更多（還有 '+(l.length-BM.n)+' 處）</button>';h+='</div>';
+  if(mk.length)vb=hBox(mk)}
+ else{mk=null;h='<h3 style="margin:18px 0 4px">先認識二十七個重要的地方</h3><div class="tl">';
+  for(i=0;i<B.length;i++){var b=B[i];h+='<button id="b'+i+'" data-n="'+(i+1)+'" onclick="bsel('+i+',1)"><b>'+esc(b.n)+'</b><small>今 '+esc(CI[b.c]?CI[b.c].n:'')+'</small><span>'+esc(b.d)+'</span>'+(TX.verses[b.r]?'<span class="sub">'+esc(TX.verses[b.r][1])+'（'+esc(TX.verses[b.r][0])+'）</span>':'')+'</button>'}h+='</div>'}
+ $('bl').innerHTML=h;
+ $('bmw').innerHTML=mapHTML('bm',vb,{holy:1,marks:mk?mk.map(function(p){return {xy:p.x}}):B});
+ mapBind('bm',vb,function(c,m){if(m==null)return;if(mk){BM.y=window.pageYOffset;BM.keep=1;go('p',mk[+m].k)}else bsel(+m,0)},1)}
+function hBox(l){if(l.length>8){var X=l.map(function(p){return p.x[0]}).sort(function(a,b){return a-b}),Y=l.map(function(p){return p.x[1]}).sort(function(a,b){return a-b}),mx=X[X.length>>1],my=Y[Y.length>>1];l=l.slice().sort(function(a,b){return Math.abs(a.x[0]-mx)+Math.abs(a.x[1]-my)-Math.abs(b.x[0]-mx)-Math.abs(b.x[1]-my)}).slice(0,Math.ceil(l.length*.88))}var v=boxOf(l.map(function(p){return p.x}),1.2,5);if(v[2]>241)v=[467,117,241,120];return v}
+function vBible(){$('ttl').textContent='聖經地理';if(BM.keep){BM.keep=0;BM.back=1}
+ if(!PL||!HM){app.innerHTML='<div class="card"><p class="sub">正在載入聖經地名…</p></div>';needP.fail=function(){if(cur==='bible')app.innerHTML='<div class="card"><p>地名資料沒有載入。</p><div class="acts"><button class="btn g" onclick="vBible()">再試一次</button></div></div>'};needP(function(){if(cur==='bible')vBible()});return}
+ var by=[['i','依注音'],['b','依書卷'],['t','依類別'],['c','依今天的國家']];
+ var h='<div class="card"><h3>聖經地名搜尋</h3><p class="sub">聖經裡 '+PL.length+' 個地方：在哪裡、發生過什麼事、哪些經文提到它。</p><input class="srch" id="bq" type="search" autocomplete="off" placeholder="輸入中文、英文或今名" value="'+esc(BM.q)+'" oninput="bType(this.value)"><div class="acts" id="bqx" style="margin-bottom:0"><button class="btn o" onclick="BM.q=\'\';vBible()">✕ 清除搜尋</button></div></div>';
+ h+='<div id="bix"><div class="chips">'+by.map(function(b){return '<button class="chip'+(BM.by===b[0]?' on':'')+'" onclick="bBy(\''+b[0]+'\')">'+b[1]+'</button>'}).join('')+'</div>'+ixHTML()+'</div><div id="bmw"></div><div id="bl"></div>';
+ app.innerHTML=h;bList();if(BM.back)window.scrollTo(0,BM.y||0)}
 function bsel(i,fromList){var B=TX.bible,s=$('bm'),ms=s.querySelectorAll('.mk'),j;for(j=0;j<ms.length;j++)ms[j].setAttribute('class','mk'+(j===i?' on':''));
  for(j=0;j<B.length;j++)$('b'+j).className=j===i?'on':'';
- if(fromList){mapSet('bm',[B[i].xy[0]-30,B[i].xy[1]-15,60,0]);s.parentNode.scrollIntoView({block:'start'});window.scrollBy(0,-70)}else{$('b'+i).scrollIntoView({block:'center'})}}
+ var e=$('b'+i),o=document.getElementById('bgo');if(o)o.parentNode.removeChild(o);o=document.createElement('div');o.id='bgo';o.className='acts';o.innerHTML='<button style="width:auto" class="btn g">看詳細介紹 ›</button>';
+ if(PI[B[i].k]){o.firstChild.onclick=function(){BM.y=window.pageYOffset;BM.keep=1;go('p',B[i].k)};e.parentNode.insertBefore(o,e.nextSibling)}
+ if(fromList){mapSet('bm',[B[i].xy[0]-8,B[i].xy[1]-4,16,0]);e.scrollIntoView({block:'center'})}else{e.scrollIntoView({block:'center'})}}
+
+/* ── 一個地名的頁面 ── */
+var QL=['確切位置不明，地圖上沒有標出來。','可能的位置，學者的看法還不一致。','多數學者認為是這裡，但不能完全確定。','位置大致可以確定。'];
+function vPlace(){if(!PL||!HM){app.innerHTML='<div class="card"><p class="sub">正在載入聖經地名…</p></div>';needP.fail=function(){if(cur==='p')app.innerHTML='<div class="card"><p>地名資料沒有載入。</p><div class="acts"><button class="btn g" onclick="vPlace()">再試一次</button></div></div>'};needP(function(){if(cur==='p')vPlace()});return}
+ var p=PI[arg],i,near=[],vb;if(!p){BM.sel='';vBible();return}$('ttl').textContent=p.n;CHCUR={t:p.n};
+ var h='<div class="card"><div class="hd"><span class="fl" style="font-size:2.6em">'+PT[p.t][0]+'</span><div><h2>'+esc(p.n)+'</h2><span class="sub">'+esc(p.e)+(p.o?'　'+esc(p.o):'')+'</span></div></div>'+(p.a?'<p class="sub">也叫作：'+esc(p.a)+'</p>':'')+'</div>';
+ h+='<div id="read"><div class="card"><p>'+esc(p.d)+'</p></div>'+(p.v?'<blockquote><p>'+esc(p.v[1])+'</p><small data-noread>'+esc(p.v[0])+'（和合本）</small></blockquote>':'')+'</div><div class="acts" data-noread><button class="btn g" onclick="speak()">▶ 朗讀</button></div>';
+ if(p.x){var d=function(a){var x=(a.x[0]-p.x[0])*.85,y=a.x[1]-p.x[1];return Math.sqrt(x*x+y*y)*39.6},all=PL.filter(function(a){return a!==p&&a.x&&a.q>1&&a.n!==p.n});
+  var home=p.l[1]>33.8&&p.l[1]<36.6&&p.l[0]>29.3&&p.l[0]<34.2,w=home?5:20;if(p.t==='land')w*=1.8;if(home&&p.l[0]<30.8)w=9;vb=[p.x[0]-w/2,p.x[1]-w*.3,w,w*.6];
+  all.filter(function(a){return a.x[0]>vb[0]+w*.08&&a.x[0]<vb[0]+w*.8&&a.x[1]>vb[1]+w*.06&&a.x[1]<vb[1]+w*.56}).sort(function(a,b){return b.z-a.z}).forEach(function(a){if(near.length>6)return;var ok=!(Math.abs(a.x[0]-p.x[0])<w*.24&&Math.abs(a.x[1]-p.x[1])<w*.08),j;for(j=0;j<near.length&&ok;j++)if(Math.abs(a.x[0]-near[j].x[0])<w*.24&&Math.abs(a.x[1]-near[j].x[1])<w*.08)ok=false;if(ok)near.push(a)});
+  h+=mapHTML('pm',vb,{holy:1,pin:p.x,pinName:p.n,near:near});all.sort(function(a,b){return d(a)-d(b)})}
+ h+='<div class="card"><h3>今天在哪裡</h3>'+(p.c&&CI[p.c]?'<p>'+CI[p.c].f+' <b>'+esc(CI[p.c].n)+'</b></p>':'')+(p.m?'<p>今天的地點：'+esc(p.m)+'</p>':'')+'<p class="sub">'+QL[p.q]+'</p><div class="acts">'+(p.c&&CI[p.c]?'<button class="btn o" onclick="go(\'c\',\''+p.c+'\')">認識這一國 ›</button>':'')+(p.l?'<a class="btn o" style="text-decoration:none" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query='+p.l[0]+'%2C'+p.l[1]+'">在 Google 地圖打開 ›</a>':'')+'</div></div>';
+ h+='<div class="card"><h3>相關經文（'+p.z+' 節）</h3><p class="sub">點出處，看那一節經文。</p><div id="rfs" class="rfs">'+rfHTML(p,24)+'</div></div>';
+ if(p.x&&all.length)h+='<div class="card"><h3>附近的聖經地名</h3><div class="chips">'+all.slice(0,8).map(function(a){return '<button class="chip" onclick="go(\'p\',\''+a.k+'\')">'+esc(a.n)+'　'+Math.max(1,Math.round(d(a)))+' 公里</button>'}).join('')+'</div></div>';
+ var same=PL.filter(function(a){return a!==p&&a.n===p.n});if(same.length)h+='<div class="card"><h3>同名的其他地方</h3><div class="pl">'+same.map(pBtn).join('')+'</div></div>';
+ h+='<div class="acts"><button class="btn o" onclick="go(\'bible\')">‹ 回到地名搜尋</button></div>';
+ app.innerHTML=h;if(p.x)mapBind('pm',vb,function(c,m){if(m!=null)go('p',near[+m].k)},1)}
+function rfHTML(p,max){var h='',n=0,B=p.r.split('|'),i,j,k;for(i=0;i<B.length&&n<max;i++){var x=B[i].indexOf(':'),b=+B[i].slice(0,x),cs=B[i].slice(x+1).split(';');h+='<h4>'+BKS[b]+'</h4>';
+  for(j=0;j<cs.length&&n<max;j++){var y=cs[j].split(':'),vs=y[1].split(',');for(k=0;k<vs.length&&n<max;k++){n++;h+='<button onclick="vSheet('+b+','+y[0]+','+vs[k]+')">'+y[0]+':'+vs[k]+'</button>'}}}
+ if(p.z>max)h+='<div class="acts"><button class="btn o" onclick="$(\'rfs\').innerHTML=rfHTML(PI[\''+p.k+'\'],9999)">看全部 '+p.z+' 節</button></div>';return h}
+/* ── 經文：向同一個網域的 321互動聖經取整批經文，看過的會留在手機裡 ── */
+var BID='Genesis,Exodus,Leviticus,Numbers,Deuteronomy,Joshua,Judges,Ruth,1Samuel,2Samuel,1Kings,2Kings,1Chronicles,2Chronicles,Ezra,Nehemiah,Esther,Job,Psalms,Proverbs,Ecclesiastes,SongofSolomon,Isaiah,Jeremiah,Lamentations,Ezekiel,Daniel,Hosea,Joel,Amos,Obadiah,Jonah,Micah,Nahum,Habakkuk,Zephaniah,Haggai,Zechariah,Malachi,Matthew,Mark,Luke,John,Acts,Romans,1Corinthians,2Corinthians,Galatians,Ephesians,Philippians,Colossians,1Thessalonians,2Thessalonians,1Timothy,2Timothy,Titus,Philemon,Hebrews,James,1Peter,2Peter,1John,2John,3John,Jude,Revelation'.split(','),SHD={};
+function shOf(b){return b<5?'law':b<17?'hist':b<22?'poet':b<39?'proph':'nt'}
+function vText(d,b,c,v){var t='',n=0,q,ps=d&&d[BID[b]]&&d[BID[b]][c-1]||[],i,j;for(i=0;i<ps.length;i++)for(j=1;j<ps[i].length-1;j+=2){if(ps[i][j])n=ps[i][j];if(n===v)t+=(LANG==='en'?' ':'')+ps[i][j+1]}q=t.replace(/\u3014[^\u3015]*\u3015/g,'').replace(/\s*\[[^\]]*\]/g,'');return LANG==='en'?q.replace(/\s+/g,' ').replace(/^ /,''):q.replace(/\s+/g,'')}
+function vSheet(b,c,v){var s=shOf(b),lg={tc:'zh',sc:'zs',en:'en'}[LANG],t=BKS[b]+' '+c+':'+v;function show(x){sheet('<button class="x" onclick="shut()">✕</button><h3>'+esc(t)+'</h3><p>'+x+'</p><div class="acts"><a class="btn o" style="text-decoration:none" target="_blank" rel="noopener" href="'+CFG.bible+'?lang321='+lg+'#/read/'+BID[b]+'/'+c+'">在 321互動聖經讀這一章 ›</a></div>')}
+ vSheet.w=t;function fin(){if(vSheet.w!==t||(vSheet.w===t&&vSheet.c!==location.hash))return;var x=vText(SHD[s],b,c,v);show(x?esc(x):'這一節在這個譯本和前一節合在一起，請到互動聖經看整章。')}
+ vSheet.c=location.hash;if(SHD[s]){fin();return}show('正在取經文…');
+ var x=new XMLHttpRequest();x.open('GET','/bible/bible.'+lg+'.'+s+'.json');x.onload=function(){try{SHD[s]=JSON.parse(x.responseText);fin()}catch(e){x.onerror()}};x.onerror=function(){if(vSheet.w===t)show('現在取不到經文，請連上網路再試。')};x.send()}
 
 /* ── 小測驗 ── */
 var QZ=null;
@@ -290,11 +378,11 @@ function vMe(){$('ttl').textContent='我的';var rd=0,pr=0,k;for(k in ST.read)if
  h+='<div class="card"><h3>設定</h3><p>字的大小</p><div class="chips">'+['標準','大','特大'].map(function(t,i){return '<button class="chip'+((ST.fs||0)===i?' on':'')+'" onclick="ST.fs='+i+';save();skin();vMe()">'+t+'</button>'}).join('')+'</div><p>畫面</p><div class="chips"><button class="chip'+(!ST.dark?' on':'')+'" onclick="ST.dark=0;save();skin();vMe()">淺色</button><button class="chip'+(ST.dark?' on':'')+'" onclick="ST.dark=1;save();skin();vMe()">深色</button></div><div class="acts"><button class="btn o" onclick="swLang()">🌐 語言</button><button class="btn o" onclick="BGM321.open()">🎵 背景音樂</button></div></div>';
  h+='<div class="card"><h3>更多</h3><div class="acts" style="flex-direction:column;align-items:stretch"><button class="btn o" onclick="go(\'help\')">📘 使用說明</button><button class="btn o" onclick="go(\'src\')">📚 資料來源</button><a class="btn o" style="text-decoration:none;text-align:center" href="'+CFG.hist+(LANG==='tc'?'':LANG+'/')+'" target="_blank" rel="noopener">🌊 321世界歷史</a><button class="btn o" onclick="chkUpd(1)">🔄 檢查更新</button><button class="btn o" onclick="forceUpd()">強制更新</button></div><p class="sub">版本 '+APPVER+'<br>貴格會新埔教會 · 國度321空中團契</p></div>';
  app.innerHTML=h}
-function vSrc(){$('ttl').textContent='資料來源';app.innerHTML='<div class="card"><h3>資料來源</h3><p><b>各國基本資訊與宗教比例</b>：美國中央情報局《世界概況》（CIA World Factbook）最後一版，屬公有領域。這份資料已在 2026 年 2 月停止更新，所以本 App 的數字是「截至 2026 年初」；每一國宗教比例的調查年份不同，寫在該國的頁面上。</p><p><b>地圖</b>：Natural Earth（公有領域），1:1.1 億比例。國界只是大略的示意，不代表任何立場。</p><p><b>國名、首都中文譯名</b>：繁體版用臺灣通用的譯名，簡體版用大陸通用的譯名。</p><p><b>語言、鄰國、內陸與否</b>：mledoze/countries 資料集（ODbL 授權）。</p><p><b>經文</b>：和合本。</p><p><b>「福音與教會」短文、福音腳蹤、聖經地理</b>：由本團契編寫，只寫公認的史實；年代不確定的寫「約」，傳統的說法寫「傳統說」。</p><p class="sub">發現錯誤，請告訴帶領的同工，我們會更正。</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ 回到我的</button></div>'}
+function vSrc(){$('ttl').textContent='資料來源';app.innerHTML='<div class="card"><h3>資料來源</h3><p><b>各國基本資訊與宗教比例</b>：美國中央情報局《世界概況》（CIA World Factbook）最後一版，屬公有領域。這份資料已在 2026 年 2 月停止更新，所以本 App 的數字是「截至 2026 年初」；每一國宗教比例的調查年份不同，寫在該國的頁面上。</p><p><b>地圖</b>：Natural Earth（公有領域），1:1.1 億比例。國界只是大略的示意，不代表任何立場。</p><p><b>國名、首都中文譯名</b>：繁體版用臺灣通用的譯名，簡體版用大陸通用的譯名。</p><p><b>語言、鄰國、內陸與否</b>：mledoze/countries 資料集（ODbL 授權）。</p><p><b>聖經地名的位置與出處</b>：<a href="https://www.openbible.info/geo/" target="_blank" rel="noopener">OpenBible.info</a> 的 Bible Geocoding Data（CC BY 4.0 授權），本 App 有挑選、合併和更正。位置是綜合許多學者的看法得來的，不確定的都有註明；今天的國名只是幫助認識方位，不代表任何立場。</p><p><b>經文</b>：和合本。</p><p><b>「福音與教會」短文、福音腳蹤、聖經地名介紹</b>：由本團契編寫，只寫公認的史實；年代不確定的寫「約」，傳統的說法寫「傳統說」。</p><p class="sub">發現錯誤，請告訴帶領的同工，我們會更正。</p></div><div class="acts"><button class="btn o" onclick="go(\'me\')">‹ 回到我的</button></div>'}
 function vHelp(){$('ttl').textContent='使用說明';var S=[['🌍 地球','最上面是「今天為這一國禱告」，每天換一個國家。下面有八篇短文，點一篇進去讀。','按「▶ 朗讀這一篇」可以用聽的；按「🎵 背景音樂」可以配上音樂。','讀完按「我讀完這一篇了」，目錄上的號碼會變成綠色的勾。'],
  ['🗺 列國','地圖上方有三個按鈕：「各洲」「基督信仰比例」「主要宗教」，按了地圖會換顏色，下面有顏色的說明。','點地圖上的國家，地圖下面會出現這一國的名字，再按「看這一國 ›」。','地圖右上角的「＋」放大、「－」縮小、「⟲」回到原來的大小。放大以後，用一根手指拖動地圖。','小的島國用圓點表示。不好點的話，往下在名單裡找，或在「找國家」那一格輸入國名。','每一國的頁面有：基本資訊、宗教情況、福音怎樣來到這裡、教會今天的光景、為這一國禱告。禱告完按「🙏 我為這一國禱告了」。'],
  ['✝️ 福音腳蹤','從五旬節開始，照年代排了二十站。點地圖上的紅點，下面對應的卡片會亮起來；點卡片，地圖會移到那個地方。'],
- ['📖 聖經地理','聖經裡的地方在今天的哪一國。用法和福音腳蹤一樣。'],
+ ['📖 聖經地理','在上面的格子輸入地名，就會列出來。中文、英文、今天的地名、舊的譯名（例如「推羅」「居比路」）都可以。只打一兩個字也找得到。','不記得名字，就用下面的索引：「依注音」「依書卷」「依類別」「依今天的國家」，點一個，再從名單裡找。','點一個地名，會看到介紹、主要經文、地圖、今天在哪裡、所有相關經文，和附近的地方。','點經文的出處，例如「12:8」，那一節就會跳出來。','按「▶ 朗讀」可以用聽的。按「在 Google 地圖打開」可以看今天的樣子。'],
  ['👤 我的','可以調整字的大小、換深色畫面、換繁體或簡體、看資料來源、檢查更新。','右上角的「Aa」也可以隨時換字的大小。'],
  ['📲 加到手機桌面','iPhone：用 Safari 打開，按下面中間的「分享」，選「加入主畫面」。','Android：用 Chrome 打開，按右上角「⋮」，選「加到主畫面」或「安裝應用程式」。']],h='',i,j;
  for(i=0;i<S.length;i++){h+='<div class="card"><h3>'+S[i][0]+'</h3>';for(j=1;j<S[i].length;j++)h+='<p>'+j+'. '+S[i][j]+'</p>';h+='</div>'}
@@ -315,7 +403,7 @@ function ttsInit(){if(TTSOK)return true;if(!window.TTS321)return false;
   media:{artist:'國度321空中團契',album:'321世界地理',icon:'icon-512.png'},
   settings:{get:function(){return ST.tts},save:save},clean:ttsClean,
   elFor:function(u){return u&&u.el?u.el:null},keyFor:function(u){return u&&u.key||''},bookmarkKey:'',
-  stillHere:function(sc){return (cur==='ch'||cur==='c')&&(!sc||sc===arg)},toast:toast});
+  stillHere:function(sc){return (cur==='ch'||cur==='c'||cur==='p')&&(!sc||sc===arg)},toast:toast});
  TTSOK=true;return true}
 function speak(){if(!ttsInit()){toast('朗讀模組還沒載入，請稍候再試');return}
  var us=TTS321.fromDOM($('read'),{sel:'p,h2,h3',punct:'。！？；'});if(!us.length)return;

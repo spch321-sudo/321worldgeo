@@ -81,11 +81,12 @@ for l in lines('src/gospel.txt'):
     la, lo = [float(x) for x in p[3].split(',')]
     GOS.append({'y': ymd(p[0]), 'pl': p[1], 'c': p[2], 'xy': [round((lo + 180) / 360.0 * 1000, 1), round((90 - la) / 180.0 * 500, 1)], 't': p[4], 'd': p[5]})
 BIB = []
+BKEY = dict(x.split('=') for x in u'兩河流域=mesopotamia|亞拉臘山=ararat|巴別=babel|吾珥=ur-1|哈蘭=haran|示劍=shechem|歌珊=goshen-1|西奈山=mount-sinai|耶利哥=jericho-1|伯利恆=bethlehem-1|耶路撒冷=jerusalem|拿撒勒=nazareth|加利利海=sea-of-galilee|尼尼微=nineveh|巴比倫=babylon-1|書珊=susa|泰爾（推羅）=tyre|大馬士革=damascus|安提阿=antioch-1|塞浦路斯（居比路）=cyprus|以弗所=ephesus|腓立比=philippi|雅典=athens|哥林多=corinth|馬爾他（米利大）=malta|羅馬=rome|拔摩島=patmos'.split('|'))
 for l in lines('src/bible.txt'):
     p = [x.strip() for x in l.split('|')]
     if len(p) != 5 or p[1] not in IDS: print('!! 聖經地理格式', l[:20]); continue
     la, lo = [float(x) for x in p[2].split(',')]
-    BIB.append({'n': p[0], 'c': p[1], 'xy': [round((lo + 180) / 360.0 * 1000, 1), round((90 - la) / 180.0 * 500, 1)], 'r': getref(p[3]), 'd': p[4]})
+    BIB.append({'n': p[0], 'c': p[1], 'xy': [round((lo + 180) / 360.0 * 1000, 1), round((90 - la) / 180.0 * 500, 1)], 'r': getref(p[3]), 'd': p[4], 'k': BKEY.get(p[0], '')})
 # 政體只寫制度的名稱，不加評語
 GOVFIX = {'ERI': u'總統制共和國（一黨制）', 'TKM': u'總統制共和國', 'UZB': u'總統制共和國', 'BLR': u'總統制共和國',
           'CUB': u'社會主義共和國（共產黨領導）', 'CHN': u'社會主義共和國（共產黨領導）', 'LAO': u'社會主義共和國（人民革命黨領導）', 'VNM': u'社會主義共和國（共產黨領導）',
@@ -142,7 +143,7 @@ try:
     for x, y in [('lang="zh-TW"', 'lang="zh-CN"'), ('href="favicon.png"', 'href="../favicon.png"'), ('href="apple-touch-icon.png"', 'href="../apple-touch-icon.png"'),
                  ('href="spk.css', 'href="../spk.css'), ('src="tts321.js', 'src="../tts321.js'), ('src="bgm321.js', 'src="../bgm321.js'),
                  ('img/cover-tc.jpg', '../img/cover-tc.jpg'), ('@@LANG@@', 'sc'), ("icon:'icon-512.png'", "icon:'../icon-512.png'"), ("'version.json?t='", "'../version.json?t='"),
-                 ("register('sw.js',", "register('../sw.js',"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'sc'})"), ("script:'tc'", "script:'sc'"), ("STD321='tw'", "STD321='cn'"), ("lang:'zh-TW'", "lang:'zh-CN'")]:
+                 ("register('sw.js',", "register('../sw.js',"), ("REF321.init({lang:'tc'})", "REF321.init({lang:'sc'})"), ("script:'tc'", "script:'sc'"), ("STD321='tw'", "STD321='cn'"), (u'「依注音」', u'「依拼音」'), (u"'依注音'", u"'依拼音'"), ("lang:'zh-TW'", "lang:'zh-CN'")]:
         if x not in h: print('!! 簡體版樣板找不到', x)
         h = h.replace(x, y)
     io.open(ROOT + '/sc/index.html', 'w', encoding='utf-8').write(h)
@@ -153,6 +154,7 @@ try:
 except ImportError:
     print('!! 沒有 opencc，略過簡體版')
 exec(io.open(ROOT + '/tools/en_build.py', encoding='utf-8').read())
+exec(io.open(ROOT + '/tools/places_build.py', encoding='utf-8').read())
 print('版本', VER, '地球篇', len(EARTH), '國家', len(C), '福音與教會', len(CH), '福音腳蹤', len(GOS), '聖經地理', len(BIB), '經文', len(VERSES))
 if BAD: print('!! 取不到的出處：', BAD)
 if '--verses' in sys.argv:

@@ -131,3 +131,44 @@ settings:{get:function(){return ST.ttsen},save:save}
 '<p>'+(i+1)+'. '+esc(e.ask[i])+'</p>'
 ====
 '<p>'+(i+1)+'. '+esc(e.ask[i])+'</p>'
+
+@@@@
+聖經裡 '+PL.length+' 個地方：在哪裡、發生過什麼事、哪些經文提到它。
+====
+'+PL.length+' places in the Bible: where they are, what happened there, and which verses speak of them.
+@@@@
+(p.o?p.o+'　':'')+(p.c&&CI[p.c]?'今 '+CI[p.c].n+'　':'')+p.z+' 節經文'
+====
+(p.c&&CI[p.c]?'Now '+CI[p.c].n+' · ':'')+p.z+(p.z>1?' verses':' verse')+(p.v?' · '+p.v[0]:'')
+@@@@
+'找到 '+l.length+' 處。點地名看介紹；地圖上的紅點也可以點。'
+====
+l.length+(l.length>1?' places':' place')+' found. Tap a name or a red dot on the map to read about it.'
+@@@@
+再看更多（還有 '+(l.length-BM.n)+' 處）
+====
+Show more ('+(l.length-BM.n)+' left)
+@@@@
+查看全部 '+n+' 處 ›
+====
+See all '+n+' ›
+@@@@
+相關經文（'+p.z+' 節）
+====
+Related Verses ('+p.z+')
+@@@@
+看全部 '+p.z+' 節
+====
+Show all '+p.z+' verses
+@@@@
++'　'+Math.max(1,Math.round(d(a)))+' 公里</button>'
+====
++' · '+Math.max(1,Math.round(d(a)))+' km</button>'
+@@@@
+esc(p.e)+(p.o?'　'+esc(p.o):'')
+====
+(p.v?esc(p.v[0]):'')
+@@@@
+</b><i>'+esc(p.e)+'</i><small>
+====
+</b><small>

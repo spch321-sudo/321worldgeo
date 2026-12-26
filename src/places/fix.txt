@@ -1,0 +1,44 @@
+# 位置與類別的更正：識別名|類別（city 城 land 地區 hill 山 vall 谷 water 水 isle 島 camp 營地 bldg 建築；空白不改）|今天的國家（ISO3；「-」表示跨國或不標；空白不改）|確定程度（0 不明，地圖上不標；空白不改）
+Ophir|land||
+Uphaz|land||
+Tarshish 1|city||
+Elath|city||
+Ezion-geber|city||
+El-paran|land||
+Kittim|land||
+Elishah|land||
+Eden 1|land|-|0
+Pishon|water|-|0
+Gihon 1|water|-|0
+Cush 2|land|-|0
+Jordan|water|-|
+Jordan Valley|land|-|
+Arabah|land|-|
+Salt Sea|water|-|
+Euphrates|water|-|
+Tigris|water|-|
+Nile|water|-|
+Great Sea|water|-|
+Mesopotamia|land|-|
+Canaan|land|-|
+Syria 2|land|-|
+Babel|city||
+Mount Hermon|hill|-|
+Ararat|hill||
+Arabia 1|land|-|
+Cush 1|land||
+Phoenicia|land||
+Bashan|land||
+Golan|city||
+Magog|land|-|0
+King’s Highway|bldg||
+Beyond the River|land|-|
+Assyria|land||
+Armageddon|hill||
+Valley of Hamon-gog|vall|-|0
+The Lord Is There|city|-|0
+Moriah|land||
+Dan|city|ISR|
+Lo-debar|city|JOR|
+Debir 3|city|JOR|
+Babylon 3|city|-|0

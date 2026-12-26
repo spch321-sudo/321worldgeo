@@ -1,0 +1,1287 @@
+# 聖經地名：OpenBible 的英文識別名|中文名（和合本）|別名（舊譯名、今名，用「、」分開）。中文名寫「>另一個識別名」表示併入那一處；寫「-」表示不收。
+# 同名的地方，用（ ）加註來分別；括號不影響搜尋。
+Abarim|亞巴琳山
+Abel-beth-maacah|亞伯伯瑪迦|伯瑪迦、亞伯瑪音
+Abel-meholah|亞伯米何拉
+Achaia|亞該亞
+Achshaph|押煞
+Admah|押瑪
+Adullam|亞杜蘭
+Ahava|亞哈瓦河
+Ai 1|艾城|艾
+Aijalon 1|亞雅崙
+Ain 2|亞因（西緬）
+Akrabbim|亞克拉濱坡|蠍子坡
+Alexandria|亞歷山大|亞力山太、亞歷山卓
+Amalek|亞瑪力
+Ammon|亞捫|安曼
+Anathoth|亞拿突
+Angle|-
+Antioch 1|安提阿（敘利亞）|安塔基亞
+Antioch 2|安提阿（彼西底）|彼西底的安提阿
+Aphek 2|亞弗（以色列營地）|安提帕底
+Aphek 3|亞弗（亞蘭戰場）
+Ar|亞珥
+Arabah|亞拉巴
+Arabia 1|阿拉伯|亞拉伯
+Arad 1|亞拉得
+Aram|>Syria 1
+Ararat|亞拉臘山|亞拉臘、亞拉拉特
+Areopagus|亞略巴古
+Argob|亞珥歌伯
+Ariel|亞利伊勒|耶路撒冷
+Arimathea|亞利馬太
+Arnon|亞嫩河
+Aroer 1|亞羅珥（亞嫩谷邊）
+Arpad|亞珥拔
+Ashan|亞珊
+Ashdod|亞實突|亞鎖都
+Ashkelon|亞實基倫
+Ashtaroth|亞斯他錄
+Asia|亞細亞
+Asshur|亞述城
+Assyria|亞述
+Athens|雅典
+Azazel|-
+Azekah|亞西加
+Azmaveth|亞斯瑪弗|伯亞斯瑪弗
+Azmon|押們
+Baalah 2|巴拉（基列耶琳）
+Baal-gad|巴力迦得
+Baal-meon|巴力免|伯巴力勉、伯米恩、比穩
+Baal-zephon|巴力洗分
+Babylon 1|巴比倫
+Babylon 3|巴比倫大城（啟示錄）
+Babylonia|>Babylon 1
+Bahurim|巴戶琳
+Bashan|巴珊
+Beer-lahai-roi|庇耳拉海萊
+Beeroth|比錄
+Beersheba 1|別是巴|貝爾謝巴
+Beersheba 2|>Beersheba 1
+Benjamin Gate|便雅憫門
+Berea|庇哩亞|比里亞
+Besor|比梭溪
+Bethany 1|伯大尼
+Beth-arabah|伯亞拉巴
+Beth-aven 1|伯亞文
+Beth-aven 2|>Beth-aven 1
+Bethel 1|伯特利
+Beth-hoglah|伯曷拉
+Beth-horon|伯和崙
+Beth-jeshimoth|伯耶西末|伯耶施末
+Bethlehem 1|伯利恆|伯利恆以法他
+Beth-millo|米羅（示劍）
+Beth-peor|伯毗珥
+Bethphage|伯法其
+Bethsaida 1|伯賽大
+Bethsaida 2|>Bethsaida 1
+Beth-shan|伯善|貝特謝安
+Beth-shemesh 1|伯示麥（猶大）
+Beth-zur|伯夙
+Beyond the River|河西|大河以西
+Bezer|比悉
+Bozrah 1|波斯拉（以東）
+Brook of Egypt|埃及小河
+Caesarea|凱撒利亞|該撒利亞
+Cana|迦拿
+Canaan|迦南
+Capernaum|迦百農
+Caphtor|迦斐託|克里特
+Carchemish|迦基米施
+Carmel 1|迦密（猶大）
+Chaldea|迦勒底
+Chebar|迦巴魯河
+Chephirah|基非拉
+Chinnereth|基尼烈
+Cilicia|基利家
+City of David|大衛城
+City of Palms 1|>Jericho 1
+Corinth|哥林多|科林斯
+Corner Gate|角門
+Crete|克里特|革哩底
+Cush 1|古實|衣索比亞、埃提阿伯
+Cyprus|塞浦路斯|居比路
+Cyrene|古利奈
+Daberath|大比拉
+Damascus|大馬士革|大馬色
+Dan|但|拉億、利善
+Debir 1|底璧（猶大）|基列西弗、基列薩拿
+Decapolis|低加坡里
+Dedan|底但
+Derbe|特庇
+Dibon 1|底本
+Dor|多珥
+Dung Gate|糞廠門
+East|-
+East Gate|東門
+Eden 1|伊甸|伊甸園
+Eden 2|>Beth-eden
+Edom|以東
+Edrei 1|以得來
+Eglon|伊磯倫
+Egypt|埃及
+Ekron|以革倫
+Elam|以攔|以欄
+Elath|以拉他|以祿
+Elealeh|以利亞利
+Elim|以琳
+Eltolad|伊勒多臘|伊利多拉、陀臘
+Emmaus|以馬忤斯
+En-dor|隱多珥
+Engedi|隱基底|隱基底曠野
+En-rogel|隱羅結
+Ephes-dammim|以弗大憫|巴斯達閔
+Ephesus|以弗所
+Ephraim Gate|以法蓮門
+Ephrath|>Ephrathah
+Eshtaol|以實陶
+Eshtemoa|以實提莫
+Etham|以倘|伊坦
+Ethiopia|>Cush 1
+Euphrates|幼發拉底河|伯拉河、大河
+Ezem|以森
+Ezion-geber|以旬迦別
+Fish Gate|魚門
+Fountain Gate|泉門
+Gaash|迦實山|迦實
+Galatia|加拉太
+Galilee 1|加利利
+Gath 1|迦特
+Gath-rimmon 1|迦特臨門
+Gaza|迦薩|加薩
+Geba 1|迦巴
+Gebal 1|迦巴勒（腓尼基）|比布魯斯
+Geliloth|基利綠
+Gennesaret|革尼撒勒
+Gerar|基拉耳
+Gerasa|格拉森
+Geshur|基述
+Gezer|基色
+Gibbethon|基比頓
+Gibeah 1|基比亞（便雅憫）
+Gibeon|基遍
+Gihon 2|基訓泉|基訓
+Gilead 1|基列
+Gilgal 1|吉甲
+Giloh|基羅
+Golan|哥蘭|戈蘭
+Golgotha|各各他|髑髏地
+Gomorrah|蛾摩拉
+Goshen 1|歌珊（埃及）
+Gozan|歌散|歌散河
+Great Sea|大海|地中海、西海
+Greece|希臘|雅完
+Habor|哈博河|哈博
+Hachilah|哈基拉山
+Hadid|哈第|哈疊
+Halah|哈臘
+Ham 2|含地|埃及
+Hamath 1|哈馬
+Haran|哈蘭
+Harim|-
+Harosheth-hagoyim|夏羅設
+Havvoth-jair|哈倭特睚珥
+Hazar-enan|哈薩以難
+Hazar-shual|哈薩書亞
+Hazeroth|哈洗錄
+Hazor 1|夏瑣（拿弗他利）
+Hazor 5|夏瑣（阿拉伯曠野）
+Hebron|希伯崙|基列亞巴、希伯倫
+Heliopolis|安城|伯示麥、安
+Hena|希拿
+Heshbon|希實本
+Holon 1|何倫（猶大）|何崙、希崙
+Holy Place 1|-
+Holy Place 2|-
+Horesh|西弗的樹林
+Hor-haggidgad|曷哈及甲|谷歌大
+Hormah|何珥瑪
+Horonaim 1|何羅念
+Horse Gate|馬門
+House of the Forest of Lebanon|黎巴嫩林宮
+Hushah|戶沙
+Ibleam|以伯蓮
+Iconium|以哥念|科尼亞
+Ijon|以雲
+Italy|意大利|義大利
+Ivvah|以瓦
+Iye-abarim|以耶亞巴琳
+Jabbok|雅博河|雅博渡口
+Jabesh-gilead|基列雅比|雅比
+Jahaz|雅雜
+Jarmuth 1|耶末（猶大）
+Jattir|雅提珥
+Jazer|雅謝
+Jebus|耶布斯|耶路撒冷
+Jericho 1|耶利哥|棕樹城
+Jericho 2|>Jericho 1
+Jerusalem|耶路撒冷
+Jeshimon|耶示門曠野|曠野
+Jezreel 2|耶斯列（以薩迦）
+Jezreel 3|>Jezreel 1
+Jokneam|約念
+Joppa|約帕|雅法
+Jordan|約旦河
+Jordan Valley|約旦河平原|約旦河的平原
+Jotbathah|約巴他
+Judea 1|猶太
+Juttah|淤他
+Kabzeel|甲薛|葉甲薛
+Kadesh-barnea|加低斯巴尼亞|加低斯、安密巴
+Kedar|基達
+Kedemoth|基底莫
+Kedesh 1|基低斯（拿弗他利）|加利利的基低斯
+Kedesh 4|基低斯（巴拉的家鄉）
+Keilah|基伊拉
+Kerioth|加略（摩押）
+Kibroth-hattaavah|基博羅哈他瓦
+Kidron|汲淪溪
+Kir 1|吉珥（亞蘭人故地）
+Kir-hareseth|吉珥哈列設
+Kiriathaim 1|基列亭（摩押）
+Kiriath-jearim|基列耶琳
+Kishon|基順河
+Lachish|拉吉
+Laodicea|老底嘉
+Lebanon|黎巴嫩|利巴嫩
+Lebo-hamath|哈馬口
+Lehi|利希
+Libnah 1|立拿（猶大）
+Libya|利比亞|呂彼亞、路比
+Lod|羅德|呂大、盧德
+Lo-debar|羅底巴
+Lower Beth-horon|>Beth-horon
+Luz 1|路斯|伯特利
+Lystra|路司得
+Maacah|瑪迦|亞蘭瑪迦
+Macedonia|馬其頓
+Machpelah|麥比拉洞|麥比拉
+Magog|瑪各
+Mahanaim|瑪哈念
+Makkedah|瑪基大
+Mamre|幔利
+Maon|瑪雲
+Marah|瑪拉
+Mareshah|瑪利沙
+Massah|瑪撒
+Medeba|米底巴|馬達巴
+Media|米底亞|瑪代
+Megiddo|米吉多
+Memphis|挪弗|摩弗、孟斐斯
+Mephaath|米法押
+Meribah 1|米利巴（加低斯）|米利巴加低斯
+Meribah 2|米利巴（利非訂）
+Meshech|米設
+Mesopotamia|美索不達米亞|米所波大米、兩河流域
+Michmash|密抹
+Midian|米甸
+Miletus|米利都
+Millo|米羅（耶路撒冷）
+Mishal|米沙勒|瑪沙
+Mizpah 1|米斯巴（基列）
+Mizpah 3|米斯巴（便雅憫）
+Mizpah 4|迦累得|伊迦爾撒哈杜他、米斯巴
+Moab 1|摩押
+Moab 2|摩押平原
+Moladah|摩拉大
+Moresheth-gath|摩利沙|摩利設迦特
+Moseroth|摩西錄|摩西拉
+Most Holy Place 1|-
+Most Holy Place 2|-
+Mount Carmel|迦密山
+Mount Ebal|以巴路山
+Mount Ephraim|以法蓮山地
+Mount Esau|以掃山
+Mount Gerizim|基利心山
+Mount Gilboa|基利波山|基利波
+Mount Hermon|黑門山|西連、示尼珥、西雲山
+Mount Hor 1|何珥山（以東邊界）
+Mount Horeb|何烈山|西奈山
+Mount of Olives|橄欖山
+Mount Seir 1|西珥山|西珥
+Mount Sinai|西奈山|西奈
+Mount Tabor|他泊山|他泊
+Mount Zion|>Zion
+Naamah 2|拿瑪（瑣法的家鄉）
+Nahalal|拿哈拉
+Naioth|拿約
+Naphoth-dor|多珥山岡
+Nazareth|拿撒勒
+Nebo 1|尼波（摩押）
+Negeb|南地|內蓋夫
+Nehelam|-
+Netophah|尼陀法
+Nile|尼羅河
+Nineveh|尼尼微|摩蘇爾
+Nob|挪伯
+North|-
+Oboth|阿伯
+Ono|阿挪
+Ophel|俄斐勒
+Ophir|俄斐
+Ophrah 2|俄弗拉（基甸的家鄉）
+Paddan-aram|巴旦亞蘭
+Pamphylia|旁非利亞
+Paran|巴蘭|巴蘭的曠野
+Pathros|巴忒羅
+Penuel|毗努伊勒
+Peor|毗珥山|毗珥
+Perga|別加
+Persia|波斯|伊朗
+Philippi|腓立比
+Philistia|非利士地|非利士
+Phoenicia|腓尼基
+Phrygia|弗呂家
+Pi-hahiroth|比哈希錄
+Pirathon|比拉頓
+Pisgah|毗斯迦山|毗斯迦
+Pontus|本都
+Put|弗
+Rabbah 1|拉巴（亞捫）|安曼
+Ramah 1|拉瑪（便雅憫）
+Ramah 4|拉瑪（撒母耳的家鄉）
+Rameses|蘭塞
+Ramoth 3|>Ramoth-gilead
+Ramoth-gilead|基列的拉末|拉末
+Red Sea 1|紅海|蘆葦海
+Red Sea 2|>Red Sea 1
+Red Sea 3|>Red Sea 1
+Rehob 3|利合（亞設）
+Rephidim|利非訂
+Riblah 1|利比拉（哈馬地）
+Rimmon 1|臨門磐
+Rimmon 2|臨門（西緬）|音臨門、利門
+Rome|羅馬
+Salecah|撒迦
+Salem|撒冷（麥基洗德）|耶路撒冷
+Salt Sea|鹽海|死海、亞拉巴海、東海
+Samaria 1|撒馬利亞城|撒瑪利亞、撒馬利亞
+Samaria 2|撒馬利亞地區|撒瑪利亞
+Sardis|撒狄
+Sea of Galilee|加利利海|提比哩亞海、革尼撒勒湖、基尼烈湖
+Second Quarter|第二區
+Senaah|西拿
+Senir|示尼珥|黑門山
+Sepharvaim|西法瓦音
+Shaalbim|沙賓|沙拉賓
+Sharon 1|沙崙
+Sheba 1|示巴|西巴
+Shechem|示劍|納布盧斯
+Sheep Gate|羊門
+Shepham|示番
+Shephelah|高原（示非拉）|示非拉
+Shiloh|示羅
+Shinar|示拿|巴比倫
+Shittim|什亭|亞伯什亭
+Shunem|書念
+Shur|書珥
+Sibmah|西比瑪|示班
+Sidon|西頓|賽達
+Siloam|西羅亞池|西羅亞
+Sin|汛的曠野
+Socoh 1|梭哥（高原）
+Sodom|所多瑪
+Solomon’s Portico|所羅門的廊
+South 3|-
+Succoth 1|疏割（約旦河東）
+Succoth 2|疏割（埃及）
+Susa|書珊|蘇薩
+Syene|色弗尼|希尼、亞斯旺
+Syria 1|亞蘭|敘利亞
+Syria 2|敘利亞
+Taanach|他納
+Tahpanhes|答比匿|答比匿斯
+Tamar 2|他瑪（以西結書）
+Tappuah 1|他普亞（以法蓮）
+Tarshish 1|他施
+Tarshish 2|>Tarshish 1
+Tarsus|大數|塔爾蘇斯
+Tekoa|提哥亞
+Tema|提瑪
+Teman|提幔
+Thebes|挪亞捫|挪、底比斯、路克索
+Thessalonica|帖撒羅尼迦|塞薩洛尼基
+Thyatira|推雅推拉
+Timnah 1|亭拿（參孫的岳家）|亭納
+Timnah 3|亭拿（猶大與她瑪）
+Timnath-heres|亭拿西拉|亭拿希烈
+Tirzah|得撒
+Tishbe|提斯比
+Tob|陀伯
+Topheth|陀斐特
+Tower of Hananel|哈楠業樓
+Tower of Shechem|示劍樓
+Troas|特羅亞
+Tubal|土巴
+Tyre|泰爾|推羅、提爾
+Upper Beth-horon|>Beth-horon
+Upper Pool|上池
+Ur 1|吾珥|迦勒底的吾珥、烏爾
+Uz|烏斯
+Valley Gate|谷門
+Valley of Achor|亞割谷
+Valley of Elah|以拉谷
+Valley of Eshcol|以實各谷
+Valley of Hinnom|欣嫩子谷|欣嫩谷、地獄谷
+Valley of Jezreel|耶斯列平原|耶斯列谷
+Valley of Rephaim|利乏音谷
+Valley of Salt|鹽谷
+Valley of Siddim|西訂谷
+Valley of the Arnon|亞嫩谷
+Washer’s Field|漂布地
+Water Gate|水門
+Way of the Red Sea|-
+Wilderness of Sinai|西奈的曠野
+Wilderness of Ziph|西弗曠野
+Zanoah 1|撒挪亞（高原）
+Zaphon 2|-
+Zarephath|撒勒法
+Zarethan|撒拉但|撒拉他拿
+Zeboiim|洗扁
+Ziklag|洗革拉
+Zin 1|尋的曠野
+Zion|錫安|錫安山
+Ziph 1|西弗（猶大山地）
+Zoan|瑣安
+Zoar|瑣珥|比拉
+Zobah|瑣巴
+Zorah|瑣拉
+Havilah 1|哈腓拉（伊甸的河）
+Pishon|比遜河
+Cush 2|古實（伊甸的河）
+Gihon 1|基訓河
+Tigris|底格里斯河|希底結河
+Nod|挪得
+Accad|亞甲|亞甲德
+Babel|巴別|巴別塔
+Calneh 1|甲尼（示拿）
+Erech|以力|烏魯克
+Calah|迦拉
+Rehoboth-Ir|利河伯（亞述）
+Resen|利鮮
+Lasha|拉沙
+Mesha|米沙
+Sephar|西發
+Moreh 1|摩利橡樹|摩利
+Ellasar|以拉撒
+Goiim 1|戈印
+Ashteroth-karnaim|亞特律加寧|亞斯他錄加寧
+Ham 1|哈麥
+Shaveh-kiriathaim|沙微基列亭
+El-paran|伊勒巴蘭
+Hazazon-tamar 1|>Hazazon-tamar 2
+Hobah|何把
+King’s Valley|王谷
+Valley of Shaveh|沙微谷|王谷
+Bered|巴列
+Moriah|摩利亞
+The Lord Will Provide|耶和華以勒
+Nahor|拿鶴的城
+Havilah 2|哈腓拉（以實瑪利人）
+Valley of Gerar|基拉耳谷
+Esek|埃色
+Sitnah|西提拿
+Rehoboth 1|利河伯（以撒的井）
+El-bethel|伊勒伯特利
+Allon-bacuth|亞倫巴古
+Eder 1|以得臺
+Dinhabah|亭哈巴
+Avith|亞未得
+Masrekah|瑪士利加
+Rehoboth 2|大河邊的利河伯
+River 3|-
+Mezahab|-
+Pau|巴烏|巴伊
+Valley of Hebron|希伯崙谷
+Dothan|多坍
+Chezib|基悉
+Enaim|伊拿印
+Atad|亞達的禾場
+Abel-mizraim|亞伯麥西
+Pithom|比東
+Migdol 1|密奪（過紅海前）
+Taberah|他備拉
+Rehob 1|利合（探子所到）
+King’s Highway|王道
+Atharim|亞他林
+Valley of Zered|撒烈谷
+Suphah|蘇法
+Waheb|哇哈伯
+Beer 1|比珥（曠野的井）
+Mattanah|瑪他拿
+Bamoth|巴末
+Nahaliel|拿哈列
+Nophah|挪法
+Amaw|-
+Pethor|毗奪
+River 2|-
+Ir-moab|摩押京城
+Kiriath-huzoth|基列胡瑣
+Bamoth-baal|巴末巴力|巴力的高處
+Zophim|瑣腓田
+Kain|該隱（猶大）
+Kittim|基提|塞浦路斯
+Ataroth 1|亞大錄|亞他錄
+Beon|比穩|巴力免
+Nimrah|寧拉
+Atroth-shophan|亞他錄朔反
+Jogbehah|約比哈
+Beth-haram|伯哈蘭|伯亞蘭
+Beth-nimrah|伯寧拉
+Kenath|基納|挪巴
+Nobah 1|挪巴（基納）
+Dophkah|脫加
+Alush|亞錄
+Rithmah|利提瑪
+Rimmon-perez|臨門帕烈
+Libnah 2|立拿（曠野）
+Rissah|勒撒
+Kehelathah|基希拉他
+Mount Shepher|沙斐山
+Haradah|哈拉大
+Makheloth|瑪吉希錄
+Tahath|他哈
+Terah|他拉
+Mithkah|密加
+Hashmonah|哈摩拿
+Bene-jaakan|比尼亞干
+Abronah|阿博拿
+Zalmonah|撒摩拿
+Punon|普嫩
+Almon-diblathaim|亞門低比拉太音
+Abel-shittim|亞伯什亭|什亭
+Hazar-addar|哈薩亞達
+Zin 2|尋
+Mount Hor 2|何珥山（北界）
+Zedad|西達達
+Ziphron|西斐崙
+Ain 1|亞延
+Riblah 2|利比拉（東界）
+Dizahab|底撒哈
+Laban|拉班
+Suph|疏弗
+Tophel|陀弗
+Zered|撒烈溪
+Baal-peor|巴力毗珥
+Beeroth Bene-jaakan|比羅比尼亞干
+Gilgal 4|吉甲（近摩利橡樹）
+Mount Nebo|尼波山
+Mount Paran|巴蘭山
+Valley of Jericho|耶利哥平原|耶利哥的平原
+Adam|亞當城
+Gibeath-haaraloth|除皮山
+Shebarim|示巴琳
+Valley of Aijalon|亞雅崙谷
+Goshen 2|歌珊（迦南南部）
+Madon|瑪頓
+Shimron|伸崙
+Mizpah 2|米斯巴地（黑門山下）
+Waters of Merom|米倫水
+Misrephoth-maim|米斯利弗瑪音
+Valley of Mizpeh|米斯巴平原|米斯巴的平原
+Mount Halak|哈拉山
+Valley of Lebanon|黎巴嫩平原
+Anab|亞拿伯
+Geder|基德
+Hepher|希弗
+Lasharon|拉沙崙
+Shimron-meron|伸崙米崙
+Galilee 2|-
+Goiim 2|戈印（吉甲）
+Shihor 1|西曷河
+Aphek 4|亞弗（迦南北界）
+Mearah|米亞拉
+Zereth-shahar|細列哈沙轄
+Aroer 2|亞羅珥（拉巴前）
+Betonim|比多寧
+Debir 3|底璧（迦得）
+Ramath-mizpeh|拉抹米斯巴
+Zaphon 1|撒分
+Addar|亞達珥
+Hezron|希斯崙
+Karka|甲加
+Adummim|亞都冥坡|亞都冥
+Debir 2|底璧（亞割谷旁）
+En-shemesh|隱示麥泉
+Gilgal 3|吉甲（亞都冥坡對面）
+Mount Ephron|以弗崙山
+Nephtoah|尼弗多亞的水源|尼弗多亞
+Chesalon|基撒崙
+Mount Jearim|耶琳山
+Mount Seir 2|西珥山（猶大）
+Jabneel 1|雅比聶（猶大）|雅比尼
+Mount Baalah|巴拉山
+Shikkeron|施基崙
+Gulloth-mayim|-
+Lower Gulloth|下泉
+Upper Gulloth|上泉
+Eder 2|以得
+Jagur|雅姑珥
+Adadah|亞大達
+Dimonah|底摩拿
+Kinah|基拿
+Hazor 2|夏瑣（猶大南部）
+Ithnan|以提楠
+Kedesh 2|基低斯（猶大）
+Bealoth 1|比亞綠
+Telem|提鏈|提拉因
+Ziph 2|西弗（南地）
+Hazor 3|夏瑣（加略希斯崙）
+Hazor-hadattah|夏瑣哈大他
+Kerioth-hezron|加略希斯崙
+Amam|亞曼
+Shema|示瑪
+Beth-pelet|伯帕列
+Hazar-gaddah|哈薩迦大
+Heshmon|黑實門
+Biziothiah|比斯約他
+Baalah 1|巴拉（猶大南部）
+Iim|以因
+Chesil|基失
+Madmannah|麥瑪拿
+Sansannah|三撒拿
+Lebaoth|利巴勿
+Shilhim|實忻
+Ashnah 1|亞實拿（近瑣拉）
+Enam|以楠
+En-gannim 1|隱干寧（猶大）
+Tappuah 2|他普亞（猶大）
+Adithaim|亞底他音
+Gederah 1|基底拉（猶大）
+Gederothaim|基底羅他音
+Shaaraim 1|沙拉音（猶大）
+Hadashah|哈大沙
+Migdal-gad|麥大迦得
+Zenan|洗楠
+Dilean|底連
+Joktheel 1|約帖
+Mizpeh 2|米斯巴（猶大）
+Bozkath|波斯加
+Cabbon|迦本
+Chitlish|基提利
+Lahmam|拉幔
+Beth-dagon 1|伯大袞（猶大）
+Gederoth|基低羅
+Naamah 1|拿瑪（猶大）
+Ether 1|以帖（猶大）
+Ashnah 2|亞實拿（近基伊拉）
+Iphtah|益弗他
+Nezib|尼悉
+Achzib 1|亞革悉（猶大）
+Shamir 1|沙密（猶大）
+Socoh 2|梭哥（猶大山地）
+Dannah|大拿
+Anim|亞念
+Goshen 3|歌珊（猶大山地）
+Arab|亞拉
+Dumah 1|度瑪（猶大）
+Eshan|以珊
+Aphekah|亞非加
+Beth-tappuah|伯他普亞
+Janim|雅農
+Humtah|宏他
+Zior|洗珥
+Jezreel 1|耶斯列（猶大）
+Jokdeam|約甸
+Zanoah 2|撒挪亞（猶大山地）
+Gibeah 2|基比亞（猶大）
+Timnah 2|亭納（猶大山地）
+Gedor 1|基突|基多
+Halhul|哈忽
+Beth-anoth|伯亞諾
+Eltekon|伊勒提君
+Maarath|瑪臘
+Rabbah 2|拉巴（猶大）
+Middin|密丁
+Secacah|西迦迦
+City of Salt|鹽城|昆蘭
+Nibshan|匿珊
+Waters of Jericho|-
+Ataroth 2|亞他綠（近伯特利）
+Ataroth-addar|亞他綠亞達
+Janoah 1|雅挪哈
+Michmethath|密米他
+Taanath-shiloh|他納示羅
+Ataroth 3|亞他綠（以法蓮東界）
+Naarah|拿拉
+Kanah 1|加拿河
+En-tappuah|隱他普亞
+Ephron 1|-
+Emek-keziz|伊麥基悉
+Zemaraim|洗瑪臉
+Avvim|亞文（便雅憫）
+Ophrah 1|俄弗拉（便雅憫）
+Parah|巴拉（便雅憫）
+Chephar-ammoni|基法阿摩尼
+Geba 4|>Geba 1
+Ophni|俄弗尼
+Mizpeh 1|>Mizpah 3
+Mozah|摩撒
+Irpeel|伊利毗勒
+Rekem|利堅
+Taralah|他拉拉
+Gibeah 4|>Gibeah 1
+Haeleph|以利弗
+Zela|洗拉
+Sheba 2|示巴（別是巴旁）
+Balah|巴拉（西緬）
+Bethul|比土力|彼土利
+Beth-marcaboth|伯瑪加博|伯瑪嘉博
+Hazar-susah|哈薩蘇撒
+Beth-lebaoth|伯利巴勿
+Sharuhen|沙魯險
+Ether 2|以帖（西緬）
+Baalath-beer|巴拉比珥
+Ramah 6|拉瑪（南地）|南地的拉瑪
+Sarid|撒立
+Dabbesheth|大巴設
+Mareal|瑪拉拉
+Chisloth-tabor|吉斯綠他泊
+Japhia|雅非亞
+Eth-kazin|以特加汛
+Gath-hepher|迦特希弗
+Neah|尼亞
+Rimmon 3|臨門（西布倫）
+Hannathon|哈拿頓
+Valley of Iphtahel|伊弗他伊勒谷
+Bethlehem 2|伯利恆（西布倫）
+Idalah|以大拉
+Kattath|加他
+Chesulloth|基蘇律
+Anaharath|亞拿哈拉
+Hapharaim|哈弗連
+Shion|示按
+Ebez|亞別
+Kishion|基善
+Rabbith|拉璧
+Beth-pazzez|伯帕薛
+En-gannim 2|隱干寧（以薩迦）
+En-haddah|隱哈大
+Remeth|利篾
+Beth-shemesh 2|伯示麥（以薩迦）
+Shahazumah|沙哈洗瑪
+Beten|比田
+Hali|哈利
+Helkath|黑甲
+Allammelech|亞拉米勒
+Amad|亞末
+Shihor-libnath|希曷立納
+Beth-dagon 2|伯大袞（亞設）
+Beth-emek|伯以墨
+Cabul 1|迦步勒（亞設）
+Neiel|尼業
+Ebron|義伯崙
+Hammon 1|哈們（亞設）
+Kanah 2|加拿（亞設）
+Rehob 2|利合（近西頓）
+Achzib 2|亞革悉（亞設）
+Hosah|何薩
+Mahalab|-
+Ramah 2|拉瑪（亞設）
+Aphek 1|亞弗（亞設）
+Ummah|烏瑪
+Adami-nekeb|亞大米尼吉
+Allon|-
+Heleph|希利弗
+Jabneel 2|雅比聶（拿弗他利）
+Lakkum|拉共
+Zaanannim|撒拿音
+Aznoth-tabor|亞斯納他泊
+Hukkok|戶割（拿弗他利）
+Hammath 1|哈末
+Rakkath|拉甲
+Zer|側耳
+Ziddim|西丁
+Adamah|亞大瑪
+Ramah 3|拉瑪（拿弗他利）
+Edrei 2|以得來（拿弗他利）
+En-hazor|隱夏瑣
+Kedesh 5|>Kedesh 1
+Beth-anath|伯亞納
+Beth-shemesh 3|伯示麥（拿弗他利）
+Horem|和璉
+Migdal-el|密大伊勒
+Yiron|以利穩
+Ir-shemesh|伊珥示麥
+Ithlah|伊提拉
+Elon|以倫
+Baalath 1|巴拉（但支派）
+Eltekeh|伊利提基
+Bene-berak|比尼比拉
+Jehud|伊胡得
+Me-jarkon|美耶昆
+Rakkon|拉昆
+Ain 3|亞因（利未城）
+Almon|亞勒們|阿勒篾
+Kibzaim|基伯先
+Gath-rimmon 2|迦特臨門（瑪拿西）
+Beeshterah|比施提拉
+Jarmuth 2|耶末（以薩迦）
+Abdon|押頓
+Hammoth-dor|哈末多珥
+Kartan|加珥坦
+Kartah|加珥他
+Dimnah|丁拿
+Gibeah 3|非尼哈的小山
+Bezek 1|比色
+Arad 2|>Arad 1
+City of Palms 2|>Jericho 1
+Zephath|洗法|何珥瑪
+Luz 2|路斯（赫人之地）
+Kitron|基倫
+Acco|亞柯|阿卡、多利買
+Ahlab|亞黑拉
+Aphik|亞弗革
+Helbah|黑巴
+Mount Heres|希烈山
+Sela 1|西拉（亞摩利人境界）
+Bochim|波金
+Mount Baal-hermon|巴力黑們山
+Mount Lebanon|黎巴嫩山
+Seirah|西伊拉
+Kedesh-naphtali|>Kedesh 4
+Meroz|米羅斯
+Harod 1|哈律泉
+Moreh 2|摩利岡
+Mount Gilead|基列山
+Beth-shittah|伯哈示他
+Tabbath|他巴
+Zererah|西利拉
+Beth-barah|伯巴拉
+Abiezer|-
+Karkor|加各
+Nobah 2|挪巴（近約比哈）
+Heres|希列斯坡
+Beer 2|比珥（約坦所逃）
+Arumah|亞魯瑪
+Diviners’ Oak|米惡尼尼橡樹
+Tabbur-erez|-
+Mount Zalmon|撒們山
+Thebez|提備斯
+Shamir 2|沙密（以法蓮）
+Kamon|加們
+Abel-keramim|亞備勒基拉明
+Minnith|米匿
+Bethlehem 3|>Bethlehem 2
+Aijalon 2|亞雅崙（西布倫）
+Mahaneh-dan 1|瑪哈尼但
+Etam 1|以坦磐
+Ramath-lehi|拉末利希
+En-hakkore|隱哈歌利
+Valley of Sorek|梭烈谷
+Mahaneh-dan 2|瑪哈尼但（基列耶琳後邊）
+Beth-rehob|伯利合
+Baal-tamar|巴力他瑪
+Maareh-geba|馬利迦巴
+Nohah|-
+Gidom|基頓
+Lebonah|利波拿
+Ephrathah|以法他|伯利恆
+Ramathaim-zophim|拉瑪瑣非|亞利馬太、拉瑪
+Ebenezer 1|以便以謝（戰場）
+Beth-car|伯甲
+Ebenezer 2|以便以謝（撒母耳立石）
+Shen|善
+Shaalim|沙琳
+Shalishah|沙利沙
+Zuph|蘇弗
+Zelzah|泄撒
+Tabor 3|他泊的橡樹
+Gibeath-elohim|神的山
+Bezek 2|比色（掃羅點兵）
+Shual|書亞地
+Valley of Zeboim|洗波音谷
+Migron 1|米磯崙
+Bozez|播薛
+Seneh|西尼
+Havilah 3|>Havilah 2
+Secu|西沽
+Ezel|以色磐石
+Mizpeh 3|米斯巴（摩押）
+Hereth|哈列的樹林|哈列
+Ramah 8|-
+Wilderness of Maon|瑪雲曠野
+Rock of Escape|西拉哈瑪希羅結
+Wildgoats’ Rocks|野羊的磐石
+Gallim|迦琳
+Bethel 2|伯特利（南地）
+Ramoth 2|>Ramah 6
+Aroer 3|亞羅珥（猶大南地）
+Siphmoth|息末
+Racal|拉哈勒
+Athach|亞撻
+Bor-ashan|歌拉珊
+Helkath-hazzurim|希利甲哈素林
+Ammah|亞瑪山
+Giah|基亞
+Sirah|西拉井
+Gittaim|基他音
+Baal-perazim|巴力毗拉心
+Geba 2|>Geba 1
+Baale-judah|>Baalah 2
+Perez-uzzah|毗列斯烏撒
+Gath 3|-
+Metheg-ammah|-
+Berothai|比羅他（瑣巴）
+Tibhath|比他|提巴
+Helam|希蘭
+Baal-hazor|巴力夏瑣
+Ephraim 1|以法蓮（近巴力夏瑣）
+Horonaim 2|-
+Rogelim|羅基琳
+Ephraim 3|以法蓮樹林
+Gob|歌伯
+Harod 2|哈律
+Shaalbon|沙本
+Kadesh 2|-
+Serpent’s Stone|瑣希列磐石
+Elonbeth-hanan|以倫伯哈南
+Makaz|瑪迦斯
+Arubboth|亞魯泊
+Socoh 3|梭哥（希弗）
+Jokmeam 1|>Jokneam
+Bealoth 2|亞祿
+Tiphsah 1|提弗薩
+Hall of Pillars|-
+Hall of Judgment|-
+Hall of the Throne|-
+Cabul 2|迦步勒（加利利地）
+Baalath 2|巴拉（所羅門所建）
+Tamar 1|達莫（猶大曠野）|他瑪
+Kue|-
+Zeredah 1|洗利達
+Cherith|基立溪
+Gilgal 2|吉甲（以利亞與以利沙）
+Baal-shalishah|巴力沙利沙
+Abana|亞罷拿河
+Pharpar|法珥法河
+Zair|撒益
+Ramah 5|>Ramoth-gilead
+Beth-haggan|伯哈干|園亭
+Gur|姑珥坡
+Beth-eked|剪羊毛之處
+Sur|蘇珥門
+Silla|悉拉
+Sela 2|西拉（以東）|約帖、佩特拉
+Tiphsah 2|提斐薩
+Janoah 2|亞挪
+Avva|亞瓦
+Cuth|古他
+Hamath 2|>Hamath 1
+Rezeph|利色
+Telassar|提拉撒
+Uzza|烏撒的園
+Jotbah|約提巴
+Geba 3|>Geba 1
+Rumah|魯瑪
+Caleb Ephrathah|迦勒以法他
+Jorkeam|約干
+Gibea|-
+Machbenah|抹比拿
+Beth-gader|伯迦得
+Atroth-beth-joab|亞他綠伯約押
+Hammath 2|-
+Jabez|雅比斯
+Ir-nahash|珥拿轄
+Recah|利迦
+Ge-harashim|革夏納欣|匠人之谷
+Gedor 3|-
+Beth-ashbea|亞實比
+Cozeba|哥西巴
+Lehem|-
+Gederah 3|基低拉
+Netaim|尼他應
+Bilhah|辟拉
+Bethuel|>Bethul
+Beth-biri|伯比利
+Shaaraim 2|沙拉音（西緬）
+Etam 2|以坦（西緬）
+Tochen|陀健
+Gedor 2|基多口
+Sharon 2|沙崙（約旦河東）
+Baal-hermon|>Mount Baal-hermon
+Hara|哈拉
+Alemeth|>Almon
+Jokmeam 2|約緬
+Aner|亞乃
+Bileam|比連
+Kedesh 3|基低斯（以薩迦）
+Anem|亞年
+Ramoth 1|拉末（以薩迦）
+Hukok|戶割（亞設）
+Hammon 2|哈們（拿弗他利）
+Kiriathaim 2|基列亭（拿弗他利）
+Rimmono|臨摩挪
+Tabor 2|他泊（西布倫）
+Gath 2|>Gath 1
+Uzzen-sheerah|烏羨舍伊拉
+Ayyah|-
+Naaran|拿蘭
+Manahath|瑪拿轄
+Aroer 4|-
+Gederah 2|基得拉
+Gedor 4|基多（便雅憫）
+Hamath-zobah|哈馬瑣巴
+Cun|均
+North Gate|北門
+South Gate|南門
+Shallecheth|沙利基門
+West Gate|西門
+Parbar|-
+Ramah 9|-
+Meronoth|米崙|米倫
+Mount Moriah|摩利亞山|聖殿山
+Parvaim|巴瓦音
+Zeredah 2|撒利但
+Tadmor|達莫|帕爾米拉、他達莫
+Etam 3|以坦（猶大）
+Adoraim|亞多萊音
+Mount Zemaraim|洗瑪臉山
+Ephron 2|以法拉音|以弗倫
+Jeshanah|耶沙拿
+Valley of Zephathah|洗法谷
+Hazazon-tamar 2|哈洗遜他瑪|隱基底
+Jeruel|耶魯伊勒曠野
+Ziz|洗斯坡
+Valley of Beracah|比拉迦谷|稱頌谷
+Gate of the Foundation|基址門
+Gurbaal|姑珥巴力
+Gimzo|瑾鎖
+East Square|-
+Gibbar|-
+Ai 3|>Ai 1
+Nebo 2|尼波（猶大）
+Magbish|末必
+Addon|押但|亞頓
+Cherub|基綠
+Immer|音麥
+Tel-harsha|特哈薩
+Tel-melah|特米拉
+Judea 2|>Judea 1
+Ecbatana|亞馬他城|亞馬他、哈馬丹
+Casiphia|迦西斐雅
+Nebo 3|>Nebo 2
+Dragon Spring|野狗井
+Tower of the Hundred|哈米亞樓
+Gate of Yeshanah|古門
+Broad Wall|寬牆
+Tower of the Ovens|爐樓
+Beth-haccherem|伯哈基琳
+Muster Gate|哈米弗甲門
+Hakkephirim|-
+Dibon 2|底本（猶大）
+Jeshua|耶書亞
+Meconah|米哥拿
+En-rimmon|>Rimmon 2
+Aija|>Ai 1
+Ananiah|亞難雅
+Hazor 4|夏瑣（便雅憫）
+Ramah 7|>Ramah 1
+Neballat|尼八拉
+Zeboim|洗編
+Beth-gilgal|伯吉甲
+Gate of the Guard|護衛門
+India|印度
+Mount Mizar|米薩山
+Aram-naharaim|>Mesopotamia
+Valley of Succoth|疏割谷
+Zalmon|撒們
+Mount Bashan|巴珊山
+Gebal 2|迦巴勒（以東地）
+Valley of Baca|流淚谷
+Jaar|-
+Bether 1|比特山
+Amana|亞瑪拿山|亞瑪拿
+Bath-rabbim|巴特拉併門
+Baal-hamon|巴力哈們
+Shiloah|>Siloam
+Calneh 2|迦勒挪|甲尼
+Aiath|>Ai 1
+Migron 2|>Migron 1
+Laishah|萊煞
+Gebim|基柄
+Madmenah|瑪得米那
+Sea of Egypt|埃及海汊
+Kir 2|>Kir-hareseth
+Eglath-shelishiyah|伊基拉施利施亞
+Luhith|魯希坡
+Nimrim|寧林的水|寧林
+Brook of the Willows|柳樹河
+Beer-elim|比珥以琳
+Eglaim|以基蓮
+Dibon 3|底們
+Sela 3|>Sela 2
+City of Destruction|滅亡城
+Dumah 2|度瑪（以東）
+Lower Pool|下池
+Old Pool|舊池
+Shihor 2|-
+Mount Perazim|毗拉心山
+Valley of Gibeon|基遍谷
+Hanes|哈內斯
+Way of Holiness|-
+Ephah|以法
+Javan|>Greece
+Lud 1|路德|呂底亞
+Uphaz|烏法
+People’s Gate|平民的門
+Potsherd Gate|哈珥西門|瓦片門
+Buz|布斯
+Zimri|心利
+Sheshach|>Babylon 1
+New Gate|新門
+Gareb|迦立山
+Goah|歌亞
+Middle Gate|中門
+Geruth Chimham|金罕寓
+Migdol 2|密奪（埃及北界）
+Lud 2|-
+Misgab|米斯迦
+Madmen|瑪得緬
+Bethel 3|-
+Holon 2|何倫（摩押）
+Beth-diblathaim|伯低比拉太音
+Beth-gamul|伯迦末
+Beth-meon|>Baal-meon
+Bozrah 2|波斯拉（摩押）
+Sea of Jazer|雅謝海
+Ai 2|愛地
+Merathaim|米拉大翁
+Pekod|比割
+Leb-kamai|>Chaldea
+Ashkenaz|亞實基拿
+Minni|米尼
+Tel-abib|提勒亞畢|特拉維夫
+Bamah|巴麻
+Koa|哥亞
+Shoa|書亞
+Elishah|以利沙島|以利沙
+Arvad|亞發
+Gamad|-
+Helech|-
+Beth-togarmah|陀迦瑪
+Rhodes 2|-
+Helbon|黑本
+Sahar|-
+Uzal|-
+Raamah|拉瑪（阿拉伯）
+Canneh|干尼
+Chilmad|基抹
+Migdol 3|>Migdol 2
+Pelusium|訓
+Pi-beseth|比伯實
+Gomer|歌篾
+Valley of Hamon-gog|哈們歌革谷
+Hamonah|哈摩那
+Eneglaim|隱以革蓮
+Hethlon|希特倫
+Berothah|比羅他
+Hauran|浩蘭
+Hazer-hatticon|哈撒哈提干
+Sibraim|西伯蓮
+The Lord Is There|耶和華的所在|耶和華沙瑪
+Dura|杜拉平原
+Ulai|烏萊河
+Gilead 2|-
+Aven|>Beth-aven 1
+Beth-arbel|伯亞比勒
+Valley of Jehoshaphat|約沙法谷
+Valley of Decision|斷定谷|約沙法谷
+Valley of Shittim|什亭谷
+Beth-eden|伯伊甸
+Valley of Aven|亞文平原
+Harmon|哈門
+Karnaim|-
+Brook of the Arabah|亞拉巴的河
+Sepharad|西法拉
+Beth-le-aphrah|伯亞弗拉
+Beth-ezel|伯以薛
+Shaphir|沙斐
+Zaanan|撒南
+Maroth|瑪律
+Nimrod|-
+Elkosh|伊勒歌斯
+Cushan|古珊
+Mortar|瑪革提施
+South 1|-
+Hadrach|哈得拉
+Hadad-rimmon|哈達臨門
+Azal|亞薩
+Gadara|加大拉
+Chorazin|哥拉汛
+South 2|>Sheba 1
+Magadan|馬加丹|抹大拉
+Caesarea Philippi|凱撒利亞腓立比|該撒利亞腓立比、巴尼亞斯
+Gethsemane|客西馬尼
+Akeldama|亞革大馬|血田
+Idumea|以土買|以東
+Dalmanutha|大瑪努他
+Abilene|亞比利尼
+Ituraea|以土利亞
+Trachonitis|特拉可尼
+Nain|拿因
+Bethany 2|伯大尼（約旦河外）|伯大巴喇
+Aenon|哀嫩
+Salim|撒冷（近哀嫩）
+Sychar|敘加|雅各井
+Bethesda|畢士大
+Tiberias|提比哩亞
+Ephraim 2|以法蓮（近曠野的城）
+Gabbatha|厄巴大|鋪華石處
+Cappadocia|加帕多家|卡帕多奇亞
+Beautiful Gate|美門
+Straight Street|直街
+Seleucia|西流基
+Salamis|撒拉米
+Paphos|帕弗
+Pisidia|彼西底
+Lycaonia|呂高尼
+Attalia|亞大利|安塔利亞
+Bithynia|庇推尼
+Mysia|每西亞
+Neapolis|尼亞坡里|卡瓦拉
+Samothrace|撒摩特喇
+Amphipolis|暗妃坡里
+Apollonia|亞波羅尼亞
+Cenchreae|堅革哩
+Assos|亞朔
+Mitylene|米推利尼
+Chios|基阿
+Samos|撒摩
+Trogyllium|-
+Cos|哥士
+Patara|帕大喇
+Rhodes 1|羅底|羅得島、羅德島
+Ptolemais|多利買|亞柯、阿卡
+Adramyttium|亞大米田
+Lycia|呂家
+Myra|每拉
+Cnidus|革尼土
+Salmone|撒摩尼
+Fair Havens|佳澳
+Lasea|拉西亞
+Phoenix|菲尼基（克里特）|非尼基
+Cauda|高大島|高大
+Syrtis|賽耳底
+Adriatic Sea|亞得里亞海|亞底亞海
+Malta|馬耳他|米利大、馬爾他
+Syracuse|敘拉古
+Puteoli|部丟利
+Rhegium|利基翁
+Forum of Appius|亞比烏市
+Three Taverns|三館
+Illyricum|以利哩古
+Spain|西班牙|士班雅
+Arabia 2|>Arabia 1
+Colossae|歌羅西
+Hierapolis|希拉坡里|棉花堡
+Dalmatia|撻馬太
+Nicopolis|尼哥坡里
+Babylon 2|-
+Patmos|拔摩
+Pergamum|別迦摩
+Philadelphia|非拉鐵非
+Smyrna|士每拿|伊茲密爾
+Armageddon|哈米吉多頓
+Gog|-
