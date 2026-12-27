@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-# 行蹤地圖：由 build.py 最後 exec。「@站序（0 起）|顏色|緯度,經度;…」是支派地業的範圍，照地圖的海岸線裁切。走法 x＝不畫路線。來源 src/journeys.txt；產出 data/journeys.json、sc/、en/。加 --sea 會列出海路壓到陸地、陸路走進海裡的路段。
+# 行蹤地圖：由 build.py 最後 exec。「@站序（0 起）|顏色|緯度,經度;…」是支派地業的範圍，照地圖的海岸線裁切。走法 x＝不畫路線，o＝從這一段的第一站出發（分散的方向）。來源 src/journeys.txt；產出 data/journeys.json、sc/、en/。加 --sea 會列出海路壓到陸地、陸路走進海裡的路段。
 def _journeys():
     PP = dict((p['k'], p) for p in json.load(io.open(ROOT + '/data/places.json', encoding='utf-8')))
     BIX = dict((b['azh'], i) for i, b in enumerate(toc))
@@ -53,7 +53,8 @@ def _journeys():
         pt = xy(la, lo); r = [BIX[m.group(1)], int(m.group(2)), int(m.group(3)), int(m.group(4) or m.group(3))]
         dg = 5 if J['b'] else 3; s = {'x': [round(v, dg) for v in pt], 'r': r}
         if k: s['k'] = k
-        if p[4] and p[4] != 'x': s['m'] = p[4]
+        if p[4] and p[4] not in 'xo': s['m'] = p[4]
+        if p[4] == 'o': prev = J['st'][0]['x']
         if prev and p[4] != 'x': s['l'] = [[round(v, dg) for v in q] for q in curve([prev] + [xy(*[float(x) for x in w.split(',')]) for w in p[5].split(';') if w] + [pt])]
         prev = pt; J['st'].append(dict(s, n=p[1], t=p[6], d=p[7])); K['st'].append(dict(s, n=p[2], t=p[8], d=p[9]))
         if re.search(u'[\u3400-\u9fff]', p[2] + p[8] + p[9]): print('!! 行蹤英文有中文', l[:30])
@@ -66,7 +67,7 @@ def _journeys():
         from shapely.ops import unary_union
         land = unary_union([shape(f['geometry']).buffer(0) for f in json.load(io.open('/home/claude/ext/ne/geojson/ne_10m_land.geojson'))['features']]); ll = lambda q: (q[0] / 1000 * 360 - 180, 90 - q[1] / 500 * 180)
         for j in Z:
-            if j['b'] or 'a' in j: continue
+            if j['b'] or 'a' in j or j['g'] == 'noah': continue
             for i, s in enumerate(j['st'][1:], 2):
                 L = LineString([ll(q) for q in s['l']]); d = L.intersection(land).length if s.get('m') else L.difference(land).length
                 if d > .12: print('  ', j['id'], i, s['n'], '海路壓陸地' if s.get('m') else '陸路進海', round(d, 2), '/', round(L.length, 2))

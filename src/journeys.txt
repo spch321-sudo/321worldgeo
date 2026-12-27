@@ -224,3 +224,54 @@ shechem|示劍|Shechem|書 24:1-28|||「至於我和我家」|約書亞招聚眾
 @11|#82e0aa|32.72,35.58;32.70,35.50;32.69,35.39;32.79,35.40;32.85,35.33;32.83,35.20;32.95,35.27;33.10,35.30;33.35,35.40;33.36,35.58;33.25,35.65;33.08,35.63;32.89,35.62;32.82,35.60
 @12|#85c1e9|31.94,34.60;31.87,34.74;31.78,34.85;31.75,34.975;31.81,35.10;31.89,35.06;31.97,35.00;32.10,34.95;32.12,34.70
 @12|#85c1e9|33.18,35.63;33.33,35.62;33.33,35.72;33.18,35.72
+## n1|noah|#6c5b4c|從方舟到巴別塔|年代聖經沒有明寫|洪水以後，神賜福給挪亞和他的兒子，說：「你們要生養眾多，遍滿了地。」人卻聚在一處，要建塔傳揚自己的名。神變亂口音，使眾人分散在全地上。|From the Ark to Babel|the Bible gives no date|After the flood God told Noah's family to multiply and fill the earth. People gathered in one place instead to make a name for themselves, so God confused their language and scattered them.
+ararat|亞拉臘山|Mountains of Ararat|創 8:4-20|||方舟停下來|挪亞出方舟，第一件事是為耶和華築壇。聖經說的是一帶山地，確切是哪一座山，沒有定論。|The ark comes to rest|Noah's first act was to build an altar. The Bible speaks of a mountain region; the exact peak is unknown.
+ararat|亞拉臘山|Mountains of Ararat|創 9:8-19|||彩虹之約|神與挪亞和一切活物立永約，以虹為記號。「這是挪亞的三個兒子，他們的後裔分散在全地。」|The rainbow covenant|God made a lasting covenant with every living creature. From Noah's three sons the whole earth was peopled.
+shinar|示拿地|Land of Shinar|創 11:1-2||38.2,42.6;35.3,43.6|一片平原|那時天下人的口音、言語都是一樣。他們遷移的時候，在示拿地遇見平原，就住下來。圖上的路線是推想的。|A plain|The whole world had one language. As they moved they found a plain in Shinar and settled. The route is a guess.
+babel|巴別|Babel|創 11:3-9|||「為要傳揚我們的名」|他們要塔頂通天，傳揚自己的名。有己就想代替神，結果彼此言語不通。神使他們分散，仍然成就了「遍滿了地」的心意。|To make a name for ourselves|They wanted a tower to the sky and a name for themselves. God confused their speech and scattered them, and so the earth was filled after all.
+## n2|noah|#2471a3|雅弗的後代：往北、往西|創世記 10:2-5|「這些人的後裔將各國的地土、海島分開居住，各隨各的方言、宗族立國。」他們多半在今天的土耳其、黑海一帶、希臘和地中海的海島。線條只表示方向，不是實際走的路。|Japheth: North and West|Genesis 10:2-5|Japheth's descendants spread to the coastlands: today's Turkey, the Black Sea region, Greece and the Mediterranean islands. Lines show direction only, not actual roads.
+babel|巴別|Babel|創 10:1-2|||從這裡分散|雅弗的兒子有七個：歌篾、瑪各、瑪代、雅完、土巴、米設、提拉。|Scattered from here|Japheth had seven sons: Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras.
+gomer|歌篾|Gomer|創 10:2-3|o||黑海一帶|一般認為就是古書上的辛梅里人，後來遷到今天的土耳其中部。|Around the Black Sea|Usually linked with the Cimmerians, who later moved into central Turkey.
+ashkenaz|亞實基拿|Ashkenaz|創 10:3|o|40.6,44.6;43.6,41.0|黑海北邊|歌篾的兒子，一般認為是西古提人；也有人認為在亞拉臘附近（耶 51:27）。|North of the Black Sea|A son of Gomer, usually linked with the Scythians; some place him near Ararat (Jeremiah 51:27).
+41.4,33.7|利法|Riphath|創 10:3|o||位置不確定|歌篾的兒子，有人認為在今天土耳其北部。|Location uncertain|A son of Gomer, placed by some in northern Turkey.
+beth-togarmah|陀迦瑪|Togarmah|創 10:3|o||賣馬的民族|歌篾的兒子，在今天土耳其東部，後來用馬和騾子與泰爾貿易（結 27:14）。|Traders in horses|A son of Gomer in eastern Turkey, later trading horses and mules with Tyre (Ezekiel 27:14).
+42.0,44.6|瑪各|Magog|創 10:2|o||北方，位置不確定|古時的約瑟夫認為是西古提人，也有人認為在土耳其西部。圖上只是大約的方向。|In the north, uncertain|Josephus linked Magog with the Scythians; others look to western Turkey. The map shows only a direction.
+media|瑪代|Madai|創 10:2|o||今天的伊朗西北|就是瑪代人（米底亞）。後來瑪代、波斯興起，滅了巴比倫。|Northwest Iran|The Medes, who later rose with Persia and overthrew Babylon.
+greece|雅完|Javan|創 10:2-4|o|37.0,40.0;37.4,33.0|希臘人|「雅完」是希伯來文對希臘的稱呼。後來新約聖經就是用希臘文寫成的。|The Greeks|Javan is the Hebrew name for Greece. The New Testament was later written in Greek.
+elishah|以利沙|Elishah|創 10:4|o|35.6,39.0|海島|雅完的兒子，一般認為在塞浦路斯，以出產染料聞名（結 27:7）。|The islands|A son of Javan, usually placed on Cyprus and known for dyes (Ezekiel 27:7).
+tarshish-1|他施|Tarshish|創 10:4|o|36.0,36.6;34.6,28.0;36.2,16.0;37.4,5.0|地極的海邊|雅完的兒子。許多人認為在今天的西班牙南部，約拿就是要逃到他施去。|The far end of the sea|A son of Javan. Many place it in southern Spain. Jonah tried to flee to Tarshish.
+kittim|基提|Kittim|創 10:4|o|35.2,39.0|塞浦路斯|雅完的兒子。名稱來自島上的基提翁城，後來也泛指西邊的海島。|Cyprus|A son of Javan, named after the city of Kition. The name later covered the western coastlands in general.
+rhodes-1|多單|Dodanim|創 10:4|o|36.6,38.0;36.2,32.0|可能是羅底島|雅完的兒子。有的古抄本寫作「羅單」，所以許多人認為是羅底島。|Perhaps Rhodes|A son of Javan. Some manuscripts read Rodanim, which suggests Rhodes.
+tubal|土巴|Tubal|創 10:2|o||今天的土耳其東南|常和米設一起提到，買賣銅器（結 27:13）。|Southeast Turkey|Often named with Meshech as traders in bronze (Ezekiel 27:13).
+meshech|米設|Meshech|創 10:2|o||今天的土耳其中部|亞述文獻稱他們為穆什基人。有人說是莫斯科，那只是讀音相近，沒有根據。|Central Turkey|Assyrian records call them the Mushki. The link some make with Moscow rests only on a similar sound.
+40.6,26.8|提拉|Tiras|創 10:2|o|37.6,38.5;39.6,31.5|位置不確定|有人認為在愛琴海一帶。|Location uncertain|Some place Tiras around the Aegean Sea.
+## n3|noah|#b9552b|含的後代：往南、往西南|創世記 10:6-20|古實、麥西、弗、迦南，大多在非洲東北、阿拉伯西部和迦南地。挪亞咒詛的是迦南（創 9:25），不是含所有的後代，更與膚色無關；從前有人用這段經文替奴役人辯護，那是錯誤的。|Ham: South and Southwest|Genesis 10:6-20|Cush, Mizraim, Put and Canaan lived mostly in northeast Africa, western Arabia and Canaan. Noah's curse was on Canaan (Genesis 9:25), not on all Ham's descendants, and had nothing to do with skin color. Using it to defend slavery was wrong.
+babel|巴別|Babel|創 10:6|||從這裡分散|含的兒子有四個：古實、麥西、弗、迦南。|Scattered from here|Ham had four sons: Cush, Mizraim, Put and Canaan.
+cush-1|古實|Cush|創 10:6-7|o|29.5,37.0;23.5,34.5|尼羅河上游|今天的蘇丹一帶。後來神說古實人也要歸向祂；使徒行傳第八章，那裡的太監信了主。|The upper Nile|Today's Sudan. In Acts 8 an official from this land believed in Jesus.
+raamah|拉瑪|Raamah|創 10:7|o||阿拉伯西南|古實的兒子。拉瑪的兒子是示巴、底但。示巴的名字在閃的後代裡也有，可能兩族後來相混。|Southwest Arabia|A son of Cush and father of Sheba and Dedan. Sheba also appears among Shem's descendants, so the peoples may have mixed.
+dedan|底但|Dedan|創 10:7|o||商隊經過的綠洲|在今天沙烏地阿拉伯西北。|A caravan oasis|In today's northwest Saudi Arabia.
+nineveh|尼尼微|Nineveh|創 10:8-12|o||寧錄建城|古實又生寧錄。他的國從巴別、以力、亞甲、甲尼起頭，又往亞述建造尼尼微、利河伯、迦拉和利鮮。|Nimrod's cities|Cush fathered Nimrod. His kingdom began with Babel, Erech, Accad and Calneh, and he went on to build Nineveh and other cities in Assyria.
+egypt|麥西|Mizraim|創 10:13|o|31.6,38.0|就是埃及|「麥西」是希伯來文對埃及的稱呼。|Egypt|Mizraim is the Hebrew name for Egypt.
+pathros|帕斯魯細人|Pathrusim|創 10:14|o|30.4,36.0;27.5,33.6|埃及南部|麥西的後代，住在上埃及，就是巴忒羅。|Southern Egypt|Descendants of Mizraim in Upper Egypt, called Pathros.
+caphtor|迦斐託人|Caphtorim|創 10:14|o|33.6,37.0;33.8,30.0|克里特島|麥西的後代，一般認為在克里特島。先知說，非利士人是從迦斐託來的（摩 9:7）。|Crete|Descendants of Mizraim, usually placed on Crete. The Philistines came from Caphtor (Amos 9:7).
+put|弗|Put|創 10:6|o|31.3,36.0;30.6,29.0|埃及西邊|一般認為在今天的利比亞。五旬節那天，也有從利比亞來的人（徒 2:10）。|West of Egypt|Usually today's Libya. Visitors from Libya were present at Pentecost (Acts 2:10).
+sidon|西頓|Sidon|創 10:15|o||迦南的長子|腓尼基人的港口，以航海貿易聞名。|Canaan's firstborn|A Phoenician port known for seafaring trade.
+hamath-1|哈馬人|Hamathites|創 10:18|o||迦南最北的一族|今天敘利亞的哈馬。|The northernmost of Canaan's clans|Today's Hama in Syria.
+canaan|迦南|Canaan|創 10:15-19|o||從西頓到迦薩|赫、耶布斯、亞摩利、希未等族都在這裡。後來神把這地賜給亞伯拉罕的後裔。|From Sidon to Gaza|Hittites, Jebusites, Amorites, Hivites and others lived here. God later gave this land to Abraham's descendants.
+## n4|noah|#1e8449|閃的後代：往東、往南|創世記 10:21-31|閃「是希伯子孫之祖」。他的後代在今天的伊朗、伊拉克、敘利亞和阿拉伯半島。主耶穌照肉身說，也是出於閃（路 3:36）。|Shem: East and South|Genesis 10:21-31|Shem was the ancestor of all the children of Eber. His descendants lived in today's Iran, Iraq, Syria and Arabia. By human descent the Lord Jesus came from Shem (Luke 3:36).
+babel|巴別|Babel|創 10:21-22|||從這裡分散|閃的兒子有五個：以攔、亞述、亞法撒、路德、亞蘭。|Scattered from here|Shem had five sons: Elam, Asshur, Arphaxad, Lud and Aram.
+elam|以攔|Elam|創 10:22|o||今天的伊朗西南|京城是書珊，以斯帖和尼希米都曾住在那裡。|Southwest Iran|Its capital was Susa, where Esther and Nehemiah later lived.
+35.46,43.26|亞述|Asshur|創 10:22|o||底格里斯河邊|今天的伊拉克北部，後來成為大帝國。|On the Tigris|Northern Iraq, later the center of a great empire.
+ur-1|亞法撒|Arphaxad|創 10:22-25|o||應許的這一支|亞法撒生沙拉，沙拉生希伯，亞伯蘭就出於這一支。住處不確定，圖上標在亞伯蘭的家鄉吾珥。|The line of promise|Arphaxad fathered Shelah, and Shelah fathered Eber, the line of Abram. His home is uncertain; the map marks Ur, Abram's hometown.
+lud-1|路德|Lud|創 10:22|o|37.0,40.0;38.2,34.0|可能在土耳其西部|一般認為是呂底亞人，但不確定。|Perhaps western Turkey|Usually linked with the Lydians, though this is uncertain.
+36.0,38.4|亞蘭|Aram|創 10:22-23|o||敘利亞一帶|亞蘭文後來成為各國通用的話，主耶穌平日說的，一般認為就是亞蘭話。|Syria|Aramaic later became the common language of the region and was probably the everyday speech of Jesus.
+uz|烏斯|Uz|創 10:23|o||與約伯家鄉同名|亞蘭的兒子。約伯住在烏斯地；位置有幾種說法。|The name of Job's homeland|A son of Aram. Job lived in the land of Uz; its location is debated.
+15.9,48.8|哈薩瑪非|Hazarmaveth|創 10:26|o|25.0,47.5;19.5,49.0|阿拉伯南端|約坍的兒子，就是今天葉門的哈德拉毛，名稱流傳到現在。|Southern Arabia|A son of Joktan. The name survives in Hadhramaut, Yemen.
+sheba-1|示巴|Sheba|創 10:28|o|25.0,45.0;20.0,45.0|香料之地|約坍的兒子，在今天的葉門。後來示巴女王來聽所羅門的智慧。|Land of spices|A son of Joktan in today's Yemen. The queen of Sheba later came to hear Solomon.
+ophir|阿斐|Ophir|創 10:29|o|25.0,43.2|出金子的地方|約坍的兒子，就是俄斐。位置不確定，有人認為在阿拉伯西南。|Land of gold|A son of Joktan. The location is uncertain, perhaps southwest Arabia.
+havilah-2|哈腓拉|Havilah|創 10:29-30|o||阿拉伯中部|約坍的兒子。含的後代裡也有同樣的名字。約坍的子孫從米沙住到西發東邊的山。|Central Arabia|A son of Joktan; the same name also appears under Ham. Joktan's people lived from Mesha to Sephar.
+## n5|noah|#7d3c98|神呼召一人，賜福萬族|創世記 11–12 章，使徒行傳 2 章|人分散了，神卻沒有放棄萬族。祂從閃的後代中呼召亞伯蘭，說：「地上的萬族都要因你得福。」這福在耶穌基督裡成就了。|One Man Called, All Nations Blessed|Genesis 11–12, Acts 2|The nations were scattered but not forgotten. From Shem's line God called Abram, promising that all families of the earth would be blessed through him. In Jesus Christ this came true.
+ur-1|吾珥|Ur|創 11:27-31|||亞伯蘭的家鄉|從閃算起，第十代。這裡的人事奉別神（書 24:2），神卻呼召他出來。也有學者認為吾珥在北方。|Abram's hometown|The tenth generation counting from Shem. People here served other gods (Joshua 24:2), yet God called him out. Some scholars place Ur farther north.
+haran|哈蘭|Haran|創 12:1-4||33.0,43.8;35.0,41.0|離開本地、本族、父家|巴別的人要傳揚自己的名，神卻對亞伯蘭說：我必叫你的名為大。放下自己，神就使用。|Leave your country|At Babel people wanted a name for themselves. To Abram God said that he himself would make his name great.
+shechem|示劍|Shechem|創 12:5-7||36.2,37.2;34.0,36.7;33.2,35.9|到了迦南|神應許把這地賜給他的後裔，亞伯蘭就在那裡築壇。|Into Canaan|God promised this land to his offspring, and Abram built an altar.
+jerusalem|耶路撒冷|Jerusalem|徒 2:1-11|||五旬節，各國的人都聽見|聖靈降臨，門徒說起別國的話，天下各國來的人都用自己的鄉談聽見神的大作為。巴別的變亂，在這裡開始翻轉。|Pentecost|The Spirit came, and people from every nation heard God's mighty works in their own languages. The confusion of Babel began to be undone.
