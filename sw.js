@@ -1,5 +1,5 @@
-var V='wg321-1.0.202612270835-hub1230-td1230';
-var VER='1.0.202612270835-hub1230-td1230';
+var V='wg321-1.0.202612270835-hub1230-td1230-gp1230';
+var VER='1.0.202612270835-hub1230-td1230-gp1230';
 var CORE=['./','index.html','spk.css','tts321.js','bgm321.js','data/countries.json','data/map.json','data/text.json','data/places.json','data/holymap.json','data/journeys.json','manifest.json','icon-192.png','img/cover-tc.jpg'];
 function NK(u){var p=u.pathname,m;if(p.slice(-1)==='/')p+='index.html';m=p.match(/\/(sc|en)\/index\.html$/);if(m)return m[1]+'/index.html';return 'index.html'}
 self.addEventListener('install',function(e){e.waitUntil(caches.open(V).then(function(c){return Promise.all(CORE.map(function(u){return fetch(new Request(u,{cache:'reload'})).then(function(r){if(r&&r.ok)return c.put(u,r)}).catch(function(){})}))}).then(function(){return self.skipWaiting()}))});
